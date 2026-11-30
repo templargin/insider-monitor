@@ -6,30 +6,14 @@
     "2026-11-28",
     "2026-11-29"
   ],
-  "generated_at": "2026-11-30T11:31:33+00:00",
+  "generated_at": "2026-11-30T23:32:18+00:00",
   "tickers": [
-    {
-      "ticker": "LAB",
-      "name": "STANDARD BIOTOOLS INC.",
-      "total_value": 2102438.4844,
-      "ev_basic": -11797064.432452857,
-      "mc_basic": 255389935.56754714,
-      "insiders": [
-        {
-          "reporter_name": "Casdin Partners Master Fund, L.P.",
-          "relationship": "Director, 10% Owner",
-          "total_value": 2102438.4844,
-          "shares": 3546393.0,
-          "txn_count": 3
-        }
-      ]
-    },
     {
       "ticker": "QTRX",
       "name": "Quanterix Corp",
       "total_value": 542500.0,
-      "ev_basic": 53158041.25,
-      "mc_basic": 89022041.25,
+      "ev_basic": 70962449.5,
+      "mc_basic": 106826449.5,
       "insiders": [
         {
           "reporter_name": "DONNELLY WILLIAM P",
@@ -44,8 +28,8 @@
       "ticker": "LENZ",
       "name": "LENZ Therapeutics, Inc.",
       "total_value": 395576.948,
-      "ev_basic": 66536598.77314973,
-      "mc_basic": 97089598.77314973,
+      "ev_basic": 71249689.21965003,
+      "mc_basic": 101802689.21965003,
       "insiders": [
         {
           "reporter_name": "Leonard Braden Michael",
@@ -100,7 +84,7 @@
       "ticker": "DGICA",
       "name": "DONEGAL GROUP INC",
       "cik": "800457",
-      "reason": "cannot confirm EV < $1,000M for DGICA: EV=$710.5M with $1,119.4M of unexplained_liabilities (up to $1,829.9M)",
+      "reason": "cannot confirm EV < $1,000M for DGICA: EV=$692.1M with $1,119.4M of unexplained_liabilities (up to $1,811.5M)",
       "transient": false
     }
   ]
