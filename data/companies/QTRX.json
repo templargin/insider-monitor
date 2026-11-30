@@ -4,20 +4,1098 @@
   "name": "Quanterix Corp",
   "description": "Quanterix Corporation, a life sciences company in North America, Europe, the Middle East, Africa, and the Asia Pacific regions. The company offers HD-X instrument, a protein detection platform; and SR-X instrument that enables researchers to apply Simoa detection in an expanded range of applications. It also provides SP-X instrument that is based on Simoa planar array technology for the measurement of multiplex chemiluminescent immunoassays. The company's products include assays include all components required to run enzyme-based immunoassay, such as beads, capture and detector reagents, and enzyme reagents and substrate; and replacement parts, reagents, and antibodies. In addition, the company offers contract research and clinical laboratory testing services, including research and clinical trial testing, and lucent diagnostic services. The company primarily operates in the areas of neurology, oncology and immunology, and inflammation. It sells its products for the life science research sector primarily to laboratories associated with academic and governmental research institutions, as well as pharmaceutical, biotechnology, and contract research companies through a direct field sale, support organizations, and sales force and distributors. The company was formerly known as Digital Genomics, Inc. and changed its name to Quanterix Corporation in August 2007. Quanterix Corporation was incorporated in 2007 and is headquartered in Billerica, Massachusetts.",
   "ownership": {
-    "inst_pct": 0.71209,
-    "insider_pct": 0.06297,
-    "inst_count": 188,
+    "inst_pct": 0.71603996,
+    "insider_pct": 0.06413,
+    "inst_count": 176,
     "analyst_count": 3,
     "rec_mean": 3.0,
     "rec_key": "hold",
     "target_mean": 3.33333,
-    "short_pct_float": 0.1076,
-    "shares_short": 4504825,
-    "short_days_to_cover": 8.85,
-    "short_as_of": "2026-07-31",
-    "as_of": "2026-08-17"
+    "short_pct_float": 0.0975,
+    "shares_short": 4115330,
+    "short_days_to_cover": 8.53,
+    "short_as_of": "2026-11-13",
+    "as_of": "2026-11-30"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-11-27",
+      "reporter_name": "DONNELLY WILLIAM P",
+      "relationship": "Director",
+      "transaction_date": "2026-11-24",
+      "code": "P",
+      "shares": 250000.0,
+      "price": 2.17,
+      "total_value": 542500.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001207928-26-000012"
+    },
+    {
+      "date_filed": "2026-11-23",
+      "reporter_name": "Hampton Malcolm Garret",
+      "relationship": "Director",
+      "transaction_date": "2026-11-20",
+      "code": "M",
+      "shares": 15576.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001698265-26-000002"
+    },
+    {
+      "date_filed": "2026-11-23",
+      "reporter_name": "Hampton Malcolm Garret",
+      "relationship": "Director",
+      "transaction_date": "2026-11-20",
+      "code": "M",
+      "shares": -15576.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001698265-26-000002"
+    },
+    {
+      "date_filed": "2026-11-23",
+      "reporter_name": "Sachs Alan Bruce",
+      "relationship": "Director",
+      "transaction_date": "2026-11-20",
+      "code": "M",
+      "shares": 15576.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002098803-26-000003"
+    },
+    {
+      "date_filed": "2026-11-23",
+      "reporter_name": "Sachs Alan Bruce",
+      "relationship": "Director",
+      "transaction_date": "2026-11-20",
+      "code": "M",
+      "shares": -15576.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002098803-26-000003"
+    },
+    {
+      "date_filed": "2026-11-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-11-15",
+      "code": "M",
+      "shares": 81.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000019"
+    },
+    {
+      "date_filed": "2026-11-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-11-15",
+      "code": "F",
+      "shares": -25.0,
+      "price": 2.93,
+      "total_value": -73.25,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000019"
+    },
+    {
+      "date_filed": "2026-11-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-11-15",
+      "code": "M",
+      "shares": 136.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000019"
+    },
+    {
+      "date_filed": "2026-11-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-11-15",
+      "code": "F",
+      "shares": -41.0,
+      "price": 2.93,
+      "total_value": -120.13000000000001,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000019"
+    },
+    {
+      "date_filed": "2026-11-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-11-15",
+      "code": "M",
+      "shares": 135.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000019"
+    },
+    {
+      "date_filed": "2026-11-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-11-15",
+      "code": "F",
+      "shares": -41.0,
+      "price": 2.93,
+      "total_value": -120.13000000000001,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000019"
+    },
+    {
+      "date_filed": "2026-11-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-11-15",
+      "code": "M",
+      "shares": 372.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000019"
+    },
+    {
+      "date_filed": "2026-11-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-11-15",
+      "code": "F",
+      "shares": -111.0,
+      "price": 2.93,
+      "total_value": -325.23,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000019"
+    },
+    {
+      "date_filed": "2026-11-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-11-15",
+      "code": "M",
+      "shares": 834.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000019"
+    },
+    {
+      "date_filed": "2026-11-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-11-15",
+      "code": "F",
+      "shares": -249.0,
+      "price": 2.93,
+      "total_value": -729.57,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000019"
+    },
+    {
+      "date_filed": "2026-11-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-11-15",
+      "code": "M",
+      "shares": -81.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000019"
+    },
+    {
+      "date_filed": "2026-11-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-11-15",
+      "code": "M",
+      "shares": -136.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000019"
+    },
+    {
+      "date_filed": "2026-11-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-11-15",
+      "code": "M",
+      "shares": -135.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000019"
+    },
+    {
+      "date_filed": "2026-11-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-11-15",
+      "code": "M",
+      "shares": -372.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000019"
+    },
+    {
+      "date_filed": "2026-11-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-11-15",
+      "code": "M",
+      "shares": -834.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000019"
+    },
+    {
+      "date_filed": "2026-10-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-10-15",
+      "code": "M",
+      "shares": 81.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000018"
+    },
+    {
+      "date_filed": "2026-10-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-10-15",
+      "code": "F",
+      "shares": -25.0,
+      "price": 3.07,
+      "total_value": -76.75,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000018"
+    },
+    {
+      "date_filed": "2026-10-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-10-15",
+      "code": "M",
+      "shares": 136.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000018"
+    },
+    {
+      "date_filed": "2026-10-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-10-15",
+      "code": "F",
+      "shares": -41.0,
+      "price": 3.07,
+      "total_value": -125.86999999999999,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000018"
+    },
+    {
+      "date_filed": "2026-10-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-10-15",
+      "code": "M",
+      "shares": 135.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000018"
+    },
+    {
+      "date_filed": "2026-10-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-10-15",
+      "code": "F",
+      "shares": -41.0,
+      "price": 3.07,
+      "total_value": -125.86999999999999,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000018"
+    },
+    {
+      "date_filed": "2026-10-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-10-15",
+      "code": "M",
+      "shares": 372.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000018"
+    },
+    {
+      "date_filed": "2026-10-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-10-15",
+      "code": "F",
+      "shares": -111.0,
+      "price": 3.07,
+      "total_value": -340.77,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000018"
+    },
+    {
+      "date_filed": "2026-10-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-10-15",
+      "code": "M",
+      "shares": 834.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000018"
+    },
+    {
+      "date_filed": "2026-10-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-10-15",
+      "code": "F",
+      "shares": -249.0,
+      "price": 3.07,
+      "total_value": -764.43,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000018"
+    },
+    {
+      "date_filed": "2026-10-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-10-15",
+      "code": "M",
+      "shares": -81.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000018"
+    },
+    {
+      "date_filed": "2026-10-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-10-15",
+      "code": "M",
+      "shares": -136.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000018"
+    },
+    {
+      "date_filed": "2026-10-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-10-15",
+      "code": "M",
+      "shares": -135.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000018"
+    },
+    {
+      "date_filed": "2026-10-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-10-15",
+      "code": "M",
+      "shares": -372.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000018"
+    },
+    {
+      "date_filed": "2026-10-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-10-15",
+      "code": "M",
+      "shares": -834.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000018"
+    },
+    {
+      "date_filed": "2026-10-02",
+      "reporter_name": "Magovcevic-Liebisch Ivana",
+      "relationship": "Director",
+      "transaction_date": "2026-10-02",
+      "code": "M",
+      "shares": 4224.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001279281-26-000003"
+    },
+    {
+      "date_filed": "2026-10-02",
+      "reporter_name": "Magovcevic-Liebisch Ivana",
+      "relationship": "Director",
+      "transaction_date": "2026-10-02",
+      "code": "M",
+      "shares": -4224.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001279281-26-000003"
+    },
+    {
+      "date_filed": "2026-10-02",
+      "reporter_name": "Mendel Scott",
+      "relationship": "Director",
+      "transaction_date": "2026-10-01",
+      "code": "A",
+      "shares": 4398.0,
+      "price": 3.41,
+      "total_value": 14997.18,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001515051-26-000005"
+    },
+    {
+      "date_filed": "2026-10-02",
+      "reporter_name": "DONNELLY WILLIAM P",
+      "relationship": "Director",
+      "transaction_date": "2026-10-01",
+      "code": "A",
+      "shares": 6964.0,
+      "price": 3.41,
+      "total_value": 23747.24,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001207928-26-000011"
+    },
+    {
+      "date_filed": "2026-09-17",
+      "reporter_name": "Gute James Edward Jr.",
+      "relationship": "Officer (Chief Commercial Officer)",
+      "transaction_date": "2026-09-15",
+      "code": "A",
+      "shares": 260315.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002148276-26-000002"
+    },
+    {
+      "date_filed": "2026-09-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-09-15",
+      "code": "M",
+      "shares": 81.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000017"
+    },
+    {
+      "date_filed": "2026-09-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-09-15",
+      "code": "F",
+      "shares": -25.0,
+      "price": 2.72,
+      "total_value": -68.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000017"
+    },
+    {
+      "date_filed": "2026-09-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-09-15",
+      "code": "M",
+      "shares": 136.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000017"
+    },
+    {
+      "date_filed": "2026-09-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-09-15",
+      "code": "F",
+      "shares": -41.0,
+      "price": 2.72,
+      "total_value": -111.52000000000001,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000017"
+    },
+    {
+      "date_filed": "2026-09-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-09-15",
+      "code": "M",
+      "shares": 135.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000017"
+    },
+    {
+      "date_filed": "2026-09-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-09-15",
+      "code": "F",
+      "shares": -41.0,
+      "price": 2.72,
+      "total_value": -111.52000000000001,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000017"
+    },
+    {
+      "date_filed": "2026-09-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-09-15",
+      "code": "M",
+      "shares": 372.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000017"
+    },
+    {
+      "date_filed": "2026-09-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-09-15",
+      "code": "F",
+      "shares": -111.0,
+      "price": 2.72,
+      "total_value": -301.92,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000017"
+    },
+    {
+      "date_filed": "2026-09-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-09-15",
+      "code": "M",
+      "shares": 834.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000017"
+    },
+    {
+      "date_filed": "2026-09-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-09-15",
+      "code": "F",
+      "shares": -249.0,
+      "price": 2.72,
+      "total_value": -677.2800000000001,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000017"
+    },
+    {
+      "date_filed": "2026-09-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-09-15",
+      "code": "M",
+      "shares": -81.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000017"
+    },
+    {
+      "date_filed": "2026-09-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-09-15",
+      "code": "M",
+      "shares": -136.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000017"
+    },
+    {
+      "date_filed": "2026-09-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-09-15",
+      "code": "M",
+      "shares": -135.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000017"
+    },
+    {
+      "date_filed": "2026-09-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-09-15",
+      "code": "M",
+      "shares": -372.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000017"
+    },
+    {
+      "date_filed": "2026-09-16",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-09-15",
+      "code": "M",
+      "shares": -834.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000017"
+    },
+    {
+      "date_filed": "2026-09-01",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-08-31",
+      "code": "M",
+      "shares": 159.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000016"
+    },
+    {
+      "date_filed": "2026-09-01",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-08-31",
+      "code": "F",
+      "shares": -48.0,
+      "price": 2.67,
+      "total_value": -128.16,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000016"
+    },
+    {
+      "date_filed": "2026-09-01",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-08-31",
+      "code": "M",
+      "shares": -159.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000016"
+    },
+    {
+      "date_filed": "2026-08-20",
+      "reporter_name": "Elliott Jeffrey Thomas",
+      "relationship": "Director",
+      "transaction_date": "2026-08-19",
+      "code": "M",
+      "shares": 3955.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001689757-26-000005"
+    },
+    {
+      "date_filed": "2026-08-20",
+      "reporter_name": "Elliott Jeffrey Thomas",
+      "relationship": "Director",
+      "transaction_date": "2026-08-19",
+      "code": "M",
+      "shares": -3955.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001689757-26-000005"
+    },
+    {
+      "date_filed": "2026-08-19",
+      "reporter_name": "DONNELLY WILLIAM P",
+      "relationship": "Director",
+      "transaction_date": "2026-08-17",
+      "code": "M",
+      "shares": 2802.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001207928-26-000009"
+    },
+    {
+      "date_filed": "2026-08-19",
+      "reporter_name": "DONNELLY WILLIAM P",
+      "relationship": "Director",
+      "transaction_date": "2026-08-17",
+      "code": "M",
+      "shares": -2802.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001207928-26-000009"
+    },
+    {
+      "date_filed": "2026-08-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-08-15",
+      "code": "M",
+      "shares": 81.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000015"
+    },
+    {
+      "date_filed": "2026-08-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-08-15",
+      "code": "F",
+      "shares": -25.0,
+      "price": 2.59,
+      "total_value": -64.75,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000015"
+    },
+    {
+      "date_filed": "2026-08-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-08-15",
+      "code": "M",
+      "shares": 136.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000015"
+    },
+    {
+      "date_filed": "2026-08-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-08-15",
+      "code": "F",
+      "shares": -41.0,
+      "price": 2.59,
+      "total_value": -106.19,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000015"
+    },
+    {
+      "date_filed": "2026-08-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-08-15",
+      "code": "M",
+      "shares": 135.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000015"
+    },
+    {
+      "date_filed": "2026-08-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-08-15",
+      "code": "F",
+      "shares": -41.0,
+      "price": 2.59,
+      "total_value": -106.19,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000015"
+    },
+    {
+      "date_filed": "2026-08-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-08-15",
+      "code": "M",
+      "shares": 372.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000015"
+    },
+    {
+      "date_filed": "2026-08-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-08-15",
+      "code": "F",
+      "shares": -111.0,
+      "price": 2.59,
+      "total_value": -287.49,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000015"
+    },
+    {
+      "date_filed": "2026-08-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-08-15",
+      "code": "M",
+      "shares": 834.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000015"
+    },
+    {
+      "date_filed": "2026-08-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-08-15",
+      "code": "F",
+      "shares": -249.0,
+      "price": 2.59,
+      "total_value": -644.91,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000015"
+    },
+    {
+      "date_filed": "2026-08-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-08-15",
+      "code": "M",
+      "shares": -81.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000015"
+    },
+    {
+      "date_filed": "2026-08-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-08-15",
+      "code": "M",
+      "shares": -136.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000015"
+    },
+    {
+      "date_filed": "2026-08-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-08-15",
+      "code": "M",
+      "shares": -135.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000015"
+    },
+    {
+      "date_filed": "2026-08-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-08-15",
+      "code": "M",
+      "shares": -372.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000015"
+    },
+    {
+      "date_filed": "2026-08-17",
+      "reporter_name": "Miller Michael Francis",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-08-15",
+      "code": "M",
+      "shares": -834.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Unit",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0002120516-26-000015"
+    },
     {
       "date_filed": "2026-08-14",
       "reporter_name": "DONNELLY WILLIAM P",
@@ -3643,300 +4721,20 @@
       "table": "nonDerivative",
       "ownership": "D",
       "accession": "0001562180-24-008051"
-    },
-    {
-      "date_filed": "2024-11-18",
-      "reporter_name": "Toloue Masoud",
-      "relationship": "Director, Officer (President & CEO)",
-      "transaction_date": "2024-11-15",
-      "code": "F",
-      "shares": -1120.0,
-      "price": 11.44,
-      "total_value": -12812.8,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001562180-24-007749"
-    },
-    {
-      "date_filed": "2024-11-18",
-      "reporter_name": "Sriram Vandana",
-      "relationship": "Officer (Chief Financial Officer)",
-      "transaction_date": "2024-11-15",
-      "code": "F",
-      "shares": -78.0,
-      "price": 11.44,
-      "total_value": -892.3199999999999,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001562180-24-007748"
-    },
-    {
-      "date_filed": "2024-10-31",
-      "reporter_name": "Toloue Masoud",
-      "relationship": "Director, Officer (President & CEO)",
-      "transaction_date": "2024-10-31",
-      "code": "F",
-      "shares": -368.0,
-      "price": 13.22,
-      "total_value": -4864.96,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001562180-24-007482"
-    },
-    {
-      "date_filed": "2024-10-16",
-      "reporter_name": "Toloue Masoud",
-      "relationship": "Director, Officer (President & CEO)",
-      "transaction_date": "2024-10-15",
-      "code": "F",
-      "shares": -1120.0,
-      "price": 12.48,
-      "total_value": -13977.6,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001562180-24-007364"
-    },
-    {
-      "date_filed": "2024-10-16",
-      "reporter_name": "Sriram Vandana",
-      "relationship": "Officer (Chief Financial Officer)",
-      "transaction_date": "2024-10-15",
-      "code": "F",
-      "shares": -78.0,
-      "price": 12.48,
-      "total_value": -973.44,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001562180-24-007363"
-    },
-    {
-      "date_filed": "2024-10-03",
-      "reporter_name": "Magovcevic-Liebisch Ivana",
-      "relationship": "Director",
-      "transaction_date": "2024-10-02",
-      "code": "A",
-      "shares": 12800.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001562180-24-007237"
-    },
-    {
-      "date_filed": "2024-10-03",
-      "reporter_name": "Magovcevic-Liebisch Ivana",
-      "relationship": "Director",
-      "transaction_date": "2024-10-02",
-      "code": "A",
-      "shares": 27689.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Common Stock",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001562180-24-007237"
-    },
-    {
-      "date_filed": "2024-10-02",
-      "reporter_name": "MEISTER PAUL M",
-      "relationship": "Director",
-      "transaction_date": "2024-10-01",
-      "code": "A",
-      "shares": 1200.0,
-      "price": 12.5,
-      "total_value": 15000.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001562180-24-007132"
-    },
-    {
-      "date_filed": "2024-10-02",
-      "reporter_name": "Hlavinka Sarah E.",
-      "relationship": "Director",
-      "transaction_date": "2024-10-01",
-      "code": "A",
-      "shares": 1200.0,
-      "price": 12.5,
-      "total_value": 15000.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001562180-24-007129"
-    },
-    {
-      "date_filed": "2024-10-02",
-      "reporter_name": "DONNELLY WILLIAM P",
-      "relationship": "Director",
-      "transaction_date": "2024-10-01",
-      "code": "A",
-      "shares": 1000.0,
-      "price": 12.5,
-      "total_value": 12500.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001562180-24-007126"
-    },
-    {
-      "date_filed": "2024-10-01",
-      "reporter_name": "Toloue Masoud",
-      "relationship": "Director, Officer (President & CEO)",
-      "transaction_date": "2024-09-30",
-      "code": "F",
-      "shares": -368.0,
-      "price": 12.5,
-      "total_value": -4600.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001562180-24-007049"
-    },
-    {
-      "date_filed": "2024-09-17",
-      "reporter_name": "Sriram Vandana",
-      "relationship": "Officer (Chief Financial Officer)",
-      "transaction_date": "2024-09-15",
-      "code": "F",
-      "shares": -78.0,
-      "price": 12.82,
-      "total_value": -999.96,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001562180-24-006845"
-    },
-    {
-      "date_filed": "2024-09-17",
-      "reporter_name": "WALT DAVID R",
-      "relationship": "Director",
-      "transaction_date": "2024-08-20",
-      "code": "P",
-      "shares": 47000.0,
-      "price": 13.29,
-      "total_value": 624630.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001562180-24-006844"
-    },
-    {
-      "date_filed": "2024-09-17",
-      "reporter_name": "WALT DAVID R",
-      "relationship": "Director",
-      "transaction_date": "2023-03-09",
-      "code": "G",
-      "shares": -1000.0,
-      "price": 0.0,
-      "total_value": -0.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001562180-24-006844"
-    },
-    {
-      "date_filed": "2024-09-17",
-      "reporter_name": "WALT DAVID R",
-      "relationship": "Director",
-      "transaction_date": "2022-10-12",
-      "code": "G",
-      "shares": -1000.0,
-      "price": 0.0,
-      "total_value": -0.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001562180-24-006844"
-    },
-    {
-      "date_filed": "2024-09-16",
-      "reporter_name": "Toloue Masoud",
-      "relationship": "Director, Officer (President & CEO)",
-      "transaction_date": "2024-09-15",
-      "code": "F",
-      "shares": -1120.0,
-      "price": 12.82,
-      "total_value": -14358.4,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001562180-24-006814"
-    },
-    {
-      "date_filed": "2024-09-04",
-      "reporter_name": "Toloue Masoud",
-      "relationship": "Director, Officer (President & CEO)",
-      "transaction_date": "2024-08-31",
-      "code": "F",
-      "shares": -368.0,
-      "price": 13.03,
-      "total_value": -4795.04,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001562180-24-006623"
-    },
-    {
-      "date_filed": "2024-08-22",
-      "reporter_name": "Sriram Vandana",
-      "relationship": "Officer (Chief Financial Officer)",
-      "transaction_date": "2024-08-21",
-      "code": "F",
-      "shares": -927.0,
-      "price": 13.15,
-      "total_value": -12190.050000000001,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001562180-24-006453"
-    },
-    {
-      "date_filed": "2024-08-21",
-      "reporter_name": "Elliott Jeffrey Thomas",
-      "relationship": "Director",
-      "transaction_date": "2024-08-19",
-      "code": "A",
-      "shares": 11985.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001562180-24-006436"
-    },
-    {
-      "date_filed": "2024-08-21",
-      "reporter_name": "Elliott Jeffrey Thomas",
-      "relationship": "Director",
-      "transaction_date": "2024-08-19",
-      "code": "A",
-      "shares": 25908.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Stock Option (right to buy)",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001562180-24-006436"
     }
   ],
   "valuation": {
-    "share_price": 2.5899999141693115,
-    "shares_basic": 47293065,
-    "shares_basic_as_of": "2026-08-03",
+    "share_price": 1.875,
+    "shares_basic": 47478422,
+    "shares_basic_as_of": "2026-11-02",
     "options": 3651000,
     "warrants": 0,
-    "cash": 44169000,
+    "cash": 35864000,
     "debt": null,
     "debt_flag": null,
-    "ttm_revenue": 153409000.0,
-    "mc_basic": 122489034.29080367,
-    "ev_basic": 78320034.29080367
+    "ttm_revenue": 148150000.0,
+    "mc_basic": 89022041.25,
+    "ev_basic": 53158041.25
   },
   "financials": {
     "income_statement": {
@@ -3962,6 +4760,7 @@
           "Pretax Income",
           "Tax Provision",
           "Net Income",
+          "Net Income to Common",
           "Net Margin %",
           "",
           "Diluted EPS",
@@ -3970,47 +4769,47 @@
           "Basic Avg Shares"
         ],
         "periods": [
+          "9/30/26",
           "6/30/26",
           "3/31/26",
-          "12/31/25",
-          "9/30/25"
+          "12/31/25"
         ],
         "data": [
           [
+            34974000,
             32906000,
             36415000,
-            43855000,
-            40233000
+            43855000
           ],
           [
+            -13.071359331891731,
             34.44190227161301,
             20.050769788678995,
-            24.726259207644834,
-            12.341887024264931
+            24.726259207644834
           ],
           [
+            21474000,
             20232000,
             20849000,
-            23817000,
-            23027000
+            19636000
           ],
           [
+            13500000,
             12674000,
             15566000,
-            20038000,
-            17206000
+            24219000
           ],
           [
+            -15.099679265455002,
             26.72732726727327,
             4.9063216066855375,
-            -9.61252199016645,
-            -14.623133032302883
+            9.247146916865894
           ],
           [
+            38.60010293360782,
             38.51577219959886,
             42.74612110394068,
-            45.6914832972295,
-            42.76588869833221
+            55.225173868430055
           ],
           [
             null,
@@ -4019,22 +4818,22 @@
             null
           ],
           [
+            28453000,
             27350000,
             29770000,
-            35136000,
-            39062000
+            38447000
           ],
           [
+            7372000,
             7821000,
             7323000,
-            8796000,
-            8009000
+            8796000
           ],
           [
+            35996000,
             62105000,
             56928000,
-            44789000,
-            54531000
+            48970000
           ],
           [
             null,
@@ -4043,22 +4842,22 @@
             null
           ],
           [
+            -22496000,
             -49431000,
             -41362000,
-            -24751000,
-            -37325000
+            -24751000
           ],
           [
+            39.729403884795715,
             -33.23719676549865,
             -56.87628005765001,
-            -67.58751438824565,
-            -217.7136533878107
+            -67.58751438824565
           ],
           [
+            -64.32206782181049,
             -150.2188050811402,
             -113.58506110119457,
-            -56.438262455820315,
-            -92.77210250292049
+            -56.438262455820315
           ],
           [
             null,
@@ -4067,40 +4866,46 @@
             null
           ],
           [
+            null,
             null,
             892000,
-            1159000,
-            1448000
+            1159000
           ],
           [
+            1191000,
             null,
             24706000,
-            3138000,
-            2777000
+            3138000
           ],
           [
+            -21305000,
             -48988000,
             -17548000,
-            -22772000,
-            -35996000
+            -22772000
           ],
           [
+            288000,
             -54000,
             -7000,
-            345000,
-            -2480000
+            345000
           ],
           [
+            -21593000,
             -48934000,
             -17541000,
-            -23117000,
-            -33516000
+            -23117000
           ],
           [
+            -21591000,
+            -48934000,
+            -17541000,
+            -23117000
+          ],
+          [
+            -61.74014982558472,
             -148.70844222938067,
             -48.169710284223534,
-            -52.71234750883594,
-            -83.30474983222727
+            -52.71234750883594
           ],
           [
             null,
@@ -4109,28 +4914,28 @@
             null
           ],
           [
+            -0.46,
             -1.04,
             -0.37,
-            -0.46999999999999975,
-            -0.73
+            -0.46999999999999975
           ],
           [
+            -0.46,
             -1.04,
             -0.37,
-            -0.46999999999999975,
-            -0.73
+            -0.46999999999999975
           ],
           [
+            47388000,
             47167000,
             46979000,
-            null,
-            46060000
+            null
           ],
           [
+            47388000,
             47167000,
             46979000,
-            null,
-            46060000
+            null
           ]
         ]
       },
@@ -4158,6 +4963,7 @@
           "Pretax Income",
           "Tax Provision",
           "Net Income",
+          "Net Income to Common",
           "Net Margin %",
           "",
           "Diluted EPS",
@@ -4174,42 +4980,42 @@
         ],
         "data": [
           [
-            153409000,
+            148150000,
             138897000,
             137421000,
             122368000,
             105522000
           ],
           [
-            10.448029835057632,
+            6.6617709525763695,
             1.0740716484380117,
             12.301418671548117,
             15.964443433596786,
             null
           ],
           [
-            87925000,
+            82191000,
             73938000,
             54317000,
             51722000,
             58716000
           ],
           [
-            65484000,
+            65959000,
             64959000,
             83104000,
             70646000,
             46806000
           ],
           [
-            0.8082020967071537,
+            1.5394325651564833,
             -21.834087408548324,
             17.634402513942756,
             50.93364098619835,
             null
           ],
           [
-            42.685891962010054,
+            44.52176847789403,
             46.76774876347221,
             60.47401779931742,
             57.73241370292887,
@@ -4223,21 +5029,21 @@
             null
           ],
           [
-            131318000,
+            124020000,
             138008000,
             101618000,
             90241000,
             91995000
           ],
           [
-            31949000,
+            31312000,
             35922000,
             31082000,
             24857000,
             25890000
           ],
           [
-            218353000,
+            203999000,
             190501000,
             135720000,
             120347000,
@@ -4251,21 +5057,21 @@
             null
           ],
           [
-            -152869000,
+            -138040000,
             -125542000,
             -52616000,
             -49701000,
             -101704000
           ],
           [
-            -21.767217345589525,
+            -9.955234104921063,
             -138.6004257260149,
             -5.8650731373614216,
             51.131715566742706,
             null
           ],
           [
-            -99.64799979140729,
+            -93.17583530205873,
             -90.38496151824734,
             -38.28818011803145,
             -40.61601072175732,
@@ -4300,35 +5106,42 @@
             5131000
           ],
           [
-            27565000,
+            27427000,
             21838000,
             29174000,
             33925000,
             10200000
           ],
           [
-            -125304000,
+            -110613000,
             -112271000,
             -38097000,
             -31615000,
             -96635000
           ],
           [
-            -2196000,
+            572000,
             -5121000,
             434000,
             719000,
             65000
           ],
           [
-            -123108000,
+            -111185000,
             -107150000,
             -38531000,
             -32334000,
             -96700000
           ],
           [
-            -80.24822533228168,
+            -111183000,
+            -107150000,
+            -38531000,
+            -32334000,
+            -96700000
+          ],
+          [
+            -75.04893688828889,
             -77.14349481990251,
             -28.03865493629067,
             -26.42357479079498,
@@ -4342,28 +5155,28 @@
             null
           ],
           [
-            -2.61,
+            -2.34,
             -2.51,
             -1,
             -0.86,
             -2.61
           ],
           [
-            -2.61,
+            -2.34,
             -2.51,
             -1,
             -0.86,
             -2.61
           ],
           [
-            47167000,
+            47388000,
             42639000,
             38367000,
             37594000,
             36991000
           ],
           [
-            47167000,
+            47388000,
             42639000,
             38367000,
             37594000,
@@ -4401,47 +5214,47 @@
           "Total Equity"
         ],
         "periods": [
+          "9/30/26",
           "6/30/26",
           "3/31/26",
-          "12/31/25",
-          "9/30/25"
+          "12/31/25"
         ],
         "data": [
           [
+            35864000,
             44169000,
             36182000,
-            29839000,
-            38298000
+            29839000
           ],
           [
+            41495000,
             49360000,
             63083000,
-            88393000,
-            96511000
+            88393000
           ],
           [
+            27197000,
             22345000,
             26776000,
-            29972000,
-            33029000
+            29972000
           ],
           [
+            44821000,
             47601000,
             50959000,
-            54763000,
-            54957000
+            54763000
           ],
           [
+            8738000,
             7576000,
             8725000,
-            9290000,
-            10483000
+            9290000
           ],
           [
+            158115000,
             171051000,
             185725000,
-            212257000,
-            233278000
+            212257000
           ],
           [
             null,
@@ -4450,40 +5263,40 @@
             null
           ],
           [
+            18290000,
             20002000,
             21369000,
-            23672000,
-            25765000
+            23672000
           ],
           [
+            14210000,
             15053000,
             15861000,
-            16664000,
-            18184000
+            16664000
           ],
           [
             0,
+            0,
             26710000,
-            26376000,
-            23460000
+            26376000
           ],
           [
+            102408000,
             105782000,
             109161000,
-            131787000,
-            135148000
+            131787000
           ],
           [
+            7414000,
             7739000,
             7846000,
-            8010000,
-            8305000
+            8010000
           ],
           [
+            300437000,
             319627000,
             366672000,
-            418766000,
-            444140000
+            418766000
           ],
           [
             null,
@@ -4492,46 +5305,46 @@
             null
           ],
           [
+            12648000,
             8892000,
             8657000,
-            13568000,
-            10633000
+            13568000
           ],
           [
+            7417000,
             7813000,
             7933000,
-            7916000,
-            7984000
+            7916000
           ],
           [
+            31065000,
             33668000,
             33315000,
-            53278000,
-            58735000
+            53278000
           ],
           [
+            51130000,
             50373000,
             49905000,
-            74762000,
-            77352000
+            74762000
           ],
           [
+            23945000,
             25574000,
             27403000,
-            29323000,
-            31212000
+            29323000
           ],
           [
+            6012000,
             6468000,
             7225000,
-            18951000,
-            21042000
+            18951000
           ],
           [
+            81087000,
             82415000,
             84533000,
-            123036000,
-            129606000
+            123036000
           ],
           [
             null,
@@ -4540,16 +5353,16 @@
             null
           ],
           [
+            -665297000,
             -643706000,
             -594772000,
-            -577231000,
-            -554115000
+            -577231000
           ],
           [
+            219350000,
             237212000,
             282139000,
-            295730000,
-            314534000
+            295730000
           ]
         ]
       },
@@ -4589,42 +5402,42 @@
         ],
         "data": [
           [
-            44169000,
+            35864000,
             29839000,
             56709000,
             174422000,
             338740000
           ],
           [
-            49360000,
+            41495000,
             88393000,
             0,
             6893000,
             0
           ],
           [
-            22345000,
+            27197000,
             29972000,
             32141000,
             25414000,
             19017000
           ],
           [
-            47601000,
+            44821000,
             54763000,
             32775000,
             22365000,
             16786000
           ],
           [
-            7576000,
+            8738000,
             9290000,
             241969000,
             149300000,
             6860000
           ],
           [
-            171051000,
+            158115000,
             212257000,
             363594000,
             378394000,
@@ -4638,14 +5451,14 @@
             null
           ],
           [
-            20002000,
+            18290000,
             23672000,
             17150000,
             17926000,
             20162000
           ],
           [
-            15053000,
+            14210000,
             16664000,
             16339000,
             18251000,
@@ -4659,21 +5472,21 @@
             0
           ],
           [
-            105782000,
+            102408000,
             131787000,
             4031000,
             6034000,
             7516000
           ],
           [
-            7739000,
+            7414000,
             8010000,
             5419000,
             4406000,
             3895000
           ],
           [
-            319627000,
+            300437000,
             418766000,
             406533000,
             425011000,
@@ -4687,49 +5500,49 @@
             null
           ],
           [
-            8892000,
+            12648000,
             13568000,
             6953000,
             5048000,
             3836000
           ],
           [
-            7813000,
+            7417000,
             7916000,
             4756000,
             4241000,
             2687000
           ],
           [
-            33668000,
+            31065000,
             53278000,
             30298000,
             29168000,
             24435000
           ],
           [
-            50373000,
+            51130000,
             74762000,
             42007000,
             38457000,
             30958000
           ],
           [
-            25574000,
+            23945000,
             29323000,
             32615000,
             37223000,
             41417000
           ],
           [
-            6468000,
+            6012000,
             18951000,
             1873000,
             2404000,
             2884000
           ],
           [
-            82415000,
+            81087000,
             123036000,
             76495000,
             78084000,
@@ -4743,14 +5556,14 @@
             null
           ],
           [
-            -643706000,
+            -665297000,
             -577231000,
             -470081000,
             -434496000,
             -402162000
           ],
           [
-            237212000,
+            219350000,
             295730000,
             330038000,
             346927000,
@@ -4780,35 +5593,35 @@
           "Free Cash Flow"
         ],
         "periods": [
+          "9/30/26",
           "6/30/26",
           "3/31/26",
-          "12/31/25",
-          "9/30/25"
+          "12/31/25"
         ],
         "data": [
           [
+            -21593000,
             -48934000,
             -17541000,
-            -23117000,
-            -33516000
+            -23117000
           ],
           [
+            3786000,
             4211000,
             4528000,
-            4415000,
-            5469000
+            4415000
           ],
           [
+            1605000,
             39604000,
             -5094000,
-            2258000,
-            -13202000
+            2258000
           ],
           [
+            -16202000,
             -5119000,
             -18107000,
-            -16444000,
-            -41249000
+            -16444000
           ],
           [
             null,
@@ -4817,28 +5630,28 @@
             null
           ],
           [
+            -75000,
             -96000,
             -87000,
-            98000,
-            -677000
+            98000
           ],
           [
             0,
             0,
             0,
-            -84275000
+            0
           ],
           [
+            7977000,
             13759000,
             25350000,
-            8341000,
-            32102000
+            8341000
           ],
           [
+            7902000,
             13663000,
             25263000,
-            8439000,
-            -52850000
+            8439000
           ],
           [
             null,
@@ -4847,16 +5660,16 @@
             null
           ],
           [
+            null,
             -527000,
             -770000,
-            -522000,
-            null
+            -522000
           ],
           [
+            52000,
             -527000,
             -770000,
-            -522000,
-            150000
+            -522000
           ],
           [
             null,
@@ -4865,10 +5678,10 @@
             null
           ],
           [
+            -53000,
             -26000,
             -40000,
-            73000,
-            46000
+            73000
           ],
           [
             null,
@@ -4877,10 +5690,10 @@
             null
           ],
           [
+            -16277000,
             -5215000,
             -18194000,
-            -16346000,
-            -41926000
+            -16346000
           ]
         ]
       },
@@ -4913,7 +5726,7 @@
         ],
         "data": [
           [
-            -123108000,
+            -111185000,
             -107150000,
             -38531000,
             -32334000,
@@ -4927,21 +5740,21 @@
             5300000
           ],
           [
-            18623000,
+            16940000,
             20718000,
             19987000,
             16764000,
             15442000
           ],
           [
-            23566000,
+            38373000,
             -5404000,
             -23020000,
             -9632000,
             27686000
           ],
           [
-            -80919000,
+            -55872000,
             -77236000,
             -35164000,
             -18902000,
@@ -4955,28 +5768,28 @@
             null
           ],
           [
-            -762000,
+            -160000,
             -2612000,
             -3368000,
             -3788000,
             -11726000
           ],
           [
-            -84275000,
+            0,
             -93229000,
             0,
             0,
             null
           ],
           [
-            79552000,
+            55427000,
             146072000,
             -78897000,
             -144613000,
             520000
           ],
           [
-            -5485000,
+            55267000,
             50231000,
             -82265000,
             -148401000,
@@ -4990,14 +5803,14 @@
             null
           ],
           [
-            -1669000,
+            -1767000,
             -708000,
             null,
             2691000,
             2311000
           ],
           [
-            -1669000,
+            -1767000,
             -708000,
             456000,
             2691000,
@@ -5011,7 +5824,7 @@
             null
           ],
           [
-            53000,
+            -46000,
             1574000,
             -734000,
             301000,
@@ -5025,7 +5838,7 @@
             null
           ],
           [
-            -81681000,
+            -56032000,
             -79848000,
             -38532000,
             -22690000,
@@ -5047,23 +5860,23 @@
           "ROA %"
         ],
         "periods": [
+          "9/30/26",
           "6/30/26",
           "3/31/26",
-          "12/31/25",
-          "9/30/25"
+          "12/31/25"
         ],
         "data": [
           [
+            3.09241150009779,
             3.3956881662795544,
             3.7215709848712555,
-            2.839102752735347,
-            3.0157979108491055
+            2.839102752735347
           ],
           [
+            2.215802855466458,
             2.450717646358168,
             2.7004508566275924,
-            2.1066049597389047,
-            2.3053185437997725
+            2.1066049597389047
           ],
           [
             null,
@@ -5078,10 +5891,10 @@
             null
           ],
           [
+            106985000,
             120678000,
             135820000,
-            137495000,
-            155926000
+            137495000
           ],
           [
             null,
@@ -5090,16 +5903,16 @@
             null
           ],
           [
+            -9.844084795988147,
             -20.62880461359459,
             -6.2171482850651625,
-            -7.816927602881006,
-            -10.65576376480762
+            -7.816927602881006
           ],
           [
+            -7.187197315909825,
             -15.309720392832896,
             -4.7838395077889775,
-            -5.520266688317581,
-            -7.546269194398163
+            -5.520266688317581
           ]
         ]
       },
@@ -5123,14 +5936,14 @@
         ],
         "data": [
           [
-            3.3956881662795544,
+            3.09241150009779,
             2.839102752735347,
             8.655557407098817,
             9.839405049795875,
             12.320014212804445
           ],
           [
-            2.450717646358168,
+            2.215802855466458,
             2.1066049597389047,
             7.875330302092508,
             9.257846425878254,
@@ -5151,7 +5964,7 @@
             -91.35914785542352
           ],
           [
-            120678000,
+            106985000,
             137495000,
             321587000,
             339937000,
@@ -5165,14 +5978,14 @@
             null
           ],
           [
-            -51.89788037704669,
+            -50.688397538180986,
             -36.2323741250465,
             -11.674716244796054,
             -9.320116335713276,
             -26.940435727419626
           ],
           [
-            -38.51614538196085,
+            -37.00775869816301,
             -25.58708204582034,
             -9.477951359422237,
             -7.607803092155262,
@@ -5182,5 +5995,5 @@
       }
     }
   },
-  "last_updated": "2026-08-17T10:59:54+00:00"
+  "last_updated": "2026-11-30T11:32:57+00:00"
 }
