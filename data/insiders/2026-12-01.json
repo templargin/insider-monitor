@@ -1,0 +1,170 @@
+{
+  "url_date": "2026-12-01",
+  "weekday": "Tuesday",
+  "filing_dates": [
+    "2026-11-30"
+  ],
+  "generated_at": "2026-12-01T11:32:56+00:00",
+  "tickers": [
+    {
+      "ticker": "LOOP",
+      "name": "Loop Industries, Inc.",
+      "total_value": 3229795975.0,
+      "ev_basic": 8219571.75,
+      "mc_basic": 6101571.75,
+      "insiders": [
+        {
+          "reporter_name": "GEYGAN JEFFREY RICHART",
+          "relationship": "Director",
+          "total_value": 3229795975.0,
+          "shares": 32383835.0,
+          "txn_count": 3
+        }
+      ]
+    },
+    {
+      "ticker": "BH",
+      "name": "Biglari Holdings Inc.",
+      "total_value": 4289274.4,
+      "ev_basic": 916589302.5188599,
+      "mc_basic": 907413302.5188599,
+      "insiders": [
+        {
+          "reporter_name": "BIGLARI, SARDAR",
+          "relationship": "Director, Officer (Chairman and CEO), 10% Owner",
+          "total_value": 4289274.4,
+          "shares": 11570.0,
+          "txn_count": 3
+        }
+      ]
+    },
+    {
+      "ticker": "LINC",
+      "name": "LINCOLN EDUCATIONAL SERVICES CORP",
+      "total_value": 318750.0,
+      "ev_basic": 722521897.5015545,
+      "mc_basic": 687351897.5015545,
+      "insiders": [
+        {
+          "reporter_name": "BURKE JAMES J JR",
+          "relationship": "Director",
+          "total_value": 318750.0,
+          "shares": 15000.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "LEE",
+      "name": "LEE ENTERPRISES, Inc",
+      "total_value": 188432.84,
+      "ev_basic": 548210424.816309,
+      "mc_basic": 152923424.81630898,
+      "insiders": [
+        {
+          "reporter_name": "Hoffmann David Henry",
+          "relationship": "Director, 10% Owner",
+          "total_value": 188432.84,
+          "shares": 27511.0,
+          "txn_count": 3
+        }
+      ]
+    },
+    {
+      "ticker": "WKHS",
+      "name": "Workhorse Group Inc.",
+      "total_value": 149779.2265,
+      "ev_basic": 89216754.77956176,
+      "mc_basic": 32020754.779561758,
+      "insiders": [
+        {
+          "reporter_name": "MAGNESS GARY D",
+          "relationship": "10% Owner",
+          "total_value": 149779.2265,
+          "shares": 75120.0,
+          "txn_count": 8
+        }
+      ]
+    },
+    {
+      "ticker": "MOBI",
+      "name": "Mobia Medical, Inc.",
+      "total_value": 139440.0,
+      "ev_basic": 321562895.53951263,
+      "mc_basic": 482254895.53951263,
+      "insiders": [
+        {
+          "reporter_name": "Ellison Douglas T",
+          "relationship": "Officer (Chief Commercial Officer)",
+          "total_value": 139440.0,
+          "shares": 10000.0,
+          "txn_count": 3
+        }
+      ]
+    },
+    {
+      "ticker": "EP",
+      "name": "EMPIRE PETROLEUM CORP",
+      "total_value": 100115.04619999998,
+      "ev_basic": 137778358.25,
+      "mc_basic": 135321358.25,
+      "insiders": [
+        {
+          "reporter_name": "Energy Evolution Master Fund, Ltd.",
+          "relationship": "10% Owner",
+          "total_value": 100115.04619999998,
+          "shares": 34492.0,
+          "txn_count": 2
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "GF",
+      "name": "NEW GERMANY FUND INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "BORR",
+      "name": "Borr Drilling Ltd",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "GDTC",
+      "name": "CytoMed Therapeutics Ltd",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "SHMD",
+      "name": "SCHMID Group N.V.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "BBCI",
+      "name": "Bradbury Capital Inc.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    }
+  ],
+  "unresolved": [
+    {
+      "ticker": "PNNT",
+      "name": "PENNANTPARK INVESTMENT CORP",
+      "cik": "1383414",
+      "reason": "cannot confirm EV < $1,000M for PNNT: EV=$423.3M with $613.7M of unexplained_liabilities (up to $1,037.0M)",
+      "transient": false
+    },
+    {
+      "ticker": "PFLT",
+      "name": "PennantPark Floating Rate Capital Ltd.",
+      "cik": "1504619",
+      "reason": "cannot confirm EV < $1,000M for PFLT: EV=$811.9M with $1,285.5M of unexplained_liabilities (up to $2,097.5M)",
+      "transient": false
+    }
+  ]
+}
