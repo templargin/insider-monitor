@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:32:56+00:00",
+  "generated_at": "2026-12-02T08:09:21+00:00",
   "entries": [
     {
       "url_date": "2026-08-13",
@@ -4259,11 +4259,11 @@
         ]
       },
       "first_seen": "2026-11-30T11:31:33+00:00",
-      "attempts": 2,
-      "abandoned": false,
-      "last_tried_date": "2026-12-01",
-      "last_reason": "cannot confirm EV < $1,000M for DGICA: EV=$692.1M with $1,119.4M of unexplained_liabilities (up to $1,811.5M)",
-      "last_tried": "2026-12-01T11:30:51+00:00"
+      "attempts": 3,
+      "abandoned": true,
+      "last_tried_date": "2026-12-02",
+      "last_reason": "cannot confirm EV < $1,000M for DGICA: EV=$668.9M with $1,119.4M of unexplained_liabilities (up to $1,788.3M)",
+      "last_tried": "2026-12-02T08:09:20+00:00"
     },
     {
       "url_date": "2026-12-01",
@@ -4324,8 +4324,11 @@
         ]
       },
       "first_seen": "2026-12-01T11:32:56+00:00",
-      "attempts": 0,
-      "abandoned": false
+      "attempts": 1,
+      "abandoned": false,
+      "last_tried_date": "2026-12-02",
+      "last_reason": "cannot confirm EV < $1,000M for PNNT: EV=$426.6M with $613.7M of unexplained_liabilities (up to $1,040.3M)",
+      "last_tried": "2026-12-02T08:09:21+00:00"
     },
     {
       "url_date": "2026-12-01",
@@ -4386,8 +4389,11 @@
         ]
       },
       "first_seen": "2026-12-01T11:32:56+00:00",
-      "attempts": 0,
-      "abandoned": false
+      "attempts": 1,
+      "abandoned": false,
+      "last_tried_date": "2026-12-02",
+      "last_reason": "cannot confirm EV < $1,000M for PFLT: EV=$816.9M with $1,285.5M of unexplained_liabilities (up to $2,102.4M)",
+      "last_tried": "2026-12-02T08:09:21+00:00"
     }
   ]
 }

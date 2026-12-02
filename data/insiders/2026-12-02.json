@@ -1,0 +1,162 @@
+{
+  "url_date": "2026-12-02",
+  "weekday": "Wednesday",
+  "filing_dates": [
+    "2026-12-01"
+  ],
+  "generated_at": "2026-12-02T08:11:09+00:00",
+  "tickers": [
+    {
+      "ticker": "UMAC",
+      "name": "Unusual Machines, Inc.",
+      "total_value": 991590.0000000001,
+      "ev_basic": 408024959.1967087,
+      "mc_basic": 569990464.1967087,
+      "insiders": [
+        {
+          "reporter_name": "Evans Allan Thomas",
+          "relationship": "Director, Officer (Chief Executive Officer)",
+          "total_value": 991590.0000000001,
+          "shares": 100000.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "PLBY",
+      "name": "Playboy, Inc.",
+      "total_value": 872901.4823,
+      "ev_basic": 286618588.3607371,
+      "mc_basic": 161854588.3607371,
+      "insiders": [
+        {
+          "reporter_name": "Docler Holding S.a r.l.",
+          "relationship": "Director, 10% Owner",
+          "total_value": 872901.4823,
+          "shares": 653321.0,
+          "txn_count": 3
+        }
+      ]
+    },
+    {
+      "ticker": "TMS",
+      "name": "Teamshares Inc",
+      "total_value": 639133.52,
+      "ev_basic": 325581020.4779844,
+      "mc_basic": 329868020.4779844,
+      "insiders": [
+        {
+          "reporter_name": "Shiiba Kevin Rikio",
+          "relationship": "Officer (Chief Technology Officer)",
+          "total_value": 517085.04000000004,
+          "shares": 122000.0,
+          "txn_count": 4
+        },
+        {
+          "reporter_name": "Moore Evan Charles",
+          "relationship": "Director",
+          "total_value": 122048.48000000001,
+          "shares": 28516.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "BPRN",
+      "name": "Princeton Bancorp, Inc.",
+      "total_value": 250757.5,
+      "ev_basic": 238318736.7215271,
+      "mc_basic": 296139736.7215271,
+      "insiders": [
+        {
+          "reporter_name": "TUCHMAN MARTIN",
+          "relationship": "Director, 10% Owner",
+          "total_value": 250757.5,
+          "shares": 5750.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "BHR",
+      "name": "Braemar Hotels & Resorts Inc.",
+      "total_value": 228800.0,
+      "ev_basic": 482223428.92493105,
+      "mc_basic": 118128428.92493105,
+      "insiders": [
+        {
+          "reporter_name": "Stockton Richard J",
+          "relationship": "Director, Officer (President and CEO)",
+          "total_value": 228800.0,
+          "shares": 60000.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "EPSN",
+      "name": "Epsilon Energy Ltd.",
+      "total_value": 179114.15999999997,
+      "ev_basic": 195754182.4785552,
+      "mc_basic": 161109709.4785552,
+      "insiders": [
+        {
+          "reporter_name": "Stabell Jason",
+          "relationship": "Director, Officer (Chief Executive Officer)",
+          "total_value": 179114.15999999997,
+          "shares": 33180.0,
+          "txn_count": 3
+        }
+      ]
+    },
+    {
+      "ticker": "AMCI",
+      "name": "AMC Robotics Corp",
+      "total_value": 153082.49000000002,
+      "ev_basic": 24718096.580426097,
+      "mc_basic": 27473109.580426097,
+      "insiders": [
+        {
+          "reporter_name": "Da Shengwei (Sean)",
+          "relationship": "Director, Officer (CEO), 10% Owner",
+          "total_value": 153082.49000000002,
+          "shares": 152223.0,
+          "txn_count": 15
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "GAM",
+      "name": "GENERAL AMERICAN INVESTORS CO INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "MXF",
+      "name": "MEXICO FUND INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "DXYZ",
+      "name": "Destiny Tech100 Inc.",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "TRMD",
+      "name": "TORM plc",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "CRML",
+      "name": "Critical Metals Corp.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    }
+  ],
+  "unresolved": []
+}
