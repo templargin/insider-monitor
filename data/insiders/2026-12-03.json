@@ -1,0 +1,156 @@
+{
+  "url_date": "2026-12-03",
+  "weekday": "Thursday",
+  "filing_dates": [
+    "2026-12-02"
+  ],
+  "generated_at": "2026-12-03T11:33:37+00:00",
+  "tickers": [
+    {
+      "ticker": "WKHS",
+      "name": "Workhorse Group Inc.",
+      "total_value": 364710.43799999997,
+      "ev_basic": 93806758.70776892,
+      "mc_basic": 36610758.70776892,
+      "insiders": [
+        {
+          "reporter_name": "MAGNESS GARY D",
+          "relationship": "10% Owner",
+          "total_value": 364710.43799999997,
+          "shares": 130080.0,
+          "txn_count": 7
+        }
+      ]
+    },
+    {
+      "ticker": "VTVT",
+      "name": "vTv Therapeutics Inc.",
+      "total_value": 293440.28740000003,
+      "ev_basic": 15101811.0,
+      "mc_basic": 92265811.0,
+      "insiders": [
+        {
+          "reporter_name": "BAKER BROS. ADVISORS LP",
+          "relationship": "Director",
+          "total_value": 293440.28740000003,
+          "shares": 14657.0,
+          "txn_count": 12
+        }
+      ]
+    },
+    {
+      "ticker": "CWBC",
+      "name": "Community West Bancshares",
+      "total_value": 155675.0,
+      "ev_basic": 585982724.7761536,
+      "mc_basic": 648331724.7761536,
+      "insiders": [
+        {
+          "reporter_name": "GILL JAGROOP",
+          "relationship": "Director",
+          "total_value": 155675.0,
+          "shares": 6500.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "RAKR",
+      "name": "Rainmaker Worldwide Inc.",
+      "total_value": 120000.0,
+      "ev_basic": 430639.9887287461,
+      "mc_basic": 66502.98872874607,
+      "insiders": [
+        {
+          "reporter_name": "Viva Industries Inc.",
+          "relationship": "10% Owner",
+          "total_value": 120000.0,
+          "shares": 24000000.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "ORBS",
+      "name": "Eightco Holdings Inc.",
+      "total_value": 101356.8996,
+      "ev_basic": 175825504.52715242,
+      "mc_basic": 219778896.52715242,
+      "insiders": [
+        {
+          "reporter_name": "Lee Thomas Jong",
+          "relationship": "Director",
+          "total_value": 101356.8996,
+          "shares": 178571.0,
+          "txn_count": 1
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "DXYZ",
+      "name": "Destiny Tech100 Inc.",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "MXF",
+      "name": "MEXICO FUND INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": null,
+      "name": "John Hancock GA Senior Loan Trust",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": null,
+      "name": "John Hancock GA Mortgage Trust",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": null,
+      "name": "Fidelity Private Credit Fund",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": null,
+      "name": "Calamos Aksia Alternative Credit & Income Fund",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": "BBCI",
+      "name": "Bradbury Capital Inc.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "LAKEX",
+      "name": "Clearlake Private Markets Fund",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    }
+  ],
+  "unresolved": [
+    {
+      "ticker": "PFLT",
+      "name": "PennantPark Floating Rate Capital Ltd.",
+      "cik": "1504619",
+      "reason": "cannot confirm EV < $1,000M for PFLT: EV=$813.9M with $1,285.5M of unexplained_liabilities (up to $2,099.4M)",
+      "transient": false
+    },
+    {
+      "ticker": "PNNT",
+      "name": "PENNANTPARK INVESTMENT CORP",
+      "cik": "1383414",
+      "reason": "cannot confirm EV < $1,000M for PNNT: EV=$419.4M with $613.7M of unexplained_liabilities (up to $1,033.1M)",
+      "transient": false
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:30:39+00:00",
+  "generated_at": "2026-12-03T11:33:37+00:00",
   "entries": [
     {
       "url_date": "2026-08-13",
@@ -4324,11 +4324,11 @@
         ]
       },
       "first_seen": "2026-12-01T11:32:56+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "abandoned": false,
-      "last_tried_date": "2026-12-02",
-      "last_reason": "cannot confirm EV < $1,000M for PNNT: EV=$426.6M with $613.7M of unexplained_liabilities (up to $1,040.3M)",
-      "last_tried": "2026-12-02T11:30:39+00:00"
+      "last_tried_date": "2026-12-03",
+      "last_reason": "cannot confirm EV < $1,000M for PNNT: EV=$419.4M with $613.7M of unexplained_liabilities (up to $1,033.1M)",
+      "last_tried": "2026-12-03T11:30:36+00:00"
     },
     {
       "url_date": "2026-12-01",
@@ -4389,11 +4389,135 @@
         ]
       },
       "first_seen": "2026-12-01T11:32:56+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "abandoned": false,
-      "last_tried_date": "2026-12-02",
-      "last_reason": "cannot confirm EV < $1,000M for PFLT: EV=$816.9M with $1,285.5M of unexplained_liabilities (up to $2,102.4M)",
-      "last_tried": "2026-12-02T11:30:39+00:00"
+      "last_tried_date": "2026-12-03",
+      "last_reason": "cannot confirm EV < $1,000M for PFLT: EV=$813.9M with $1,285.5M of unexplained_liabilities (up to $2,099.4M)",
+      "last_tried": "2026-12-03T11:30:36+00:00"
+    },
+    {
+      "url_date": "2026-12-03",
+      "cik": "1504619",
+      "ticker": "PFLT",
+      "name": "PennantPark Floating Rate Capital Ltd.",
+      "reason": "cannot confirm EV < $1,000M for PFLT: EV=$813.9M with $1,285.5M of unexplained_liabilities (up to $2,099.4M)",
+      "transient": false,
+      "bucket_data": {
+        "ticker": "PFLT",
+        "name": "PennantPark Floating Rate Capital Ltd.",
+        "by_reporter": {
+          "1284937": {
+            "reporter_cik": "1284937",
+            "reporter_name": "PENN ARTHUR H",
+            "relationship": "Director, Officer (Chairman and CEO), Other (Investment Adviser)",
+            "total_value": 263548.0,
+            "shares": 40000.0,
+            "txn_count": 2
+          }
+        },
+        "filings": [
+          {
+            "form_meta": {
+              "reporter_name": "PENN ARTHUR H",
+              "reporter_cik": "1284937",
+              "relationship": "Director, Officer (Chairman and CEO), Other (Investment Adviser)",
+              "issuer_cik": "1504619",
+              "issuer_ticker": "PFLT",
+              "issuer_name": "PennantPark Floating Rate Capital Ltd."
+            },
+            "purchase_txns": [
+              {
+                "table": "nonDerivative",
+                "security_title": "Common Stock",
+                "transaction_date": "2026-11-30",
+                "code": "P",
+                "shares": 20000.0,
+                "price": 6.5702,
+                "total_value": 131404.0,
+                "ownership": "I",
+                "ad_code": "A"
+              },
+              {
+                "table": "nonDerivative",
+                "security_title": "Common Stock",
+                "transaction_date": "2026-12-01",
+                "code": "P",
+                "shares": 20000.0,
+                "price": 6.6072,
+                "total_value": 132144.0,
+                "ownership": "I",
+                "ad_code": "A"
+              }
+            ],
+            "value": 263548.0
+          }
+        ]
+      },
+      "first_seen": "2026-12-03T11:33:37+00:00",
+      "attempts": 0,
+      "abandoned": false
+    },
+    {
+      "url_date": "2026-12-03",
+      "cik": "1383414",
+      "ticker": "PNNT",
+      "name": "PENNANTPARK INVESTMENT CORP",
+      "reason": "cannot confirm EV < $1,000M for PNNT: EV=$419.4M with $613.7M of unexplained_liabilities (up to $1,033.1M)",
+      "transient": false,
+      "bucket_data": {
+        "ticker": "PNNT",
+        "name": "PENNANTPARK INVESTMENT CORP",
+        "by_reporter": {
+          "1284937": {
+            "reporter_cik": "1284937",
+            "reporter_name": "PENN ARTHUR H",
+            "relationship": "Director, Officer (Chairman), Other (CEO/Investment Adviser)",
+            "total_value": 412546.5,
+            "shares": 135000.0,
+            "txn_count": 2
+          }
+        },
+        "filings": [
+          {
+            "form_meta": {
+              "reporter_name": "PENN ARTHUR H",
+              "reporter_cik": "1284937",
+              "relationship": "Director, Officer (Chairman), Other (CEO/Investment Adviser)",
+              "issuer_cik": "1383414",
+              "issuer_ticker": "PNNT",
+              "issuer_name": "PENNANTPARK INVESTMENT CORP"
+            },
+            "purchase_txns": [
+              {
+                "table": "nonDerivative",
+                "security_title": "Common Stock",
+                "transaction_date": "2026-11-30",
+                "code": "P",
+                "shares": 90000.0,
+                "price": 3.0345,
+                "total_value": 273105.0,
+                "ownership": "I",
+                "ad_code": "A"
+              },
+              {
+                "table": "nonDerivative",
+                "security_title": "Common Stock",
+                "transaction_date": "2026-12-01",
+                "code": "P",
+                "shares": 45000.0,
+                "price": 3.0987,
+                "total_value": 139441.5,
+                "ownership": "I",
+                "ad_code": "A"
+              }
+            ],
+            "value": 412546.5
+          }
+        ]
+      },
+      "first_seen": "2026-12-03T11:33:37+00:00",
+      "attempts": 0,
+      "abandoned": false
     }
   ]
 }
