@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:49:30+00:00",
+  "generated_at": "2026-12-04T11:34:41+00:00",
   "entries": [
     {
       "url_date": "2026-08-13",
@@ -4324,11 +4324,11 @@
         ]
       },
       "first_seen": "2026-12-01T11:32:56+00:00",
-      "attempts": 2,
-      "abandoned": false,
-      "last_tried_date": "2026-12-03",
+      "attempts": 3,
+      "abandoned": true,
+      "last_tried_date": "2026-12-04",
       "last_reason": "cannot confirm EV < $1,000M for PNNT: EV=$419.4M with $613.7M of unexplained_liabilities (up to $1,033.1M)",
-      "last_tried": "2026-12-03T12:46:22+00:00"
+      "last_tried": "2026-12-04T11:30:36+00:00"
     },
     {
       "url_date": "2026-12-01",
@@ -4389,11 +4389,11 @@
         ]
       },
       "first_seen": "2026-12-01T11:32:56+00:00",
-      "attempts": 2,
-      "abandoned": false,
-      "last_tried_date": "2026-12-03",
-      "last_reason": "cannot confirm EV < $1,000M for PFLT: EV=$813.9M with $1,285.5M of unexplained_liabilities (up to $2,099.4M)",
-      "last_tried": "2026-12-03T12:46:22+00:00"
+      "attempts": 3,
+      "abandoned": true,
+      "last_tried_date": "2026-12-04",
+      "last_reason": "cannot confirm EV < $1,000M for PFLT: EV=$817.9M with $1,285.5M of unexplained_liabilities (up to $2,103.4M)",
+      "last_tried": "2026-12-04T11:30:36+00:00"
     },
     {
       "url_date": "2026-12-03",
@@ -4454,8 +4454,11 @@
         ]
       },
       "first_seen": "2026-12-03T11:33:37+00:00",
-      "attempts": 1,
-      "abandoned": false
+      "attempts": 2,
+      "abandoned": false,
+      "last_tried_date": "2026-12-04",
+      "last_reason": "cannot confirm EV < $1,000M for PFLT: EV=$817.9M with $1,285.5M of unexplained_liabilities (up to $2,103.4M)",
+      "last_tried": "2026-12-04T11:30:36+00:00"
     },
     {
       "url_date": "2026-12-03",
@@ -4516,7 +4519,93 @@
         ]
       },
       "first_seen": "2026-12-03T11:33:37+00:00",
-      "attempts": 1,
+      "attempts": 2,
+      "abandoned": false,
+      "last_tried_date": "2026-12-04",
+      "last_reason": "cannot confirm EV < $1,000M for PNNT: EV=$419.4M with $613.7M of unexplained_liabilities (up to $1,033.1M)",
+      "last_tried": "2026-12-04T11:30:36+00:00"
+    },
+    {
+      "url_date": "2026-12-04",
+      "cik": "1791942",
+      "ticker": "JBS",
+      "name": "JBS N.V.",
+      "reason": "no us-gaap balance sheet for JBS",
+      "transient": false,
+      "bucket_data": {
+        "ticker": "JBS",
+        "name": "JBS N.V.",
+        "by_reporter": {
+          "1479205": {
+            "reporter_cik": "1479205",
+            "reporter_name": "Batista Joesley Mendonca",
+            "relationship": "Director",
+            "total_value": 4746105.0,
+            "shares": 384300.0,
+            "txn_count": 1
+          },
+          "1479450": {
+            "reporter_cik": "1479450",
+            "reporter_name": "Batista Wesley Mendonca",
+            "relationship": "Director",
+            "total_value": 4746105.0,
+            "shares": 384300.0,
+            "txn_count": 1
+          }
+        },
+        "filings": [
+          {
+            "form_meta": {
+              "reporter_name": "Batista Joesley Mendonca",
+              "reporter_cik": "1479205",
+              "relationship": "Director",
+              "issuer_cik": "1791942",
+              "issuer_ticker": "JBS",
+              "issuer_name": "JBS N.V."
+            },
+            "purchase_txns": [
+              {
+                "table": "nonDerivative",
+                "security_title": "Class A Common Shares",
+                "transaction_date": "2026-12-01",
+                "code": "P",
+                "shares": 384300.0,
+                "price": 12.35,
+                "total_value": 4746105.0,
+                "ownership": "I",
+                "ad_code": "A"
+              }
+            ],
+            "value": 4746105.0
+          },
+          {
+            "form_meta": {
+              "reporter_name": "Batista Wesley Mendonca",
+              "reporter_cik": "1479450",
+              "relationship": "Director",
+              "issuer_cik": "1791942",
+              "issuer_ticker": "JBS",
+              "issuer_name": "JBS N.V."
+            },
+            "purchase_txns": [
+              {
+                "table": "nonDerivative",
+                "security_title": "Class A Common Shares",
+                "transaction_date": "2026-12-01",
+                "code": "P",
+                "shares": 384300.0,
+                "price": 12.35,
+                "total_value": 4746105.0,
+                "ownership": "I",
+                "ad_code": "A"
+              }
+            ],
+            "value": 4746105.0
+          }
+        ]
+      },
+      "first_seen": "2026-12-04T11:34:41+00:00",
+      "attempts": 0,
       "abandoned": false
     }
   ]

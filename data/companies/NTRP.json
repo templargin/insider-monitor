@@ -3,7 +3,245 @@
   "cik": "788611",
   "name": "NextTrip, Inc.",
   "description": "NextTrip, Inc., a technology-driven travel company, develops an integrated travel booking and media platform to connect leisure, group, and business travelers in the United States and internationally. It operates in two segments, Travel and Media. The Travel segment offers NXT2.0, a travel booking engine that supports direct-to-consumer and advisor-assisted booking across leisure, luxury, cruise, group, and business travel verticals; Five Star Alliance for luxury and cruise bookings; TA Pipeline, a group-travel agency platform that provides end-to-end solutions for conferences, conventions, destination weddings, and affinity groups; JournyGO, an agentic AI-powered consumer engagement and booking ecosystem; and Travel Magazine Pro, a digital editorial, advisor-engagement, and travel-commerce platform. Its Media segment includes JOURNY.tv, a travel media network, as well as TravelMagazine.com, an online travel publication that offers articles, guides, destination inspiration, hotel and restaurant recommendations, and general travel advice. The company was formerly known as Sigma Additive Solutions, Inc. and changed its name to NextTrip, Inc. in March 2024. NextTrip, Inc. is based in Santa Fe, New Mexico.",
+  "ownership": {
+    "inst_pct": 0.047470003,
+    "insider_pct": 0.38643003,
+    "inst_count": 23,
+    "analyst_count": 3,
+    "rec_mean": 1.0,
+    "rec_key": "strong_buy",
+    "target_mean": 7.0,
+    "short_pct_float": 0.019299999,
+    "shares_short": 225524,
+    "short_days_to_cover": 3.47,
+    "short_as_of": "2026-11-13",
+    "as_of": "2026-12-04"
+  },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-03",
+      "reporter_name": "KERBY WILLIAM",
+      "relationship": "Director, Officer (Chief executive officer)",
+      "transaction_date": "2026-11-30",
+      "code": "P",
+      "shares": 161290.0,
+      "price": 0.93,
+      "total_value": 149999.7,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001493152-26-055246"
+    },
+    {
+      "date_filed": "2026-12-03",
+      "reporter_name": "KERBY WILLIAM",
+      "relationship": "Director, Officer (Chief executive officer)",
+      "transaction_date": "2026-11-30",
+      "code": "P",
+      "shares": 946236.0,
+      "price": 0.93,
+      "total_value": 879999.4800000001,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001493152-26-055246"
+    },
+    {
+      "date_filed": "2026-12-03",
+      "reporter_name": "KERBY WILLIAM",
+      "relationship": "Director, Officer (Chief executive officer)",
+      "transaction_date": "2026-11-30",
+      "code": "P",
+      "shares": 161290.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock Purchase Warrant",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001493152-26-055246"
+    },
+    {
+      "date_filed": "2026-12-03",
+      "reporter_name": "KERBY WILLIAM",
+      "relationship": "Director, Officer (Chief executive officer)",
+      "transaction_date": "2026-11-30",
+      "code": "P",
+      "shares": 946236.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock Purchase Warrant",
+      "table": "derivative",
+      "ownership": "I",
+      "accession": "0001493152-26-055246"
+    },
+    {
+      "date_filed": "2026-12-02",
+      "reporter_name": "KERBY WILLIAM",
+      "relationship": "Director, Officer (Chief executive officer)",
+      "transaction_date": "2026-11-30",
+      "code": "S",
+      "shares": 161290.0,
+      "price": 0.93,
+      "total_value": 149999.7,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001493152-26-055064"
+    },
+    {
+      "date_filed": "2026-12-02",
+      "reporter_name": "KERBY WILLIAM",
+      "relationship": "Director, Officer (Chief executive officer)",
+      "transaction_date": "2026-11-30",
+      "code": "S",
+      "shares": 946236.0,
+      "price": 0.93,
+      "total_value": 879999.4800000001,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001493152-26-055064"
+    },
+    {
+      "date_filed": "2026-12-02",
+      "reporter_name": "KERBY WILLIAM",
+      "relationship": "Director, Officer (Chief executive officer)",
+      "transaction_date": "2026-11-30",
+      "code": "S",
+      "shares": 161290.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock Purchase Warrant",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001493152-26-055064"
+    },
+    {
+      "date_filed": "2026-12-02",
+      "reporter_name": "KERBY WILLIAM",
+      "relationship": "Director, Officer (Chief executive officer)",
+      "transaction_date": "2026-11-30",
+      "code": "S",
+      "shares": 946236.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock Purchase Warrant",
+      "table": "derivative",
+      "ownership": "I",
+      "accession": "0001493152-26-055064"
+    },
+    {
+      "date_filed": "2026-10-13",
+      "reporter_name": "McMahon John Patrick",
+      "relationship": "Officer (COO - Travel Division)",
+      "transaction_date": "2026-10-09",
+      "code": "S",
+      "shares": -20000.0,
+      "price": 2.1713,
+      "total_value": -43426.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001437749-26-032592"
+    },
+    {
+      "date_filed": "2026-10-13",
+      "reporter_name": "McMahon John Patrick",
+      "relationship": "Officer (COO - Travel Division)",
+      "transaction_date": "2026-10-09",
+      "code": "S",
+      "shares": -20000.0,
+      "price": 2.02,
+      "total_value": -40400.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001437749-26-032592"
+    },
+    {
+      "date_filed": "2026-10-13",
+      "reporter_name": "McMahon John Patrick",
+      "relationship": "Officer (COO - Travel Division)",
+      "transaction_date": "2026-10-08",
+      "code": "S",
+      "shares": -20000.0,
+      "price": 1.9476,
+      "total_value": -38952.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001437749-26-032592"
+    },
+    {
+      "date_filed": "2026-10-13",
+      "reporter_name": "McMahon John Patrick",
+      "relationship": "Officer (COO - Travel Division)",
+      "transaction_date": "2026-10-08",
+      "code": "S",
+      "shares": -20000.0,
+      "price": 1.9141,
+      "total_value": -38282.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001437749-26-032592"
+    },
+    {
+      "date_filed": "2026-09-22",
+      "reporter_name": "Kaplan Andrew Jay",
+      "relationship": "Director",
+      "transaction_date": "2026-09-17",
+      "code": "P",
+      "shares": 52910.0,
+      "price": 1.89,
+      "total_value": 99999.9,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001493152-26-043791"
+    },
+    {
+      "date_filed": "2026-09-22",
+      "reporter_name": "Kaplan Andrew Jay",
+      "relationship": "Director",
+      "transaction_date": "2026-09-17",
+      "code": "J",
+      "shares": 52910.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Warrant",
+      "table": "derivative",
+      "ownership": "I",
+      "accession": "0001493152-26-043791"
+    },
+    {
+      "date_filed": "2026-08-27",
+      "reporter_name": "Monaco Donald P",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-08-25",
+      "code": "J",
+      "shares": 3612.0,
+      "price": 1000.0,
+      "total_value": 3612000.0,
+      "security_title": "Series B Convertible Preferred Stock",
+      "table": "derivative",
+      "ownership": "I",
+      "accession": "0001493152-26-040467"
+    },
+    {
+      "date_filed": "2026-08-04",
+      "reporter_name": "Monaco Donald P",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-07-31",
+      "code": "J",
+      "shares": 17886.0,
+      "price": 1.62,
+      "total_value": 28975.320000000003,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001493152-26-036071"
+    },
     {
       "date_filed": "2026-06-22",
       "reporter_name": "Jiang David T",
@@ -790,17 +1028,17 @@
     }
   ],
   "valuation": {
-    "share_price": 1.9996999502182007,
-    "shares_basic": 14493468,
-    "shares_basic_as_of": "2026-05-28",
-    "options": 914825,
+    "share_price": 1.0099999904632568,
+    "shares_basic": 15229900,
+    "shares_basic_as_of": "2026-10-14",
+    "options": 939825,
     "warrants": 2190000,
-    "cash": 1696090,
-    "debt": 3098179,
-    "ttm_revenue": 501423.0,
-    "mc_basic": 28982587.238089085,
-    "ev_basic": 30384676.238089085,
-    "debt_flag": null
+    "cash": 1145136,
+    "debt": 3603232,
+    "debt_flag": null,
+    "ttm_revenue": 4817475.0,
+    "mc_basic": 15382198.854756355,
+    "ev_basic": 17840294.854756355
   },
   "financials": {
     "income_statement": {
@@ -824,6 +1062,7 @@
           "",
           "Other Income / (Expense)",
           "Pretax Income",
+          "Tax Provision",
           "Net Income",
           "Net Margin %",
           "",
@@ -833,47 +1072,47 @@
           "Basic Avg Shares"
         ],
         "periods": [
+          "8/31/26",
           "5/31/26",
           "2/28/26",
-          "11/30/25",
-          "8/31/25"
+          "11/30/25"
         ],
         "data": [
           [
+            546687,
             1451735,
             1618923,
-            1200130,
-            757648
+            1200130
           ],
           [
+            -27.844196777395307,
             945.715170680055,
             1838.899601183276,
-            1507.9989281168353,
-            390.39340315084985
+            1507.9989281168353
           ],
           [
+            370711,
             1243636,
             1388396,
-            982652,
-            592073
+            982652
           ],
           [
+            175976,
             208099,
             230527,
-            217478,
-            165575
+            217478
           ],
           [
+            6.281745432583421,
             434.8763686834935,
             2708.9520144861926,
-            10377.788279773156,
-            17401.46290491118
+            10377.788279773156
           ],
           [
+            32.189534413659004,
             14.334503197897687,
             14.23952837781661,
-            18.12120353628357,
-            21.853816020104322
+            18.12120353628357
           ],
           [
             null,
@@ -882,16 +1121,16 @@
             null
           ],
           [
+            166807,
             169474,
             240535,
-            122174,
-            206180
+            122174
           ],
           [
+            3493131,
             3121852,
             5668307,
-            3302260,
-            3368452
+            3302260
           ],
           [
             null,
@@ -900,34 +1139,34 @@
             null
           ],
           [
+            -3317155,
             -2913753,
             -5437780,
-            -3084782,
-            -3202877
+            -3084782
           ],
           [
+            -3.5679796632839786,
             37.20003957120846,
             -145.1429261818549,
-            -73.93487666102631,
-            -117.98777914805225
+            -73.93487666102631
           ],
           [
+            -606.7740773056612,
             -200.7083248664529,
             -335.8887359065255,
-            -257.03732095689634,
-            -422.73945156589866
+            -257.03732095689634
           ],
           [
+            -2980486,
             -2577084,
             -5035878,
-            -2812154,
-            -2986252
+            -2812154
           ],
           [
+            -545.1905752286043,
             -177.51752213730467,
             -311.0634662673889,
-            -234.3207819152925,
-            -394.14767807741856
+            -234.3207819152925
           ],
           [
             null,
@@ -936,28 +1175,34 @@
             null
           ],
           [
+            null,
             null,
             32316329,
+            null
+          ],
+          [
+            -3723683,
+            -3125469,
+            26878549,
+            -3275566
+          ],
+          [
+            0,
+            null,
             null,
             null
           ],
           [
+            -3723683,
             -3125469,
             26878549,
-            -3275566,
-            -2898155
+            -3275566
           ],
           [
-            -3125469,
-            26878549,
-            -3275566,
-            -2898155
-          ],
-          [
+            -681.1361894466121,
             -215.29197821916534,
             1660.2734657547023,
-            -272.9342654545758,
-            -382.51998289443117
+            -272.9342654545758
           ],
           [
             null,
@@ -966,28 +1211,28 @@
             null
           ],
           [
+            null,
             -0.22,
             -0.43000000000000016,
-            -0.37,
-            -0.39
+            -0.37
           ],
           [
+            -0.25,
             -0.22,
             -0.43000000000000016,
-            -0.37,
-            -0.39
+            -0.37
           ],
           [
+            null,
             14316703,
             null,
-            8965103,
-            7925763
+            8965103
           ],
           [
+            14833509,
             14316703,
             null,
-            8965103,
-            7925763
+            8965103
           ]
         ]
       },
@@ -1029,42 +1274,42 @@
         ],
         "data": [
           [
-            5028436,
+            4817475,
             3715528,
             501423,
             458752,
             382832
           ],
           [
-            35.33570464278563,
+            29.657884424501713,
             640.9967233254158,
             9.301539829799108,
             19.83115309065073,
             null
           ],
           [
-            4206757,
+            3985395,
             3063042,
             498121,
             397532,
             354921
           ],
           [
-            821679,
+            832080,
             652486,
             3302,
             61220,
             27911
           ],
           [
-            25.930518049429413,
+            27.52457523992852,
             19660.327074500303,
             -94.6063377981052,
             119.3400451434918,
             null
           ],
           [
-            16.340647469710262,
+            17.27211869288372,
             17.5610572709989,
             0.658525835472246,
             13.344900948660714,
@@ -1078,14 +1323,14 @@
             null
           ],
           [
-            738363,
+            698990,
             689513,
             402507,
             636356,
             916698
           ],
           [
-            15460871,
+            15585550,
             17017660,
             7416731,
             5740577,
@@ -1099,35 +1344,35 @@
             null
           ],
           [
-            -14639192,
+            -14753470,
             -16365174,
             -7413429,
             -5679357,
             -4951855
           ],
           [
-            10.546676741719947,
+            9.84837680308196,
             -120.75039769046145,
             -30.53289307222631,
             -14.691504496799684,
             null
           ],
           [
-            -291.12813606457354,
+            -306.24902049310066,
             -440.4535236983815,
             -1478.478051465529,
             -1238.0015781947545,
             -1293.4799076357253
           ],
           [
-            -13411368,
+            -13405602,
             -15267370,
             -6700193,
             -4210595,
             -4244617
           ],
           [
-            -266.710523908428,
+            -278.27029719925895,
             -410.9071442874337,
             -1336.2356732738626,
             -917.8368704659598,
@@ -1148,28 +1393,28 @@
             72347
           ],
           [
-            32218551,
+            31507301,
             32612770,
             -2706655,
             -1418581,
             null
           ],
           [
-            17579359,
+            16753831,
             16247596,
             -10120084,
             -7332151,
             -5033496
           ],
           [
-            17579359,
+            16753831,
             16247596,
             -10120084,
             -7332151,
             -5033496
           ],
           [
-            349.59894090329476,
+            347.77203825655556,
             437.2890205645066,
             -2018.2727956236552,
             -1598.2820783342634,
@@ -1183,28 +1428,28 @@
             null
           ],
           [
-            -1.4100000000000001,
+            null,
             1.82,
             -2.23,
             -32.12,
             -70.32
           ],
           [
-            -1.4100000000000001,
+            -1.2700000000000002,
             1.82,
             -2.23,
             -32.12,
             -70.32
           ],
           [
-            14316703,
+            null,
             8930520,
             4566787,
             228274,
             71581
           ],
           [
-            14316703,
+            14833509,
             8930520,
             4566787,
             228274,
@@ -1239,35 +1484,35 @@
           "Total Equity"
         ],
         "periods": [
+          "8/31/26",
           "5/31/26",
           "2/28/26",
-          "11/30/25",
-          "8/31/25"
+          "11/30/25"
         ],
         "data": [
           [
+            1145136,
             803490,
             1696090,
-            2427299,
-            1837654
+            2427299
           ],
           [
+            185806,
             252375,
             119168,
-            372438,
-            266916
+            372438
           ],
           [
+            1682199,
             1436115,
             1336026,
-            1501534,
-            1418173
+            1501534
           ],
           [
+            3013141,
             2491980,
             3151284,
-            4301271,
-            3522743
+            4301271
           ],
           [
             null,
@@ -1276,10 +1521,10 @@
             null
           ],
           [
+            344,
             974,
             1603,
-            2232,
-            2861
+            2232
           ],
           [
             3123684,
@@ -1288,28 +1533,28 @@
             3123684
           ],
           [
+            4055746,
             4159741,
             4258220,
-            3809004,
-            4081003
+            3809004
           ],
           [
+            null,
             2502000,
             2502000,
-            2415000,
             2415000
           ],
           [
+            2618967,
             null,
             null,
-            773742,
-            763742
+            773742
           ],
           [
+            12811882,
             12318546,
             13076958,
-            14424933,
-            13909033
+            14424933
           ],
           [
             null,
@@ -1318,38 +1563,38 @@
             null
           ],
           [
+            998301,
             959794,
             725541,
-            1238095,
-            1377016
+            1238095
           ],
           [
+            5210441,
             3131615,
             3186747,
-            3813300,
-            3623374
+            3813300
           ],
           [
+            6208742,
             4091409,
             3912288,
-            5051395,
-            5000390
+            5051395
           ],
           [
+            1811008,
             3330110,
             3403269,
-            3098358,
-            2930107
+            3098358
           ],
           [
+            8019750,
             7421519,
             7315557,
-            8149753,
-            7930497
+            8149753
           ],
           [
+            0,
             1194997,
-            387000,
             387000,
             387000
           ],
@@ -1360,16 +1605,16 @@
             null
           ],
           [
+            -57494576,
             -53742579,
             -50597419,
-            -45239191,
-            -41952936
+            -45239191
           ],
           [
+            4792132,
             3702030,
             5374401,
-            5888180,
-            5591536
+            5888180
           ]
         ]
       },
@@ -1409,28 +1654,28 @@
         ],
         "data": [
           [
-            803490,
+            1145136,
             1696090,
             1062367,
             323805,
             282475
           ],
           [
-            252375,
+            185806,
             119168,
             22567,
             34082,
             null
           ],
           [
-            1436115,
+            1682199,
             1336026,
             1380575,
             1340921,
             1942521
           ],
           [
-            2491980,
+            3013141,
             3151284,
             2465509,
             1698808,
@@ -1444,7 +1689,7 @@
             null
           ],
           [
-            974,
+            344,
             1603,
             4119,
             6642,
@@ -1465,28 +1710,28 @@
             null
           ],
           [
-            4159741,
+            4055746,
             4258220,
             2127368,
             2173420,
             2607670
           ],
           [
-            2502000,
+            null,
             2502000,
             3407610,
             null,
             null
           ],
           [
-            null,
+            2618967,
             null,
             763742,
             null,
             null
           ],
           [
-            12318546,
+            12811882,
             13076958,
             9936153,
             5088842,
@@ -1500,7 +1745,7 @@
             null
           ],
           [
-            959794,
+            998301,
             725541,
             1184404,
             531847,
@@ -1514,14 +1759,14 @@
             149339
           ],
           [
-            3131615,
+            5210441,
             3186747,
             1386682,
             1428966,
             3867175
           ],
           [
-            4091409,
+            6208742,
             3912288,
             2571086,
             1960813,
@@ -1535,21 +1780,21 @@
             864575
           ],
           [
-            3330110,
+            1811008,
             3403269,
             null,
             null,
             null
           ],
           [
-            7421519,
+            8019750,
             7315557,
             2571086,
             1960813,
             5400225
           ],
           [
-            1194997,
+            0,
             387000,
             null,
             null,
@@ -1563,14 +1808,14 @@
             null
           ],
           [
-            -53742579,
+            -57494576,
             -50597419,
             -34349823,
             -24151139,
             -16811863
           ],
           [
-            3702030,
+            4792132,
             5374401,
             7365067,
             3128029,
@@ -1596,41 +1841,41 @@
           "Financing Cash Flow"
         ],
         "periods": [
+          "8/31/26",
           "5/31/26",
           "2/28/26",
-          "11/30/25",
-          "8/31/25"
+          "11/30/25"
         ],
         "data": [
           [
+            -3723683,
             -3125469,
             26878549,
-            -3275566,
-            -2898155
+            -3275566
           ],
           [
             336669,
+            336669,
             401902,
-            272628,
-            216625
+            272628
           ],
           [
+            0,
             -13660,
             54800,
-            0,
             0
           ],
           [
+            926697,
             459121,
             -29445854,
-            1022361,
-            3253905
+            1022361
           ],
           [
+            -2460317,
             -2343339,
             -2110603,
-            -1980577,
-            572375
+            -1980577
           ],
           [
             null,
@@ -1639,16 +1884,16 @@
             null
           ],
           [
+            null,
             null,
             -969800,
-            null,
             null
           ],
           [
+            26242,
             -237561,
             -969800,
-            0,
-            -470665
+            0
           ],
           [
             null,
@@ -1657,22 +1902,22 @@
             null
           ],
           [
+            50050,
             150100,
             3000000,
-            1815300,
-            null
+            1815300
           ],
           [
+            2725671,
             1538200,
             -650806,
-            754922,
-            1605038
+            754922
           ],
           [
+            2775721,
             1688300,
             2349194,
-            2570222,
-            1605038
+            2570222
           ]
         ]
       },
@@ -1703,14 +1948,14 @@
         ],
         "data": [
           [
-            17579359,
+            16753831,
             16247596,
             -10120084,
             -7332151,
             -5033496
           ],
           [
-            1227824,
+            1347868,
             1097804,
             713236,
             1468762,
@@ -1724,14 +1969,14 @@
             null
           ],
           [
-            -24710467,
+            -27037675,
             -22099988,
             4258820,
             15468,
             533658
           ],
           [
-            -5862144,
+            -8894836,
             -4561463,
             -5080154,
             -5731409,
@@ -1752,14 +1997,14 @@
             -2928
           ],
           [
-            -1678026,
+            -1181119,
             -2721968,
             -1033751,
             990188,
             -4288002
           ],
           [
-            -1678026,
+            -1181119,
             -2721968,
             -1033751,
             980935,
@@ -1773,21 +2018,21 @@
             null
           ],
           [
-            null,
+            5015450,
             5301800,
             null,
             1905970,
             null
           ],
           [
-            8212754,
+            4367987,
             2615354,
             6852467,
             2885834,
             8134955
           ],
           [
-            8212754,
+            9383437,
             7917154,
             6852467,
             4791804,
@@ -1823,17 +2068,17 @@
           "ROA %"
         ],
         "periods": [
+          "8/31/26",
           "5/31/26",
           "2/28/26",
-          "11/30/25",
-          "8/31/25"
+          "11/30/25"
         ],
         "data": [
           [
+            0.48530620212597014,
             0.609076237550438,
             0.8054836453758005,
-            0.8515016149004384,
-            0.7044936494953393
+            0.8515016149004384
           ],
           [
             null,
@@ -1848,16 +2093,16 @@
             null
           ],
           [
+            -545.1905752286043,
             -177.51752213730467,
             -311.0634662673889,
-            -234.3207819152925,
-            -394.14767807741856
+            -234.3207819152925
           ],
           [
+            -3195601,
             -1599429,
             -761004,
-            -750124,
-            -1477647
+            -750124
           ],
           [
             null,
@@ -1866,16 +2111,16 @@
             null
           ],
           [
+            -77.70409913583349,
             -84.42581502581017,
             500.1217624066384,
-            -55.629515402042735,
-            -51.83110687295942
+            -55.629515402042735
           ],
           [
+            -29.064293598707824,
             -25.372060955895282,
             205.54129637794966,
-            -22.707668728859954,
-            -20.8364952473691
+            -22.707668728859954
           ]
         ]
       },
@@ -1899,7 +2144,7 @@
         ],
         "data": [
           [
-            0.609076237550438,
+            0.48530620212597014,
             0.8054836453758005,
             0.9589368072479878,
             0.8663794048693068,
@@ -1920,14 +2165,14 @@
             null
           ],
           [
-            -266.710523908428,
+            -278.27029719925895,
             -410.9071442874337,
             -1336.2356732738626,
             -917.8368704659598,
             -1108.7414322731643
           ],
           [
-            -1599429,
+            -3195601,
             -761004,
             -105577,
             -262005,
@@ -1941,14 +2186,14 @@
             null
           ],
           [
-            474.85728100528627,
+            349.6112168863462,
             302.3145463094399,
             -137.40654362003767,
             -234.40163118692314,
             -1039.7422073495693
           ],
           [
-            142.7064444131637,
+            130.7679152836406,
             124.24599054306054,
             -101.8511289027051,
             -144.0828974450376,
@@ -1958,24 +2203,5 @@
       }
     }
   },
-  "last_updated": "2026-06-23T13:27:54+00:00",
-  "ownership": {
-    "inst_pct": 0.08495,
-    "insider_pct": 0.438,
-    "inst_count": 16,
-    "analyst_count": 3,
-    "rec_mean": 1.0,
-    "rec_key": "strong_buy",
-    "target_mean": 6.83333,
-    "short_pct_float": 0.0095,
-    "shares_short": 82598,
-    "short_days_to_cover": 1.06,
-    "short_as_of": "2026-06-29",
-    "as_of": "2026-07-13"
-  },
-  "screen": {
-    "qualifies": true,
-    "reason": null,
-    "checked_at": "2026-07-15T16:49:40+00:00"
-  }
+  "last_updated": "2026-12-04T11:36:21+00:00"
 }

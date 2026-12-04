@@ -5,7 +5,7 @@
   "description": "Lee Enterprises, Incorporated, a digital-first subscription and marketing services company, provides local news and information, and advertising services in the United States. The company offers digital subscription platforms; daily and weekly newspapers; and niche products for national and international news are accessible across digital and print formats through websites and mobile applications. It also provides subscription services through digital and print subscriptions; and omni-channel marketing solutions, including digital, print, programmatic, video, and social media campaigns. In addition, the company offers commercial printing, distribution, and other digital services through SaaS content management solution. Lee Enterprises, Incorporated was founded in 1890 and is based in Davenport, Iowa.",
   "ownership": {
     "inst_pct": 0.22684,
-    "insider_pct": 0.73246,
+    "insider_pct": 0.73370004,
     "inst_count": 92,
     "analyst_count": null,
     "rec_mean": null,
@@ -15,9 +15,135 @@
     "shares_short": 495388,
     "short_days_to_cover": 13.67,
     "short_as_of": "2026-11-13",
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-04"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-03",
+      "reporter_name": "Hoffmann David Henry",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-12-03",
+      "code": "P",
+      "shares": 10029.0,
+      "price": 6.99,
+      "total_value": 70102.71,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001183010-26-000074"
+    },
+    {
+      "date_filed": "2026-12-03",
+      "reporter_name": "Hoffmann David Henry",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-12-02",
+      "code": "P",
+      "shares": 10029.0,
+      "price": 7.13,
+      "total_value": 71506.77,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001183010-26-000074"
+    },
+    {
+      "date_filed": "2026-12-03",
+      "reporter_name": "McIntosh Madeline E.",
+      "relationship": "Director",
+      "transaction_date": "2026-12-01",
+      "code": "A",
+      "shares": 6196.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001183010-26-000078"
+    },
+    {
+      "date_filed": "2026-12-03",
+      "reporter_name": "McAlmont Shaun",
+      "relationship": "Director",
+      "transaction_date": "2026-12-01",
+      "code": "A",
+      "shares": 6378.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001183010-26-000077"
+    },
+    {
+      "date_filed": "2026-12-03",
+      "reporter_name": "KRUSZEWSKI RONALD J",
+      "relationship": "Director",
+      "transaction_date": "2026-12-01",
+      "code": "A",
+      "shares": 5831.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001183010-26-000076"
+    },
+    {
+      "date_filed": "2026-12-03",
+      "reporter_name": "Hoffmann Gregory David",
+      "relationship": "Director",
+      "transaction_date": "2026-12-01",
+      "code": "A",
+      "shares": 5831.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001183010-26-000075"
+    },
+    {
+      "date_filed": "2026-12-03",
+      "reporter_name": "Hoffmann David Henry",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-12-01",
+      "code": "A",
+      "shares": 9111.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001183010-26-000074"
+    },
+    {
+      "date_filed": "2026-12-03",
+      "reporter_name": "Hoffmann David Henry",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-12-01",
+      "code": "P",
+      "shares": 10029.0,
+      "price": 7.14,
+      "total_value": 71607.06,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001183010-26-000074"
+    },
+    {
+      "date_filed": "2026-12-03",
+      "reporter_name": "Fletcher Steven C.",
+      "relationship": "Director",
+      "transaction_date": "2026-12-01",
+      "code": "A",
+      "shares": 7107.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001183010-26-000073"
+    },
     {
       "date_filed": "2026-11-30",
       "reporter_name": "Hoffmann David Henry",
@@ -2484,7 +2610,7 @@
     }
   ],
   "valuation": {
-    "share_price": 6.860000133514404,
+    "share_price": 7.03000020980835,
     "shares_basic": 22292044,
     "shares_basic_as_of": "2026-07-31",
     "options": 32000,
@@ -2493,8 +2619,8 @@
     "debt": 454715000,
     "debt_flag": null,
     "ttm_revenue": 517102000.0,
-    "mc_basic": 152923424.81630898,
-    "ev_basic": 548210424.816309
+    "mc_basic": 156713073.99705696,
+    "ev_basic": 552000073.997057
   },
   "financials": {
     "income_statement": {
@@ -3658,5 +3784,5 @@
       }
     }
   },
-  "last_updated": "2026-12-01T11:34:14+00:00"
+  "last_updated": "2026-12-04T11:35:33+00:00"
 }

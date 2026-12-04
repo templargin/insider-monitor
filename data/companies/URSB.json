@@ -1,0 +1,672 @@
+{
+  "ticker": "URSB",
+  "cik": "2084261",
+  "name": "URSB Bancorp, Inc.",
+  "description": "URSB Bancorp, Inc. operates as the bank holding company for United Roosevelt Savings Bank that provides various banking products and services. It offers various savings, certificates of deposits, statement and passbook savings, money market accounts, retirement, and holiday and vacation club; and checking. It also provides home, business, term, commercial real estate, and construction loans; home equity and letter of credit; credit and debit cards. In addition, the company provides various services such as online and mobile banking, e-statement, merchant services, remote deposits, ATMs, and safe deposit boxes. The company was founded in 1914 and is headquartered in Carteret, New Jersey.",
+  "ownership": {
+    "inst_pct": 0.09558,
+    "insider_pct": 0.07885,
+    "inst_count": 1,
+    "analyst_count": null,
+    "rec_mean": null,
+    "rec_key": null,
+    "target_mean": null,
+    "short_pct_float": null,
+    "shares_short": null,
+    "short_days_to_cover": null,
+    "short_as_of": null,
+    "as_of": "2026-12-04"
+  },
+  "form4_filings": [
+    {
+      "date_filed": "2026-12-03",
+      "reporter_name": "Van Steyn David",
+      "relationship": "Officer (CFO & Treasurer)",
+      "transaction_date": "2026-12-02",
+      "code": "P",
+      "shares": 1339.0,
+      "price": 14.9223,
+      "total_value": 19980.9597,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001437749-26-038813"
+    },
+    {
+      "date_filed": "2026-12-03",
+      "reporter_name": "Totten Kenneth R.",
+      "relationship": "Director, Officer (President & CEO), Other (Chairman of the Board)",
+      "transaction_date": "2026-12-02",
+      "code": "P",
+      "shares": 21516.0,
+      "price": 14.9223,
+      "total_value": 321068.2068,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001437749-26-038812"
+    },
+    {
+      "date_filed": "2026-06-10",
+      "reporter_name": "Kwasnik John F.",
+      "relationship": "Director",
+      "transaction_date": "2026-06-08",
+      "code": "P",
+      "shares": 500.0,
+      "price": 11.37,
+      "total_value": 5685.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001437749-26-020130"
+    }
+  ],
+  "valuation": {
+    "share_price": 15.0,
+    "shares_basic": 2334375,
+    "shares_basic_as_of": "2026-11-13",
+    "options": null,
+    "warrants": null,
+    "cash": 10769000,
+    "debt": 37072000,
+    "debt_flag": {
+      "reason": "financial_institution",
+      "amount": null,
+      "concept": null
+    },
+    "ttm_revenue": 20680000.0,
+    "mc_basic": 35015625.0,
+    "ev_basic": 61318625.0
+  },
+  "financials": {
+    "income_statement": {
+      "quarterly": {
+        "labels": [
+          "Total Revenue",
+          "Revenue YoY %",
+          "",
+          "SG&A",
+          "",
+          "Interest Expense",
+          "Pretax Income",
+          "Tax Provision",
+          "Net Income",
+          "Net Margin %",
+          "",
+          "Diluted EPS",
+          "Basic EPS",
+          "Diluted Avg Shares",
+          "Basic Avg Shares"
+        ],
+        "periods": [
+          "9/30/26",
+          "6/30/26",
+          "3/31/26",
+          "9/30/25"
+        ],
+        "data": [
+          [
+            5735000,
+            5153000,
+            5177000,
+            4615000
+          ],
+          [
+            32.84688441047023,
+            29.667840966280824,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            2437000,
+            2270000,
+            2377000,
+            1825000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            2813000,
+            2503000,
+            2512000,
+            2176000
+          ],
+          [
+            338000,
+            274000,
+            177000,
+            142000
+          ],
+          [
+            65000,
+            49000,
+            22000,
+            18000
+          ],
+          [
+            273000,
+            225000,
+            155000,
+            124000
+          ],
+          [
+            4.760244115082825,
+            4.366388511546671,
+            2.9940119760479043,
+            2.6868905742145177
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            0.13,
+            0.11,
+            0.07,
+            null
+          ],
+          [
+            0.13,
+            0.11,
+            0.07,
+            null
+          ],
+          [
+            2117028,
+            2113927,
+            2147625,
+            null
+          ],
+          [
+            2117028,
+            2113927,
+            2147625,
+            null
+          ]
+        ]
+      },
+      "annual": {
+        "labels": [
+          "Total Revenue",
+          "",
+          "SG&A",
+          "",
+          "Interest Expense",
+          "Pretax Income",
+          "Tax Provision",
+          "Net Income",
+          "Net Margin %"
+        ],
+        "periods": [
+          "LTM"
+        ],
+        "data": [
+          [
+            20680000
+          ],
+          [
+            null
+          ],
+          [
+            8909000
+          ],
+          [
+            null
+          ],
+          [
+            10004000
+          ],
+          [
+            931000
+          ],
+          [
+            154000
+          ],
+          [
+            777000
+          ],
+          [
+            3.7572533849129592
+          ]
+        ]
+      }
+    },
+    "balance_sheet": {
+      "quarterly": {
+        "labels": [
+          "Cash & Equivalents",
+          "",
+          "Net PPE",
+          "Other Assets",
+          "Total Assets",
+          "",
+          "Other Liabilities",
+          "Total Liabilities",
+          "",
+          "Retained Earnings",
+          "Total Equity"
+        ],
+        "periods": [
+          "9/30/26",
+          "6/30/26",
+          "3/31/26",
+          "9/30/25"
+        ],
+        "data": [
+          [
+            10769000,
+            6045000,
+            17996000,
+            9843000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            2421000,
+            2454000,
+            2461000,
+            null
+          ],
+          [
+            410557000,
+            373014000,
+            360149000,
+            null
+          ],
+          [
+            423747000,
+            381513000,
+            380606000,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            384418000,
+            341972000,
+            340828000,
+            null
+          ],
+          [
+            384418000,
+            341972000,
+            340828000,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            21117000,
+            20844000,
+            20619000,
+            null
+          ],
+          [
+            39329000,
+            39541000,
+            39778000,
+            19099000
+          ]
+        ]
+      },
+      "annual": {
+        "labels": [
+          "Cash & Equivalents",
+          "",
+          "Net PPE",
+          "Other Assets",
+          "Total Assets",
+          "",
+          "Other Liabilities",
+          "Total Liabilities",
+          "",
+          "Retained Earnings",
+          "Total Equity"
+        ],
+        "periods": [
+          "LTM"
+        ],
+        "data": [
+          [
+            10769000
+          ],
+          [
+            null
+          ],
+          [
+            2421000
+          ],
+          [
+            410557000
+          ],
+          [
+            423747000
+          ],
+          [
+            null
+          ],
+          [
+            384418000
+          ],
+          [
+            384418000
+          ],
+          [
+            null
+          ],
+          [
+            21117000
+          ],
+          [
+            39329000
+          ]
+        ]
+      }
+    },
+    "cash_flow": {
+      "quarterly": {
+        "labels": [
+          "Net Income",
+          "Stock-Based Comp",
+          "\u0394 Working Cap & Other",
+          "Operating Cash Flow",
+          "",
+          "CapEx",
+          "Other Investing",
+          "Investing Cash Flow",
+          "",
+          "Stock Issuance",
+          "Other Financing",
+          "Financing Cash Flow",
+          "",
+          "Free Cash Flow"
+        ],
+        "periods": [
+          "9/30/26",
+          "6/30/26",
+          "3/31/26",
+          "9/30/25"
+        ],
+        "data": [
+          [
+            273000,
+            225000,
+            155000,
+            124000
+          ],
+          [
+            39000,
+            null,
+            null,
+            null
+          ],
+          [
+            641000,
+            -250000,
+            1216000,
+            580000
+          ],
+          [
+            953000,
+            -25000,
+            1371000,
+            704000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -31000,
+            -57000,
+            -15000,
+            -1000
+          ],
+          [
+            -38306000,
+            -12140000,
+            -4220000,
+            -26252000
+          ],
+          [
+            -38337000,
+            -12197000,
+            -4235000,
+            -26253000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            0,
+            -62000,
+            21404000,
+            null
+          ],
+          [
+            42108000,
+            null,
+            -8935000,
+            26517000
+          ],
+          [
+            42108000,
+            271000,
+            12469000,
+            26517000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            922000,
+            -82000,
+            1356000,
+            703000
+          ]
+        ]
+      },
+      "annual": {
+        "labels": [
+          "Net Income",
+          "\u0394 Working Cap & Other",
+          "Operating Cash Flow",
+          "",
+          "CapEx",
+          "Other Investing",
+          "Investing Cash Flow",
+          "",
+          "Other Financing",
+          "Financing Cash Flow",
+          "",
+          "Free Cash Flow"
+        ],
+        "periods": [
+          "LTM"
+        ],
+        "data": [
+          [
+            777000
+          ],
+          [
+            2226000
+          ],
+          [
+            3003000
+          ],
+          [
+            null
+          ],
+          [
+            -104000
+          ],
+          [
+            -80918000
+          ],
+          [
+            -81022000
+          ],
+          [
+            null
+          ],
+          [
+            81365000
+          ],
+          [
+            81365000
+          ],
+          [
+            null
+          ],
+          [
+            2899000
+          ]
+        ]
+      }
+    },
+    "ratios": {
+      "quarterly": {
+        "labels": [
+          "Current Ratio",
+          "Quick Ratio",
+          "Debt / Equity",
+          "EBITDA Margin %",
+          "Working Capital",
+          "Net Debt",
+          "ROE %",
+          "ROA %"
+        ],
+        "periods": [
+          "9/30/26",
+          "6/30/26",
+          "3/31/26",
+          "9/30/25"
+        ],
+        "data": [
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            0.6941442701314552,
+            0.5690296148301762,
+            0.3896626275830861,
+            0.6492486517618723
+          ],
+          [
+            0.06442523486891942,
+            0.058975709870961145,
+            0.04072452877779121,
+            null
+          ]
+        ]
+      },
+      "annual": {
+        "labels": [
+          "Current Ratio",
+          "Quick Ratio",
+          "Debt / Equity",
+          "EBITDA Margin %",
+          "Working Capital",
+          "Net Debt",
+          "ROE %",
+          "ROA %"
+        ],
+        "periods": [
+          "LTM"
+        ],
+        "data": [
+          [
+            null
+          ],
+          [
+            null
+          ],
+          [
+            null
+          ],
+          [
+            null
+          ],
+          [
+            null
+          ],
+          [
+            null
+          ],
+          [
+            1.9756413842202956
+          ],
+          [
+            0.1833641300115399
+          ]
+        ]
+      }
+    }
+  },
+  "last_updated": "2026-12-04T11:37:26+00:00"
+}
