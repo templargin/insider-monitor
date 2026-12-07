@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:32:29+00:00",
+  "generated_at": "2026-12-07T23:58:45+00:00",
   "entries": [
     {
       "url_date": "2026-08-13",
@@ -4609,14 +4609,14 @@
       "abandoned": false,
       "last_tried_date": "2026-12-07",
       "last_reason": "no us-gaap balance sheet for JBS",
-      "last_tried": "2026-12-07T11:30:36+00:00"
+      "last_tried": "2026-12-07T23:56:50+00:00"
     },
     {
       "url_date": "2026-12-07",
       "cik": "1504619",
       "ticker": "PFLT",
       "name": "PennantPark Floating Rate Capital Ltd.",
-      "reason": "cannot confirm EV < $1,000M for PFLT: EV=$814.9M with $1,285.5M of unexplained_liabilities (up to $2,100.4M)",
+      "reason": "cannot confirm EV < $1,000M for PFLT: EV=$795.0M with $1,285.5M of unexplained_liabilities (up to $2,080.6M)",
       "transient": false,
       "bucket_data": {
         "ticker": "PFLT",
@@ -4670,7 +4670,7 @@
         ]
       },
       "first_seen": "2026-12-07T11:32:29+00:00",
-      "attempts": 0,
+      "attempts": 1,
       "abandoned": false
     },
     {
@@ -4678,7 +4678,7 @@
       "cik": "1383414",
       "ticker": "PNNT",
       "name": "PENNANTPARK INVESTMENT CORP",
-      "reason": "cannot confirm EV < $1,000M for PNNT: EV=$414.2M with $613.7M of unexplained_liabilities (up to $1,027.9M)",
+      "reason": "cannot confirm EV < $1,000M for PNNT: EV=$413.5M with $613.7M of unexplained_liabilities (up to $1,027.2M)",
       "transient": false,
       "bucket_data": {
         "ticker": "PNNT",
@@ -4732,7 +4732,7 @@
         ]
       },
       "first_seen": "2026-12-07T11:32:29+00:00",
-      "attempts": 0,
+      "attempts": 1,
       "abandoned": false
     }
   ]
