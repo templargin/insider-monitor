@@ -15,9 +15,51 @@
     "shares_short": 2354525,
     "short_days_to_cover": 3.06,
     "short_as_of": "2026-11-13",
-    "as_of": "2026-12-02"
+    "as_of": "2026-12-07"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-04",
+      "reporter_name": "Docler Holding S.a r.l.",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-12-04",
+      "code": "P",
+      "shares": 411000.0,
+      "price": 1.2561,
+      "total_value": 516257.1,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001012975-26-001142"
+    },
+    {
+      "date_filed": "2026-12-04",
+      "reporter_name": "Docler Holding S.a r.l.",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-12-03",
+      "code": "P",
+      "shares": 411000.0,
+      "price": 1.2827,
+      "total_value": 527189.7,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001012975-26-001142"
+    },
+    {
+      "date_filed": "2026-12-04",
+      "reporter_name": "Docler Holding S.a r.l.",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-12-02",
+      "code": "P",
+      "shares": 411000.0,
+      "price": 1.3647,
+      "total_value": 560891.7,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001012975-26-001142"
+    },
     {
       "date_filed": "2026-12-01",
       "reporter_name": "Docler Holding S.a r.l.",
@@ -1994,7 +2036,7 @@
     }
   ],
   "valuation": {
-    "share_price": 1.3799999952316284,
+    "share_price": 1.2300000190734863,
     "shares_basic": 117285934,
     "shares_basic_as_of": "2026-10-30",
     "options": 1997466,
@@ -2003,8 +2045,8 @@
     "debt": 154465000,
     "debt_flag": null,
     "ttm_revenue": 128079000.0,
-    "mc_basic": 161854588.3607371,
-    "ev_basic": 286618588.3607371
+    "mc_basic": 144261701.05705166,
+    "ev_basic": 269025701.05705166
   },
   "financials": {
     "income_statement": {
@@ -3339,5 +3381,5 @@
       }
     }
   },
-  "last_updated": "2026-12-02T11:32:56+00:00"
+  "last_updated": "2026-12-07T11:33:20+00:00"
 }

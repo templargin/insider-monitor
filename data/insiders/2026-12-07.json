@@ -1,0 +1,92 @@
+{
+  "url_date": "2026-12-07",
+  "weekday": "Monday",
+  "filing_dates": [
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+  ],
+  "generated_at": "2026-12-07T11:32:29+00:00",
+  "tickers": [
+    {
+      "ticker": "PLBY",
+      "name": "Playboy, Inc.",
+      "total_value": 1604338.5,
+      "ev_basic": 269025701.05705166,
+      "mc_basic": 144261701.05705166,
+      "insiders": [
+        {
+          "reporter_name": "Docler Holding S.a r.l.",
+          "relationship": "Director, 10% Owner",
+          "total_value": 1604338.5,
+          "shares": 1233000.0,
+          "txn_count": 3
+        }
+      ]
+    },
+    {
+      "ticker": "NBBK",
+      "name": "NB Bancorp, Inc.",
+      "total_value": 103600.0,
+      "ev_basic": 799633229.3553162,
+      "mc_basic": 915368229.3553162,
+      "insiders": [
+        {
+          "reporter_name": "CAMPANELLI JOSEPH P",
+          "relationship": "Director, Officer (President & CEO), Other (Chairman of the Board)",
+          "total_value": 103600.0,
+          "shares": 5000.0,
+          "txn_count": 1
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": null,
+      "name": "Keenova Therapeutics plc",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": "SFUNY",
+      "name": "Fang Holdings Ltd",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "MXF",
+      "name": "MEXICO FUND INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "DXYZ",
+      "name": "Destiny Tech100 Inc.",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "LOMA",
+      "name": "Loma Negra Compania Industrial Argentina Sociedad Anonima",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    }
+  ],
+  "unresolved": [
+    {
+      "ticker": "PFLT",
+      "name": "PennantPark Floating Rate Capital Ltd.",
+      "cik": "1504619",
+      "reason": "cannot confirm EV < $1,000M for PFLT: EV=$814.9M with $1,285.5M of unexplained_liabilities (up to $2,100.4M)",
+      "transient": false
+    },
+    {
+      "ticker": "PNNT",
+      "name": "PENNANTPARK INVESTMENT CORP",
+      "cik": "1383414",
+      "reason": "cannot confirm EV < $1,000M for PNNT: EV=$414.2M with $613.7M of unexplained_liabilities (up to $1,027.9M)",
+      "transient": false
+    }
+  ]
+}
