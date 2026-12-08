@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:58:45+00:00",
+  "generated_at": "2026-12-08T11:30:43+00:00",
   "entries": [
     {
       "url_date": "2026-08-13",
@@ -4605,11 +4605,11 @@
         ]
       },
       "first_seen": "2026-12-04T11:34:41+00:00",
-      "attempts": 2,
-      "abandoned": false,
-      "last_tried_date": "2026-12-07",
+      "attempts": 3,
+      "abandoned": true,
+      "last_tried_date": "2026-12-08",
       "last_reason": "no us-gaap balance sheet for JBS",
-      "last_tried": "2026-12-07T23:56:50+00:00"
+      "last_tried": "2026-12-08T11:30:41+00:00"
     },
     {
       "url_date": "2026-12-07",
@@ -4670,8 +4670,11 @@
         ]
       },
       "first_seen": "2026-12-07T11:32:29+00:00",
-      "attempts": 1,
-      "abandoned": false
+      "attempts": 2,
+      "abandoned": false,
+      "last_tried_date": "2026-12-08",
+      "last_reason": "cannot confirm EV < $1,000M for PFLT: EV=$795.0M with $1,285.5M of unexplained_liabilities (up to $2,080.6M)",
+      "last_tried": "2026-12-08T11:30:43+00:00"
     },
     {
       "url_date": "2026-12-07",
@@ -4732,8 +4735,11 @@
         ]
       },
       "first_seen": "2026-12-07T11:32:29+00:00",
-      "attempts": 1,
-      "abandoned": false
+      "attempts": 2,
+      "abandoned": false,
+      "last_tried_date": "2026-12-08",
+      "last_reason": "cannot confirm EV < $1,000M for PNNT: EV=$413.5M with $613.7M of unexplained_liabilities (up to $1,027.2M)",
+      "last_tried": "2026-12-08T11:30:43+00:00"
     }
   ]
 }
