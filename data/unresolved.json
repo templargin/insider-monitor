@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:59:59+00:00",
+  "generated_at": "2026-12-09T11:30:38+00:00",
   "entries": [
     {
       "url_date": "2026-08-13",
@@ -4670,11 +4670,11 @@
         ]
       },
       "first_seen": "2026-12-07T11:32:29+00:00",
-      "attempts": 2,
-      "abandoned": false,
-      "last_tried_date": "2026-12-08",
+      "attempts": 3,
+      "abandoned": true,
+      "last_tried_date": "2026-12-09",
       "last_reason": "cannot confirm EV < $1,000M for PFLT: EV=$780.2M with $1,285.5M of unexplained_liabilities (up to $2,065.7M)",
-      "last_tried": "2026-12-08T21:59:58+00:00"
+      "last_tried": "2026-12-09T11:30:37+00:00"
     },
     {
       "url_date": "2026-12-07",
@@ -4735,11 +4735,11 @@
         ]
       },
       "first_seen": "2026-12-07T11:32:29+00:00",
-      "attempts": 2,
-      "abandoned": false,
-      "last_tried_date": "2026-12-08",
+      "attempts": 3,
+      "abandoned": true,
+      "last_tried_date": "2026-12-09",
       "last_reason": "cannot confirm EV < $1,000M for PNNT: EV=$412.2M with $613.7M of unexplained_liabilities (up to $1,025.9M)",
-      "last_tried": "2026-12-08T21:59:59+00:00"
+      "last_tried": "2026-12-09T11:30:38+00:00"
     }
   ]
 }
