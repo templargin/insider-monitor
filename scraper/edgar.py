@@ -2,13 +2,18 @@
 
 SEC requires a descriptive User-Agent and politeness ≤ 10 req/sec.
 """
+import json
 import re
 import threading
 import time
+from datetime import date
 import requests
 from lxml import etree
 
 ACCESSION_RE = re.compile(r"\d{10}-\d{2}-\d{6}")
+
+# First filing date SEC published as index.YYYYMMDD.json instead of master.idx.
+_JSON_INDEX_FROM = date(2026, 12, 7)
 
 USER_AGENT = "insider-monitor templargin togayevadil@gmail.com"
 _HEADERS = {"User-Agent": USER_AGENT, "Accept-Encoding": "gzip, deflate"}
@@ -120,13 +125,24 @@ def quarter_for(d):
     return (d.month - 1) // 3 + 1
 
 
+def _daily_index_base(d):
+    return f"https://www.sec.gov/Archives/edgar/daily-index/{d.year}/QTR{quarter_for(d)}"
+
+
 def daily_index_url(d):
-    return f"https://www.sec.gov/Archives/edgar/daily-index/{d.year}/QTR{quarter_for(d)}/master.{d.strftime('%Y%m%d')}.idx"
+    return f"{_daily_index_base(d)}/master.{d.strftime('%Y%m%d')}.idx"
 
 
-def _parse_master_idx(text):
-    """Parse a daily ``master.idx`` body into Form 4 / 4-A filing rows — one row
-    per accession.
+def daily_index_json_url(d):
+    """The JSON daily index. From 2026-12-07 SEC stopped publishing
+    ``master.YYYYMMDD.idx`` (and form./crawler.) and publishes
+    ``index.YYYYMMDD.json`` instead — the same rows, as a JSON array."""
+    return f"{_daily_index_base(d)}/index.{d.strftime('%Y%m%d')}.json"
+
+
+def _form4_rows(raw_rows):
+    """Reduce (cik, company, form, date_filed, filename) tuples to Form 4 / 4-A
+    filing rows — one row per accession.
 
     EDGAR's daily index lists a filing once for EACH CIK associated with it, and
     a Form 4 always has at least two (the issuer plus every reporting owner). So
@@ -140,17 +156,7 @@ def _parse_master_idx(text):
     parsed XML, not from this row."""
     results = []
     seen = set()
-    in_data = False
-    for line in text.splitlines():
-        if line.startswith("CIK|"):
-            in_data = True
-            continue
-        if not in_data or line.startswith("---") or not line.strip():
-            continue
-        parts = line.split("|")
-        if len(parts) != 5:
-            continue
-        cik, company, form, date_filed, filename = parts
+    for cik, company, form, date_filed, filename in raw_rows:
         if form not in ("4", "4/A"):
             continue
         m = ACCESSION_RE.search(filename)
@@ -172,21 +178,73 @@ def _parse_master_idx(text):
     return results
 
 
+def _parse_master_idx(text):
+    """Parse a daily ``master.idx`` body into Form 4 / 4-A filing rows (see
+    ``_form4_rows`` for the per-accession dedupe)."""
+    raw = []
+    in_data = False
+    for line in text.splitlines():
+        if line.startswith("CIK|"):
+            in_data = True
+            continue
+        if not in_data or line.startswith("---") or not line.strip():
+            continue
+        parts = line.split("|")
+        if len(parts) != 5:
+            continue
+        raw.append(tuple(parts))
+    return _form4_rows(raw)
+
+
+def _parse_index_json(text):
+    """Parse a daily ``index.YYYYMMDD.json`` body into the same rows as
+    ``_parse_master_idx``. A body that is not the expected array of filing
+    objects raises — an index we cannot READ is not an index with nothing in it."""
+    data = json.loads(text)
+    if not isinstance(data, list):
+        raise ValueError(f"daily index JSON is {type(data).__name__}, expected a list")
+    raw = []
+    for r in data:
+        raw.append((
+            str(r["cik"]), r.get("companyName", ""), r["formType"],
+            str(r.get("dateFiled", "")), r["fileName"],
+        ))
+    return _form4_rows(raw)
+
+
+def _get_or_none(url):
+    """``_get``, with 'genuinely not there' (404 / non-throttle 403) as None."""
+    try:
+        return _get(url)
+    except requests.HTTPError as e:
+        if _is_missing(e.response):
+            return None
+        raise
+
+
 def fetch_daily_index_form4s(d):
     """Return list of Form 4 / 4/A filings for date d, one row per accession.
 
-    Empty list on 404/403 (weekend, holiday, or future date — SEC returns 403 for
-    non-existent indexes). A throttle 403 that survived the retries is NOT that:
-    swallowing it would report a busy trading day as having no filings at all."""
-    url = daily_index_url(d)
-    try:
-        resp = _get(url)
-    except requests.HTTPError as e:
-        if _is_missing(e.response):
-            return []
-        raise
-    # Master idx uses Latin-1 for some special chars in company names
-    return _parse_master_idx(resp.content.decode("latin-1"))
+    Reads ``master.YYYYMMDD.idx`` for dates before SEC's 2026-12-07 switch and
+    ``index.YYYYMMDD.json`` from then on, each falling back to the other, so a
+    date is only "empty" when NEITHER file exists.
+
+    Empty list when both are 404/403 (weekend, holiday, or future date — SEC
+    returns 403 for non-existent indexes). A throttle 403 that survived the
+    retries is NOT that: swallowing it would report a busy trading day as having
+    no filings at all."""
+    json_first = d >= _JSON_INDEX_FROM
+    for kind in (("json", "master") if json_first else ("master", "json")):
+        if kind == "json":
+            resp = _get_or_none(daily_index_json_url(d))
+            if resp is not None:
+                return _parse_index_json(resp.content.decode("utf-8"))
+        else:
+            resp = _get_or_none(daily_index_url(d))
+            if resp is not None:
+                # Master idx uses Latin-1 for some special chars in company names
+                return _parse_master_idx(resp.content.decode("latin-1"))
+    return []
 
 
 def fetch_form4_xml(cik, accession_nodash, xml_name=None):
