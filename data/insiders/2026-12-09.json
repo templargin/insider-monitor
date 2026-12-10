@@ -1,0 +1,213 @@
+{
+  "url_date": "2026-12-09",
+  "weekday": "Wednesday",
+  "filing_dates": [
+    "2026-12-08"
+  ],
+  "generated_at": "2026-12-10T16:55:31+00:00",
+  "tickers": [
+    {
+      "ticker": "CBIO",
+      "name": "CRESCENT BIOPHARMA, INC.",
+      "total_value": 9999990.0,
+      "ev_basic": 609322169.6050797,
+      "mc_basic": 898679169.6050797,
+      "insiders": [
+        {
+          "reporter_name": "Fairmount Funds Management LLC",
+          "relationship": "Director, 10% Owner",
+          "total_value": 9999990.0,
+          "shares": 454545.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "XBP",
+      "name": "XBP Global Holdings, Inc.",
+      "total_value": 1185062.2877999998,
+      "ev_basic": 386062944.24885416,
+      "mc_basic": 35823944.24885416,
+      "insiders": [
+        {
+          "reporter_name": "Gates Capital Management, Inc.",
+          "relationship": "10% Owner",
+          "total_value": 1185062.2877999998,
+          "shares": 515050.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "ATCH",
+      "name": "AtlasClear Holdings, Inc.",
+      "total_value": 500000.00840000005,
+      "ev_basic": 8704365.77535206,
+      "mc_basic": 7288259.775352061,
+      "insiders": [
+        {
+          "reporter_name": "Patel Sandip I",
+          "relationship": "Director, Officer (CFO and General Counsel)",
+          "total_value": 500000.00840000005,
+          "shares": 9451796.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "SAMG",
+      "name": "Silvercrest Asset Management Group Inc.",
+      "total_value": 462390.63,
+      "ev_basic": 99022849.54391289,
+      "mc_basic": 117529849.54391289,
+      "insiders": [
+        {
+          "reporter_name": "Equinox Partners Investment Management LLC",
+          "relationship": "10% Owner",
+          "total_value": 462390.63,
+          "shares": 46244.0,
+          "txn_count": 4
+        }
+      ]
+    },
+    {
+      "ticker": "ARKR",
+      "name": "ARK RESTAURANTS CORP",
+      "total_value": 324657.18,
+      "ev_basic": 14501814.140962124,
+      "mc_basic": 16876814.140962124,
+      "insiders": [
+        {
+          "reporter_name": "SATTERFIELD THOMAS A JR",
+          "relationship": "10% Owner",
+          "total_value": 324657.18,
+          "shares": 70875.0,
+          "txn_count": 3
+        }
+      ]
+    },
+    {
+      "ticker": "LEE",
+      "name": "LEE ENTERPRISES, Inc",
+      "total_value": 246456.42,
+      "ev_basic": 563814851.364439,
+      "mc_basic": 168527851.364439,
+      "insiders": [
+        {
+          "reporter_name": "Hoffmann David Henry",
+          "relationship": "Director, 10% Owner",
+          "total_value": 246456.42,
+          "shares": 33101.0,
+          "txn_count": 3
+        }
+      ]
+    },
+    {
+      "ticker": "FSBC",
+      "name": "FIVE STAR BANCORP",
+      "total_value": 197450.0,
+      "ev_basic": 371979941.32873535,
+      "mc_basic": 977311941.3287354,
+      "insiders": [
+        {
+          "reporter_name": "Perry-Smith Robert Truxtun",
+          "relationship": "Director",
+          "total_value": 197450.0,
+          "shares": 5000.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "COSM",
+      "name": "Cosmos Health Inc.",
+      "total_value": 135001.08000000002,
+      "ev_basic": 14838138.719670057,
+      "mc_basic": 12978620.719670057,
+      "insiders": [
+        {
+          "reporter_name": "Siokas Grigorios",
+          "relationship": "Director, Officer (Chief Executive Officer), 10% Owner",
+          "total_value": 135001.08000000002,
+          "shares": 44118.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "TMS",
+      "name": "Teamshares Inc",
+      "total_value": 132965.82,
+      "ev_basic": 260694880.19080234,
+      "mc_basic": 264981880.19080234,
+      "insiders": [
+        {
+          "reporter_name": "Shiiba Kevin Rikio",
+          "relationship": "Officer (Chief Technology Officer)",
+          "total_value": 132965.82,
+          "shares": 31434.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "CCB",
+      "name": "COASTAL FINANCIAL CORP",
+      "total_value": 119268.0,
+      "ev_basic": -151256050.26687622,
+      "mc_basic": 555994949.7331238,
+      "insiders": [
+        {
+          "reporter_name": "HOVDE STEVEN D",
+          "relationship": "Director, 10% Owner",
+          "total_value": 119268.0,
+          "shares": 3313.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "NTB",
+      "name": "Bank of N.T. Butterfield & Son Ltd",
+      "total_value": 105000.0,
+      "ev_basic": 389146843.566864,
+      "mc_basic": 2098082843.566864,
+      "insiders": [
+        {
+          "reporter_name": "Lynch Mark T",
+          "relationship": "Director",
+          "total_value": 105000.0,
+          "shares": 2000.0,
+          "txn_count": 1
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "MXF",
+      "name": "MEXICO FUND INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "ECF",
+      "name": "ELLSWORTH GROWTH & INCOME FUND LTD",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": null,
+      "name": "Keenova Therapeutics plc",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": "AUGO",
+      "name": "Aura Minerals Inc.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    }
+  ],
+  "unresolved": []
+}

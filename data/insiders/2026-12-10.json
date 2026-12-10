@@ -1,0 +1,241 @@
+{
+  "url_date": "2026-12-10",
+  "weekday": "Thursday",
+  "filing_dates": [
+    "2026-12-09"
+  ],
+  "generated_at": "2026-12-10T17:01:26+00:00",
+  "tickers": [
+    {
+      "ticker": "PLBY",
+      "name": "Playboy, Inc.",
+      "total_value": 1705928.8472,
+      "ev_basic": 228913910.734231,
+      "mc_basic": 104149910.734231,
+      "insiders": [
+        {
+          "reporter_name": "Docler Holding S.a r.l.",
+          "relationship": "Director, 10% Owner",
+          "total_value": 1705928.8472,
+          "shares": 1303576.0,
+          "txn_count": 3
+        }
+      ]
+    },
+    {
+      "ticker": "HTLM",
+      "name": "HomesToLife Ltd",
+      "total_value": 428090.0,
+      "ev_basic": 83772783.13831663,
+      "mc_basic": 98656252.13831663,
+      "insiders": [
+        {
+          "reporter_name": "Phua Yong Tat",
+          "relationship": "Director, 10% Owner",
+          "total_value": 214490.0,
+          "shares": 241000.0,
+          "txn_count": 1
+        },
+        {
+          "reporter_name": "Phua Yong Pin",
+          "relationship": "Director, 10% Owner",
+          "total_value": 213600.0,
+          "shares": 240000.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "CVV",
+      "name": "CVD EQUIPMENT CORP",
+      "total_value": 404035.30000000005,
+      "ev_basic": 8773621.246290207,
+      "mc_basic": 32224621.246290207,
+      "insiders": [
+        {
+          "reporter_name": "AFRICK ANDREW",
+          "relationship": "Director, 10% Owner",
+          "total_value": 404035.30000000005,
+          "shares": 90867.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "QTRX",
+      "name": "Quanterix Corp",
+      "total_value": 272899.44,
+      "ev_basic": 85918155.1467371,
+      "mc_basic": 121782155.1467371,
+      "insiders": [
+        {
+          "reporter_name": "Flynn Karen",
+          "relationship": "Director",
+          "total_value": 272899.44,
+          "shares": 98421.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "REI",
+      "name": "RING ENERGY, INC.",
+      "total_value": 252482.9639,
+      "ev_basic": 617672203.9632517,
+      "mc_basic": 267053090.9632517,
+      "insiders": [
+        {
+          "reporter_name": "Johl Sundip Singh",
+          "relationship": "Officer (EVP, Chief Financial Officer)",
+          "total_value": 142240.90230000002,
+          "shares": 141491.0,
+          "txn_count": 1
+        },
+        {
+          "reporter_name": "Petrelli Anthony Benedict",
+          "relationship": "Director",
+          "total_value": 110242.06159999999,
+          "shares": 110000.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "BBW",
+      "name": "BUILD-A-BEAR WORKSHOP INC",
+      "total_value": 243368.4,
+      "ev_basic": 246964453.1941719,
+      "mc_basic": 256659453.1941719,
+      "insiders": [
+        {
+          "reporter_name": "Hurt J. Christopher",
+          "relationship": "Officer (Chief Executive Officer)",
+          "total_value": 243368.4,
+          "shares": 12000.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "CTRN",
+      "name": "Citi Trends Inc",
+      "total_value": 185000.0,
+      "ev_basic": 257456124.22252655,
+      "mc_basic": 307666124.22252655,
+      "insiders": [
+        {
+          "reporter_name": "Faw Benjamin Taylor",
+          "relationship": "Director",
+          "total_value": 185000.0,
+          "shares": 5000.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "COSM",
+      "name": "Cosmos Health Inc.",
+      "total_value": 124000.8,
+      "ev_basic": 14838138.719670057,
+      "mc_basic": 12978620.719670057,
+      "insiders": [
+        {
+          "reporter_name": "Siokas Grigorios",
+          "relationship": "Director, Officer (Chief Executive Officer), 10% Owner",
+          "total_value": 124000.8,
+          "shares": 51240.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "SRTS",
+      "name": "Sensus Healthcare, Inc.",
+      "total_value": 105145.0,
+      "ev_basic": 22884977.540027857,
+      "mc_basic": 35804977.54002786,
+      "insiders": [
+        {
+          "reporter_name": "Sardano Joseph C",
+          "relationship": "Director, Officer (CHIEF EXECUTIVE OFFICER)",
+          "total_value": 105145.0,
+          "shares": 50000.0,
+          "txn_count": 2
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "MXF",
+      "name": "MEXICO FUND INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "LEO",
+      "name": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "CRESY",
+      "name": "CRESUD INC",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "BPRE",
+      "name": "Bluerock Private Real Estate Fund",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "PAM",
+      "name": "Pampa Energy Inc.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "YSG",
+      "name": "Yatsen Holding Ltd",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "BULL",
+      "name": "Webull Corp",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "BBCI",
+      "name": "Bradbury Capital Inc.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    }
+  ],
+  "unresolved": [
+    {
+      "ticker": "DGICA",
+      "name": "DONEGAL GROUP INC",
+      "cik": "800457",
+      "reason": "cannot confirm EV < $1,000M for DGICA: EV=$655.5M with $1,119.4M of unexplained_liabilities (up to $1,774.9M)",
+      "transient": false
+    },
+    {
+      "ticker": "VRTS",
+      "name": "VIRTUS INVESTMENT PARTNERS, INC.",
+      "cik": "883237",
+      "reason": "cannot confirm EV < $1,000M for VRTS: EV=$848.6M with $2,626.2M of unexplained_liabilities (up to $3,474.8M)",
+      "transient": false
+    },
+    {
+      "ticker": "PNNT",
+      "name": "PENNANTPARK INVESTMENT CORP",
+      "cik": "1383414",
+      "reason": "cannot confirm EV < $1,000M for PNNT: EV=$413.5M with $613.7M of unexplained_liabilities (up to $1,027.2M)",
+      "transient": false
+    }
+  ]
+}

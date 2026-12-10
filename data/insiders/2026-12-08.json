@@ -1,0 +1,247 @@
+{
+  "url_date": "2026-12-08",
+  "weekday": "Tuesday",
+  "filing_dates": [
+    "2026-12-07"
+  ],
+  "generated_at": "2026-12-10T16:50:49+00:00",
+  "tickers": [
+    {
+      "ticker": "ABTC",
+      "name": "American Bitcoin Corp.",
+      "total_value": 2119018.5,
+      "ev_basic": 345436933.6515837,
+      "mc_basic": 352845933.6515837,
+      "insiders": [
+        {
+          "reporter_name": "Mateen Justin",
+          "relationship": "Director",
+          "total_value": 2119018.5,
+          "shares": 420000.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "OFIX",
+      "name": "Orthofix Medical Inc.",
+      "total_value": 2014498.5,
+      "ev_basic": 394514392.81554794,
+      "mc_basic": 245985392.81554794,
+      "insiders": [
+        {
+          "reporter_name": "Juniper Investment Company, LLC",
+          "relationship": "10% Owner",
+          "total_value": 2014498.5,
+          "shares": 319000.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "TXO",
+      "name": "TXO Partners, L.P.",
+      "total_value": 1743381.3064,
+      "ev_basic": 959705557.4494371,
+      "mc_basic": 697238557.4494371,
+      "insiders": [
+        {
+          "reporter_name": "SIMPSON BOB R",
+          "relationship": "Director, 10% Owner",
+          "total_value": 1743381.3064,
+          "shares": 138470.0,
+          "txn_count": 3
+        }
+      ]
+    },
+    {
+      "ticker": "TISI",
+      "name": "TEAM INC",
+      "total_value": 840697.4,
+      "ev_basic": 426177576.6302452,
+      "mc_basic": 122254576.63024521,
+      "insiders": [
+        {
+          "reporter_name": "Roeder Clinton William",
+          "relationship": "Officer (Chief Financial Officer)",
+          "total_value": 840697.4,
+          "shares": 33800.0,
+          "txn_count": 12
+        }
+      ]
+    },
+    {
+      "ticker": "BH",
+      "name": "Biglari Holdings Inc.",
+      "total_value": 682668.7799999999,
+      "ev_basic": 968171701.2688599,
+      "mc_basic": 958995701.2688599,
+      "insiders": [
+        {
+          "reporter_name": "BIGLARI, SARDAR",
+          "relationship": "Director, Officer (Chairman and CEO), 10% Owner",
+          "total_value": 682668.7799999999,
+          "shares": 403.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "ASPS",
+      "name": "ALTISOURCE PORTFOLIO SOLUTIONS S.A.",
+      "total_value": 402939.46,
+      "ev_basic": 218301048.21938515,
+      "mc_basic": 59450048.21938515,
+      "insiders": [
+        {
+          "reporter_name": "Benefit Street Partners LLC",
+          "relationship": "10% Owner",
+          "total_value": 402939.46,
+          "shares": 72380.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "NTRP",
+      "name": "NextTrip, Inc.",
+      "total_value": 388512.66,
+      "ev_basic": 13577445.625438452,
+      "mc_basic": 11119349.625438452,
+      "insiders": [
+        {
+          "reporter_name": "Jiang David T",
+          "relationship": "Director, 10% Owner",
+          "total_value": 388512.66,
+          "shares": 384666.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "FSBC",
+      "name": "FIVE STAR BANCORP",
+      "total_value": 198450.0,
+      "ev_basic": 371979941.32873535,
+      "mc_basic": 977311941.3287354,
+      "insiders": [
+        {
+          "reporter_name": "Perry-Smith Robert Truxtun",
+          "relationship": "Director",
+          "total_value": 198450.0,
+          "shares": 5000.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "TMS",
+      "name": "Teamshares Inc",
+      "total_value": 194665.32,
+      "ev_basic": 260694880.19080234,
+      "mc_basic": 264981880.19080234,
+      "insiders": [
+        {
+          "reporter_name": "Brown Michael Ashby Sutherland",
+          "relationship": "Director, Officer (Chief Executive Officer)",
+          "total_value": 194665.32,
+          "shares": 50000.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "PRFX",
+      "name": "PRF Technologies Ltd.",
+      "total_value": 178400.0,
+      "ev_basic": -2103345.9941573143,
+      "mc_basic": 1021654.0058426857,
+      "insiders": [
+        {
+          "reporter_name": "GELLER EHUD",
+          "relationship": "Director, Officer (Exec Chairman of the Board)",
+          "total_value": 178400.0,
+          "shares": 160000.0,
+          "txn_count": 5
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "GAM",
+      "name": "GENERAL AMERICAN INVESTORS CO INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "MXF",
+      "name": "MEXICO FUND INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "ECF",
+      "name": "ELLSWORTH GROWTH & INCOME FUND LTD",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "SPE",
+      "name": "SPECIAL OPPORTUNITIES FUND, INC.",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "BPRE",
+      "name": "Bluerock Private Real Estate Fund",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "ASND",
+      "name": "Ascendis Pharma A/S",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "GRAB",
+      "name": "Grab Holdings Ltd",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "YSG",
+      "name": "Yatsen Holding Ltd",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "DXYZ",
+      "name": "Destiny Tech100 Inc.",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "ARQQ",
+      "name": "Arqit Quantum Inc.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "BBCI",
+      "name": "Bradbury Capital Inc.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    }
+  ],
+  "unresolved": [
+    {
+      "ticker": "DGICA",
+      "name": "DONEGAL GROUP INC",
+      "cik": "800457",
+      "reason": "cannot confirm EV < $1,000M for DGICA: EV=$658.3M with $1,119.4M of unexplained_liabilities (up to $1,777.7M)",
+      "transient": false
+    }
+  ]
+}

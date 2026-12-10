@@ -4,20 +4,48 @@
   "name": "CVD EQUIPMENT CORP",
   "description": "CVD Equipment Corporation, together with its subsidiaries, engages in the design, development, manufacture, and sale of equipment to develop and manufacture materials and coatings in the United States, North America, Europe, the Middle East, Europe, Africa, and the Asia Pacific. The company operates through three segments: CVD Equipment, Stainless Design Concepts, and MesoScribe. The CVD Equipment segment offers chemical vapor deposition, physical vapor transport, and thermal process equipment under the FirstNano brand for various markets, such as high power electronics, aerospace advanced materials for gas turbine jet engines, and nanomaterials used in batteries, as well as semiconductors, LEDs, carbon nanotubes, nanowires, solar cells, and other industrial and research applications. The Stainless Design Concepts segment provides ultra-high purity gas and chemical delivery control systems for semiconductor fabrication processes, aerospace, solar cells, LEDs, carbon nanotubes, nanowires, and industrial applications. The MesoScribe segment offers products related to advanced materials and coatings, such as MesoPlasma printing services and products comprising heaters, antennas, and sensors. It also provides annealing, diffusion, and low-pressure chemical vapor deposition furnaces; purity gas and liquid control systems; rapid thermal processing; and standard and custom fabricated quartzware used in its equipment and other customer tools. The company serves aerospace, compound semiconductor, semiconductor, aerospace, battery energy storage, advanced industrial applications, and research markets. CVD Equipment Corporation was incorporated in 1982 and is headquartered in Central Islip, New York.",
   "ownership": {
-    "inst_pct": 0.19349001,
-    "insider_pct": 0.24078,
-    "inst_count": 35,
+    "inst_pct": 0.19357,
+    "insider_pct": 0.25886,
+    "inst_count": 36,
     "analyst_count": null,
     "rec_mean": null,
     "rec_key": null,
     "target_mean": null,
-    "short_pct_float": 0.009,
-    "shares_short": 48948,
-    "short_days_to_cover": 0.9,
-    "short_as_of": "2026-10-30",
-    "as_of": "2026-11-18"
+    "short_pct_float": 0.0070999996,
+    "shares_short": 38624,
+    "short_days_to_cover": 0.61,
+    "short_as_of": "2026-11-30",
+    "as_of": "2026-12-10"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-09",
+      "reporter_name": "AFRICK ANDREW",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-12-08",
+      "code": "P",
+      "shares": 18350.0,
+      "price": 4.63,
+      "total_value": 84960.5,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000766792-26-000016"
+    },
+    {
+      "date_filed": "2026-12-09",
+      "reporter_name": "AFRICK ANDREW",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-12-07",
+      "code": "P",
+      "shares": 72517.0,
+      "price": 4.4,
+      "total_value": 319074.80000000005,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000766792-26-000016"
+    },
     {
       "date_filed": "2026-11-17",
       "reporter_name": "Catalano Richard Andrew",
@@ -286,7 +314,7 @@
     }
   ],
   "valuation": {
-    "share_price": 4.570000171661377,
+    "share_price": 4.635000228881836,
     "shares_basic": 6952453,
     "shares_basic_as_of": "2026-11-05",
     "options": 713750,
@@ -295,8 +323,8 @@
     "debt": null,
     "debt_flag": null,
     "ttm_revenue": 15748000.0,
-    "mc_basic": 31772711.403467655,
-    "ev_basic": 8321711.403467655
+    "mc_basic": 32224621.246290207,
+    "ev_basic": 8773621.246290207
   },
   "financials": {
     "income_statement": {
@@ -1437,5 +1465,5 @@
       }
     }
   },
-  "last_updated": "2026-11-18T19:02:41+00:00"
+  "last_updated": "2026-12-10T17:01:30+00:00"
 }

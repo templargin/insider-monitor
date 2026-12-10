@@ -5,19 +5,33 @@
   "description": "NextTrip, Inc., a technology-driven travel company, develops an integrated travel booking and media platform to connect leisure, group, and business travelers in the United States and internationally. It operates in two segments, Travel and Media. The Travel segment offers NXT2.0, a travel booking engine that supports direct-to-consumer and advisor-assisted booking across leisure, luxury, cruise, group, and business travel verticals; Five Star Alliance for luxury and cruise bookings; TA Pipeline, a group-travel agency platform that provides end-to-end solutions for conferences, conventions, destination weddings, and affinity groups; JournyGO, an agentic AI-powered consumer engagement and booking ecosystem; and Travel Magazine Pro, a digital editorial, advisor-engagement, and travel-commerce platform. Its Media segment includes JOURNY.tv, a travel media network, as well as TravelMagazine.com, an online travel publication that offers articles, guides, destination inspiration, hotel and restaurant recommendations, and general travel advice. The company was formerly known as Sigma Additive Solutions, Inc. and changed its name to NextTrip, Inc. in March 2024. NextTrip, Inc. is based in Santa Fe, New Mexico.",
   "ownership": {
     "inst_pct": 0.047470003,
-    "insider_pct": 0.38643003,
+    "insider_pct": 0.42997003,
     "inst_count": 23,
     "analyst_count": 3,
     "rec_mean": 1.0,
     "rec_key": "strong_buy",
     "target_mean": 7.0,
-    "short_pct_float": 0.019299999,
-    "shares_short": 225524,
-    "short_days_to_cover": 3.47,
-    "short_as_of": "2026-11-13",
-    "as_of": "2026-12-04"
+    "short_pct_float": 0.0178,
+    "shares_short": 227805,
+    "short_days_to_cover": 3.08,
+    "short_as_of": "2026-11-30",
+    "as_of": "2026-12-10"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-07",
+      "reporter_name": "Jiang David T",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-12-03",
+      "code": "P",
+      "shares": 384666.0,
+      "price": 1.01,
+      "total_value": 388512.66,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001493152-26-055505"
+    },
     {
       "date_filed": "2026-12-03",
       "reporter_name": "KERBY WILLIAM",
@@ -1028,7 +1042,7 @@
     }
   ],
   "valuation": {
-    "share_price": 0.9639999866485596,
+    "share_price": 0.7300999760627747,
     "shares_basic": 15229900,
     "shares_basic_as_of": "2026-10-14",
     "options": 939825,
@@ -1037,8 +1051,8 @@
     "debt": 3603232,
     "debt_flag": null,
     "ttm_revenue": 4817475.0,
-    "mc_basic": 14681623.396658897,
-    "ev_basic": 17139719.396658897
+    "mc_basic": 11119349.625438452,
+    "ev_basic": 13577445.625438452
   },
   "financials": {
     "income_statement": {
@@ -2203,5 +2217,5 @@
       }
     }
   },
-  "last_updated": "2026-12-04T19:24:47+00:00"
+  "last_updated": "2026-12-10T16:51:14+00:00"
 }

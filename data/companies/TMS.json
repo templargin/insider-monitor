@@ -5,19 +5,75 @@
   "description": "Teamshares Inc. does not have significant operations. It intend to effect a merger, amalgamation, share exchange, asset acquisition, share purchase, reorganization, or similar business combination with one or more businesses. The company was incorporated in 2019 and is based in New York, New York.",
   "ownership": {
     "inst_pct": 0.65805,
-    "insider_pct": 0.32663,
+    "insider_pct": 0.32959,
     "inst_count": 40,
     "analyst_count": 5,
     "rec_mean": 1.25,
     "rec_key": "strong_buy",
     "target_mean": 12.88,
     "short_pct_float": null,
-    "shares_short": 824700,
-    "short_days_to_cover": 11.07,
-    "short_as_of": "2026-11-13",
-    "as_of": "2026-12-02"
+    "shares_short": 898157,
+    "short_days_to_cover": 7.0,
+    "short_as_of": "2026-11-30",
+    "as_of": "2026-12-10"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-08",
+      "reporter_name": "Shiiba Kevin Rikio",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-12-07",
+      "code": "P",
+      "shares": 26403.0,
+      "price": 4.23,
+      "total_value": 111684.69000000002,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-077984"
+    },
+    {
+      "date_filed": "2026-12-08",
+      "reporter_name": "Shiiba Kevin Rikio",
+      "relationship": "Officer (Chief Technology Officer)",
+      "transaction_date": "2026-12-04",
+      "code": "P",
+      "shares": 5031.0,
+      "price": 4.23,
+      "total_value": 21281.13,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-077984"
+    },
+    {
+      "date_filed": "2026-12-07",
+      "reporter_name": "Brown Michael Ashby Sutherland",
+      "relationship": "Director, Officer (Chief Executive Officer)",
+      "transaction_date": "2026-12-04",
+      "code": "P",
+      "shares": 23428.0,
+      "price": 4.26,
+      "total_value": 99803.28,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001628280-26-077551"
+    },
+    {
+      "date_filed": "2026-12-07",
+      "reporter_name": "Brown Michael Ashby Sutherland",
+      "relationship": "Director, Officer (Chief Executive Officer)",
+      "transaction_date": "2026-12-03",
+      "code": "P",
+      "shares": 26572.0,
+      "price": 3.57,
+      "total_value": 94862.04,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001628280-26-077551"
+    },
     {
       "date_filed": "2026-12-01",
       "reporter_name": "Moore Evan Charles",
@@ -664,7 +720,7 @@
     }
   ],
   "valuation": {
-    "share_price": 4.550000190734863,
+    "share_price": 3.6549999713897705,
     "shares_basic": 72498463,
     "shares_basic_as_of": "2026-11-11",
     "options": 5885684,
@@ -673,8 +729,8 @@
     "debt": 262935000,
     "debt_flag": null,
     "ttm_revenue": 296561000.0,
-    "mc_basic": 329868020.4779844,
-    "ev_basic": 325581020.4779844
+    "mc_basic": 264981880.19080234,
+    "ev_basic": 260694880.19080234
   },
   "financials": {
     "income_statement": {
@@ -1576,5 +1632,5 @@
       }
     }
   },
-  "last_updated": "2026-12-02T11:34:32+00:00"
+  "last_updated": "2026-12-10T16:59:07+00:00"
 }

@@ -5,19 +5,61 @@
   "description": "Sensus Healthcare, Inc. operates as a medical device company that manufactures and sells radiation therapy devices to healthcare providers worldwide. The company uses superficial radiation therapy, a low-energy X-ray technology in its portfolio of treatment devices. It offers SRT-100, a photon X-ray low energy superficial radiotherapy system that provides patients an alternative to surgery for treating non-melanoma skin cancers, including basal cell and squamous cell skin cancers, as well as other skin conditions, such as keloids; and SRT-100 Vision, which provides the user with a superficial radiation therapy-tailored treatment planning application that integrates an embedded high frequency ultrasound imaging module, volumetric tumor analysis, beam margins planning, and dosimetry parameters. The company also provides SRT-100 +; Sentinel service program, which offers its customers protection for their systems; and Transdermal Infusion system, a biophysical alternative to infuse high weight molecule modalities into the dermis for medical and aesthetic purposes without the use of needles. In addition, it sells disposable lead shielding replacements; and disposable radiation safety items, such as aprons and eye shields, ultrasound probe film, and disposable applicator tips to treat various sized lesions and various areas of the body. Further, the company distributes laser devices, such as applications for hair removal, vascular lesions, acne treatment, skin toning, and skin rejuvenation, as well as epidermal pigment removal for spots, freckles, and tattoos, as well as provide operational healthcare services for dermatology clinics. It markets its products primarily to private dermatology practices, and radiation oncologists in both private and hospital settings. The company was incorporated in 2010 and is based in Boca Raton, Florida.",
   "ownership": {
     "inst_pct": 0.28079998,
-    "insider_pct": 0.18861,
+    "insider_pct": 0.19625999,
     "inst_count": 52,
     "analyst_count": 4,
-    "rec_mean": 1.25,
-    "rec_key": "strong_buy",
+    "rec_mean": null,
+    "rec_key": null,
     "target_mean": 5.25,
-    "short_pct_float": 0.015,
-    "shares_short": 222266,
-    "short_days_to_cover": 9.5,
-    "short_as_of": "2026-10-30",
-    "as_of": "2026-11-20"
+    "short_pct_float": 0.0228,
+    "shares_short": 337823,
+    "short_days_to_cover": 0.56,
+    "short_as_of": "2026-11-30",
+    "as_of": "2026-12-10"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-09",
+      "reporter_name": "Sardano Joseph C",
+      "relationship": "Director, Officer (CHIEF EXECUTIVE OFFICER)",
+      "transaction_date": "2026-12-07",
+      "code": "P",
+      "shares": 25000.0,
+      "price": 2.1029,
+      "total_value": 52572.5,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001300111-26-000009"
+    },
+    {
+      "date_filed": "2026-12-09",
+      "reporter_name": "Sardano Joseph C",
+      "relationship": "Director, Officer (CHIEF EXECUTIVE OFFICER)",
+      "transaction_date": "2026-12-07",
+      "code": "P",
+      "shares": 25000.0,
+      "price": 2.1029,
+      "total_value": 52572.5,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001300111-26-000007"
+    },
+    {
+      "date_filed": "2026-11-30",
+      "reporter_name": "Sachetta Eric",
+      "relationship": "Director",
+      "transaction_date": "2026-11-25",
+      "code": "P",
+      "shares": 44272.0,
+      "price": 2.028,
+      "total_value": 89783.616,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002097345-26-000020"
+    },
     {
       "date_filed": "2026-11-19",
       "reporter_name": "Cornish Megan",
@@ -496,7 +538,7 @@
     }
   ],
   "valuation": {
-    "share_price": 2.265000104904175,
+    "share_price": 2.174999952316284,
     "shares_basic": 16462059,
     "shares_basic_as_of": "2026-11-10",
     "options": 89550,
@@ -505,8 +547,8 @@
     "debt": null,
     "debt_flag": null,
     "ttm_revenue": 16618000.0,
-    "mc_basic": 37286565.361938715,
-    "ev_basic": 24366565.361938715
+    "mc_basic": 35804977.54002786,
+    "ev_basic": 22884977.540027857
   },
   "financials": {
     "income_statement": {
@@ -1655,5 +1697,5 @@
       }
     }
   },
-  "last_updated": "2026-11-20T18:50:37+00:00"
+  "last_updated": "2026-12-10T17:02:15+00:00"
 }

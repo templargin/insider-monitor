@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:30:46+00:00",
+  "generated_at": "2026-12-10T17:01:26+00:00",
   "entries": [
     {
       "url_date": "2026-08-13",
@@ -4740,6 +4740,268 @@
       "last_tried_date": "2026-12-09",
       "last_reason": "cannot confirm EV < $1,000M for PNNT: EV=$412.2M with $613.7M of unexplained_liabilities (up to $1,025.9M)",
       "last_tried": "2026-12-09T11:30:38+00:00"
+    },
+    {
+      "url_date": "2026-12-08",
+      "cik": "800457",
+      "ticker": "DGICA",
+      "name": "DONEGAL GROUP INC",
+      "reason": "cannot confirm EV < $1,000M for DGICA: EV=$658.3M with $1,119.4M of unexplained_liabilities (up to $1,777.7M)",
+      "transient": false,
+      "bucket_data": {
+        "ticker": "DGICA",
+        "name": "DONEGAL GROUP INC",
+        "by_reporter": {
+          "935596": {
+            "reporter_cik": "935596",
+            "reporter_name": "DONEGAL MUTUAL INSURANCE CO",
+            "relationship": "10% Owner",
+            "total_value": 335104.9,
+            "shares": 19000.0,
+            "txn_count": 2
+          }
+        },
+        "filings": [
+          {
+            "form_meta": {
+              "reporter_name": "DONEGAL MUTUAL INSURANCE CO",
+              "reporter_cik": "935596",
+              "relationship": "10% Owner",
+              "issuer_cik": "800457",
+              "issuer_ticker": "DGICA",
+              "issuer_name": "DONEGAL GROUP INC"
+            },
+            "purchase_txns": [
+              {
+                "table": "nonDerivative",
+                "security_title": "Class A Common Stock",
+                "transaction_date": "2026-12-03",
+                "code": "P",
+                "shares": 10000.0,
+                "price": 17.5741,
+                "total_value": 175741.0,
+                "ownership": "D",
+                "ad_code": "A"
+              },
+              {
+                "table": "nonDerivative",
+                "security_title": "Class A Common Stock",
+                "transaction_date": "2026-12-04",
+                "code": "P",
+                "shares": 9000.0,
+                "price": 17.7071,
+                "total_value": 159363.9,
+                "ownership": "D",
+                "ad_code": "A"
+              }
+            ],
+            "value": 335104.9
+          }
+        ]
+      },
+      "first_seen": "2026-12-10T16:50:49+00:00",
+      "attempts": 1,
+      "abandoned": false,
+      "last_tried_date": "2026-12-10",
+      "last_reason": "cannot confirm EV < $1,000M for DGICA: EV=$655.5M with $1,119.4M of unexplained_liabilities (up to $1,774.9M)",
+      "last_tried": "2026-12-10T16:59:09+00:00"
+    },
+    {
+      "url_date": "2026-12-10",
+      "cik": "800457",
+      "ticker": "DGICA",
+      "name": "DONEGAL GROUP INC",
+      "reason": "cannot confirm EV < $1,000M for DGICA: EV=$655.5M with $1,119.4M of unexplained_liabilities (up to $1,774.9M)",
+      "transient": false,
+      "bucket_data": {
+        "ticker": "DGICA",
+        "name": "DONEGAL GROUP INC",
+        "by_reporter": {
+          "935596": {
+            "reporter_cik": "935596",
+            "reporter_name": "DONEGAL MUTUAL INSURANCE CO",
+            "relationship": "10% Owner",
+            "total_value": 355817.0,
+            "shares": 20000.0,
+            "txn_count": 2
+          }
+        },
+        "filings": [
+          {
+            "form_meta": {
+              "reporter_name": "DONEGAL MUTUAL INSURANCE CO",
+              "reporter_cik": "935596",
+              "relationship": "10% Owner",
+              "issuer_cik": "800457",
+              "issuer_ticker": "DGICA",
+              "issuer_name": "DONEGAL GROUP INC"
+            },
+            "purchase_txns": [
+              {
+                "table": "nonDerivative",
+                "security_title": "Class A Common Stock",
+                "transaction_date": "2026-12-07",
+                "code": "P",
+                "shares": 10000.0,
+                "price": 17.8229,
+                "total_value": 178229.0,
+                "ownership": "D",
+                "ad_code": "A"
+              },
+              {
+                "table": "nonDerivative",
+                "security_title": "Class A Common Stock",
+                "transaction_date": "2026-12-08",
+                "code": "P",
+                "shares": 10000.0,
+                "price": 17.7588,
+                "total_value": 177588.0,
+                "ownership": "D",
+                "ad_code": "A"
+              }
+            ],
+            "value": 355817.0
+          }
+        ]
+      },
+      "first_seen": "2026-12-10T17:01:26+00:00",
+      "attempts": 0,
+      "abandoned": false
+    },
+    {
+      "url_date": "2026-12-10",
+      "cik": "883237",
+      "ticker": "VRTS",
+      "name": "VIRTUS INVESTMENT PARTNERS, INC.",
+      "reason": "cannot confirm EV < $1,000M for VRTS: EV=$848.6M with $2,626.2M of unexplained_liabilities (up to $3,474.8M)",
+      "transient": false,
+      "bucket_data": {
+        "ticker": "VRTS",
+        "name": "VIRTUS INVESTMENT PARTNERS, INC.",
+        "by_reporter": {
+          "1385266": {
+            "reporter_cik": "1385266",
+            "reporter_name": "MORRIS W HOWARD",
+            "relationship": "Director",
+            "total_value": 226000.21919987001,
+            "shares": 2036.913,
+            "txn_count": 3
+          }
+        },
+        "filings": [
+          {
+            "form_meta": {
+              "reporter_name": "MORRIS W HOWARD",
+              "reporter_cik": "1385266",
+              "relationship": "Director",
+              "issuer_cik": "883237",
+              "issuer_ticker": "VRTS",
+              "issuer_name": "VIRTUS INVESTMENT PARTNERS, INC."
+            },
+            "purchase_txns": [
+              {
+                "table": "nonDerivative",
+                "security_title": "Common Stock",
+                "transaction_date": "2026-12-07",
+                "code": "P",
+                "shares": 903.2471,
+                "price": 110.7117,
+                "total_value": 100000.02196107,
+                "ownership": "D",
+                "ad_code": "A"
+              },
+              {
+                "table": "nonDerivative",
+                "security_title": "Common Stock",
+                "transaction_date": "2026-12-07",
+                "code": "P",
+                "shares": 234.4539,
+                "price": 110.896,
+                "total_value": 25999.9996944,
+                "ownership": "D",
+                "ad_code": "A"
+              },
+              {
+                "table": "nonDerivative",
+                "security_title": "Common Stock",
+                "transaction_date": "2026-12-07",
+                "code": "P",
+                "shares": 899.212,
+                "price": 111.2087,
+                "total_value": 100000.1975444,
+                "ownership": "I",
+                "ad_code": "A"
+              }
+            ],
+            "value": 226000.21919987001
+          }
+        ]
+      },
+      "first_seen": "2026-12-10T17:01:26+00:00",
+      "attempts": 0,
+      "abandoned": false
+    },
+    {
+      "url_date": "2026-12-10",
+      "cik": "1383414",
+      "ticker": "PNNT",
+      "name": "PENNANTPARK INVESTMENT CORP",
+      "reason": "cannot confirm EV < $1,000M for PNNT: EV=$413.5M with $613.7M of unexplained_liabilities (up to $1,027.2M)",
+      "transient": false,
+      "bucket_data": {
+        "ticker": "PNNT",
+        "name": "PENNANTPARK INVESTMENT CORP",
+        "by_reporter": {
+          "1284937": {
+            "reporter_cik": "1284937",
+            "reporter_name": "PENN ARTHUR H",
+            "relationship": "Director, Officer (Chairman), Other (CEO/Investment Adviser)",
+            "total_value": 317966.0,
+            "shares": 110000.0,
+            "txn_count": 2
+          }
+        },
+        "filings": [
+          {
+            "form_meta": {
+              "reporter_name": "PENN ARTHUR H",
+              "reporter_cik": "1284937",
+              "relationship": "Director, Officer (Chairman), Other (CEO/Investment Adviser)",
+              "issuer_cik": "1383414",
+              "issuer_ticker": "PNNT",
+              "issuer_name": "PENNANTPARK INVESTMENT CORP"
+            },
+            "purchase_txns": [
+              {
+                "table": "nonDerivative",
+                "security_title": "Common Stock",
+                "transaction_date": "2026-12-07",
+                "code": "P",
+                "shares": 60000.0,
+                "price": 2.8751,
+                "total_value": 172506.0,
+                "ownership": "I",
+                "ad_code": "A"
+              },
+              {
+                "table": "nonDerivative",
+                "security_title": "Common Stock",
+                "transaction_date": "2026-12-08",
+                "code": "P",
+                "shares": 50000.0,
+                "price": 2.9092,
+                "total_value": 145460.0,
+                "ownership": "I",
+                "ad_code": "A"
+              }
+            ],
+            "value": 317966.0
+          }
+        ]
+      },
+      "first_seen": "2026-12-10T17:01:26+00:00",
+      "attempts": 0,
+      "abandoned": false
     }
   ]
 }

@@ -4,20 +4,48 @@
   "name": "COASTAL FINANCIAL CORP",
   "description": "Coastal Financial Corporation operates as the bank holding company for Coastal Community Bank that provides various banking products and services to consumers and small and medium-sized businesses in the Puget Sound region in Washington. It accepts a range of deposit products, including demand and savings accounts, time deposits, and money market accounts. The company also offers commercial and industrial loans, such as term loans, commercial lines of credit, capital call lines working capital loans, equipment financing, borrowing base loans, small business administration loans, and other loan products; owner and non-owner-occupied real estate loans, and multi-family residential loans; construction and development loans; residential real estate loans; and consumer and other loans, including automobile, boat and recreational vehicle, and secured term loans, as well as personal lines of credit, including overdraft protection. In addition, it provides remote deposit capture, online and mobile banking, and direct and reciprocal deposit services; and debit cards. Further, the company offers business accounts and cash management services, including business checking and savings accounts, and treasury services, as well as Banking as a Service (BaaS), a platform that allows digital financial service partners to offer their customers banking services. The company was founded in 1997 and is headquartered in Everett, Washington.",
   "ownership": {
-    "inst_pct": 0.78571,
+    "inst_pct": 0.79004997,
     "insider_pct": 0.15293999,
-    "inst_count": 262,
-    "analyst_count": 4,
-    "rec_mean": 1.5,
+    "inst_count": 263,
+    "analyst_count": 5,
+    "rec_mean": 1.4,
     "rec_key": "strong_buy",
-    "target_mean": 53.25,
-    "short_pct_float": 0.096999995,
-    "shares_short": 1284696,
-    "short_days_to_cover": 5.47,
-    "short_as_of": "2026-10-30",
-    "as_of": "2026-11-20"
+    "target_mean": 52.6,
+    "short_pct_float": 0.1141,
+    "shares_short": 1510514,
+    "short_days_to_cover": 7.16,
+    "short_as_of": "2026-11-30",
+    "as_of": "2026-12-10"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-08",
+      "reporter_name": "HOVDE STEVEN D",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-12-07",
+      "code": "P",
+      "shares": 3313.0,
+      "price": 36.0,
+      "total_value": 119268.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001019966-26-000012"
+    },
+    {
+      "date_filed": "2026-12-07",
+      "reporter_name": "HOVDE STEVEN D",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-12-04",
+      "code": "P",
+      "shares": 187.0,
+      "price": 35.97,
+      "total_value": 6726.389999999999,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001019966-26-000010"
+    },
     {
       "date_filed": "2026-11-19",
       "reporter_name": "HOVDE STEVEN D",
@@ -2120,7 +2148,7 @@
     }
   ],
   "valuation": {
-    "share_price": 37.25,
+    "share_price": 36.36000061035156,
     "shares_basic": 15291390,
     "shares_basic_as_of": "2026-10-30",
     "options": 694519,
@@ -2133,8 +2161,8 @@
       "concept": null
     },
     "ttm_revenue": 733789000.0,
-    "mc_basic": 569604277.5,
-    "ev_basic": -137646722.5
+    "mc_basic": 555994949.7331238,
+    "ev_basic": -151256050.26687622
   },
   "financials": {
     "income_statement": {
@@ -3079,5 +3107,5 @@
       }
     }
   },
-  "last_updated": "2026-11-20T18:45:36+00:00"
+  "last_updated": "2026-12-10T16:56:46+00:00"
 }

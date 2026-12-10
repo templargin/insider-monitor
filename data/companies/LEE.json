@@ -5,19 +5,61 @@
   "description": "Lee Enterprises, Incorporated, a digital-first subscription and marketing services company, provides local news and information, and advertising services in the United States. The company offers digital subscription platforms; daily and weekly newspapers; and niche products for national and international news are accessible across digital and print formats through websites and mobile applications. It also provides subscription services through digital and print subscriptions; and omni-channel marketing solutions, including digital, print, programmatic, video, and social media campaigns. In addition, the company offers commercial printing, distribution, and other digital services through SaaS content management solution. Lee Enterprises, Incorporated was founded in 1890 and is based in Davenport, Iowa.",
   "ownership": {
     "inst_pct": 0.22684,
-    "insider_pct": 0.73370004,
+    "insider_pct": 0.73807997,
     "inst_count": 92,
     "analyst_count": null,
     "rec_mean": null,
     "rec_key": null,
     "target_mean": null,
-    "short_pct_float": 0.0706,
-    "shares_short": 495388,
-    "short_days_to_cover": 13.67,
-    "short_as_of": "2026-11-13",
-    "as_of": "2026-12-04"
+    "short_pct_float": 0.0757,
+    "shares_short": 530885,
+    "short_days_to_cover": 13.42,
+    "short_as_of": "2026-11-30",
+    "as_of": "2026-12-10"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-08",
+      "reporter_name": "Hoffmann David Henry",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-12-08",
+      "code": "P",
+      "shares": 11536.0,
+      "price": 7.33,
+      "total_value": 84558.88,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001183010-26-000079"
+    },
+    {
+      "date_filed": "2026-12-08",
+      "reporter_name": "Hoffmann David Henry",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-12-07",
+      "code": "P",
+      "shares": 11536.0,
+      "price": 7.34,
+      "total_value": 84674.24,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001183010-26-000079"
+    },
+    {
+      "date_filed": "2026-12-08",
+      "reporter_name": "Hoffmann David Henry",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-12-04",
+      "code": "P",
+      "shares": 10029.0,
+      "price": 7.7,
+      "total_value": 77223.3,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001183010-26-000079"
+    },
     {
       "date_filed": "2026-12-03",
       "reporter_name": "Hoffmann David Henry",
@@ -2610,7 +2652,7 @@
     }
   ],
   "valuation": {
-    "share_price": 7.599999904632568,
+    "share_price": 7.559999942779541,
     "shares_basic": 22292044,
     "shares_basic_as_of": "2026-07-31",
     "options": 32000,
@@ -2619,8 +2661,8 @@
     "debt": 454715000,
     "debt_flag": null,
     "ttm_revenue": 517102000.0,
-    "mc_basic": 169419532.27406502,
-    "ev_basic": 564706532.274065
+    "mc_basic": 168527851.364439,
+    "ev_basic": 563814851.364439
   },
   "financials": {
     "income_statement": {
@@ -3784,5 +3826,5 @@
       }
     }
   },
-  "last_updated": "2026-12-04T19:24:20+00:00"
+  "last_updated": "2026-12-10T16:56:08+00:00"
 }

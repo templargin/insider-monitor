@@ -4,20 +4,48 @@
   "name": "Quanterix Corp",
   "description": "Quanterix Corporation, a life sciences company in North America, Europe, the Middle East, Africa, and the Asia Pacific regions. The company offers HD-X instrument, a protein detection platform; and SR-X instrument that enables researchers to apply Simoa detection in an expanded range of applications. It also provides SP-X instrument that is based on Simoa planar array technology for the measurement of multiplex chemiluminescent immunoassays. The company's products include assays include all components required to run enzyme-based immunoassay, such as beads, capture and detector reagents, and enzyme reagents and substrate; and replacement parts, reagents, and antibodies. In addition, the company offers contract research and clinical laboratory testing services, including research and clinical trial testing, and lucent diagnostic services. The company primarily operates in the areas of neurology, oncology and immunology, and inflammation. It sells its products for the life science research sector primarily to laboratories associated with academic and governmental research institutions, as well as pharmaceutical, biotechnology, and contract research companies through a direct field sale, support organizations, and sales force and distributors. The company was formerly known as Digital Genomics, Inc. and changed its name to Quanterix Corporation in August 2007. Quanterix Corporation was incorporated in 2007 and is headquartered in Billerica, Massachusetts.",
   "ownership": {
-    "inst_pct": 0.71603996,
+    "inst_pct": 0.71616995,
     "insider_pct": 0.06413,
     "inst_count": 176,
     "analyst_count": 3,
-    "rec_mean": 3.0,
-    "rec_key": "hold",
+    "rec_mean": null,
+    "rec_key": null,
     "target_mean": 3.33333,
-    "short_pct_float": 0.0975,
-    "shares_short": 4115330,
-    "short_days_to_cover": 8.53,
-    "short_as_of": "2026-11-13",
-    "as_of": "2026-11-30"
+    "short_pct_float": 0.0941,
+    "shares_short": 3972031,
+    "short_days_to_cover": 4.5,
+    "short_as_of": "2026-11-30",
+    "as_of": "2026-12-10"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-09",
+      "reporter_name": "Flynn Karen",
+      "relationship": "Director",
+      "transaction_date": "2026-12-08",
+      "code": "P",
+      "shares": 55098.0,
+      "price": 2.83,
+      "total_value": 155927.34,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001553599-26-000004"
+    },
+    {
+      "date_filed": "2026-12-09",
+      "reporter_name": "Flynn Karen",
+      "relationship": "Director",
+      "transaction_date": "2026-12-07",
+      "code": "P",
+      "shares": 43323.0,
+      "price": 2.7,
+      "total_value": 116972.1,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001553599-26-000004"
+    },
     {
       "date_filed": "2026-11-27",
       "reporter_name": "DONNELLY WILLIAM P",
@@ -4707,24 +4735,10 @@
       "table": "nonDerivative",
       "ownership": "D",
       "accession": "0001562180-24-008462"
-    },
-    {
-      "date_filed": "2024-12-02",
-      "reporter_name": "Toloue Masoud",
-      "relationship": "Director, Officer (President & CEO)",
-      "transaction_date": "2024-11-30",
-      "code": "F",
-      "shares": -368.0,
-      "price": 12.33,
-      "total_value": -4537.44,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001562180-24-008051"
     }
   ],
   "valuation": {
-    "share_price": 2.25,
+    "share_price": 2.565000057220459,
     "shares_basic": 47478422,
     "shares_basic_as_of": "2026-11-02",
     "options": 3651000,
@@ -4733,8 +4747,8 @@
     "debt": null,
     "debt_flag": null,
     "ttm_revenue": 148150000.0,
-    "mc_basic": 106826449.5,
-    "ev_basic": 70962449.5
+    "mc_basic": 121782155.1467371,
+    "ev_basic": 85918155.1467371
   },
   "financials": {
     "income_statement": {
@@ -5995,5 +6009,5 @@
       }
     }
   },
-  "last_updated": "2026-11-30T23:33:17+00:00"
+  "last_updated": "2026-12-10T17:04:10+00:00"
 }

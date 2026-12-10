@@ -4,20 +4,62 @@
   "name": "Orthofix Medical Inc.",
   "description": "Orthofix Medical Inc., together with its subsidiaries, operates as a medical technology company in the United States, Italy, the United Kingdom, France, Germany, Brazil, and internationally. It operates through two segments, Global Spine and Global Limb Reconstruction. The Global Spine segment manufactures, distributes, and provides support services for bone growth stimulation devices that enhance bone fusion; designs, develops, and markets a portfolio of spine fixation implant products for use throughout the spinal column; and offers bone graft substitutes, such as fiber-based and particulate demineralized bone matrices, cellular bone allografts, collagen ceramic matrices, and synthetic bone void fillers in various forms with supporting graft delivery solutions to treat various spinal, orthopedic, and dental conditions. This segment also designs, develops, and markets a portfolio of navigation technologies, including tracked surgical tools, intelligent software, and imaging equipment based on machine-vision and optical innovations; and 7D FLASH Navigation System, a navigation platform for spinal and cranial procedures. The Global Limb Reconstruction segment offers products and solutions for the underserved limb reconstruction market, including deformity correction, limb lengthening, complex fracture management, and limb preservation. This segment also designs, develops, and markets external and internal fixation limb reconstruction products that are coupled with enabling digital technologies to support the entire patient care continuum. It sells its products through distributors and sales representatives to hospitals, healthcare organizations, healthcare providers, ambulatory surgery centers, and out-patient hospitals. The company was formerly known as Orthofix International N.V. and changed its name to Orthofix Medical Inc. in July 2018. Orthofix Medical Inc. was founded in 1980 and is headquartered in Lewisville, Texas.",
   "ownership": {
-    "inst_pct": 0.95881,
-    "insider_pct": 0.02172,
-    "inst_count": 193,
+    "inst_pct": 0.99333,
+    "insider_pct": 0.021710001,
+    "inst_count": 191,
     "analyst_count": 4,
     "rec_mean": 1.75,
     "rec_key": "buy",
-    "target_mean": 10.0,
-    "short_pct_float": 0.060300004,
-    "shares_short": 2173386,
-    "short_days_to_cover": 5.46,
-    "short_as_of": "2026-10-30",
-    "as_of": "2026-11-13"
+    "target_mean": 9.5,
+    "short_pct_float": 0.066,
+    "shares_short": 2381149,
+    "short_days_to_cover": 3.29,
+    "short_as_of": "2026-11-30",
+    "as_of": "2026-12-10"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-07",
+      "reporter_name": "Juniper Investment Company, LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2026-12-07",
+      "code": "P",
+      "shares": 315000.0,
+      "price": 6.3191,
+      "total_value": 1990516.5,
+      "security_title": "Common Stock, $0.10 par value per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001794034-26-000009"
+    },
+    {
+      "date_filed": "2026-12-07",
+      "reporter_name": "Juniper Investment Company, LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2026-12-03",
+      "code": "P",
+      "shares": 4000.0,
+      "price": 5.9955,
+      "total_value": 23982.0,
+      "security_title": "Common Stock, $0.10 par value per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001794034-26-000009"
+    },
+    {
+      "date_filed": "2026-12-03",
+      "reporter_name": "Fisher Patrick",
+      "relationship": "Officer (President, Global Limb Recon)",
+      "transaction_date": "2026-12-01",
+      "code": "S",
+      "shares": -150.0,
+      "price": 6.51,
+      "total_value": -976.5,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001193125-26-487092"
+    },
     {
       "date_filed": "2026-11-12",
       "reporter_name": "Juniper Investment Company, LLC",
@@ -1756,7 +1798,7 @@
     }
   ],
   "valuation": {
-    "share_price": 7.199999809265137,
+    "share_price": 6.034999847412109,
     "shares_basic": 40759801,
     "shares_basic_as_of": "2026-11-05",
     "options": 3223000,
@@ -1765,8 +1807,8 @@
     "debt": 234851000,
     "debt_flag": null,
     "ttm_revenue": 835414000.0,
-    "mc_basic": 293470559.4256849,
-    "ev_basic": 441999559.4256849
+    "mc_basic": 245985392.81554794,
+    "ev_basic": 394514392.81554794
   },
   "financials": {
     "income_statement": {
@@ -3011,5 +3053,5 @@
       }
     }
   },
-  "last_updated": "2026-11-13T18:02:57+00:00"
+  "last_updated": "2026-12-10T16:51:44+00:00"
 }

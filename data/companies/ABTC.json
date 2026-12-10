@@ -4,20 +4,48 @@
   "name": "American Bitcoin Corp.",
   "description": "American Bitcoin Corp., a Bitcoin accumulation platform company, focuses on building a Bitcoin infrastructure platform. The company is engaged in the operation of application-specific integrated circuit miners for the purpose of mining Bitcoin and the strategic accumulation of a Bitcoin reserve. The company is based in Miami, Florida. American Bitcoin Corp. operates as a subsidiary of Hut 8 Corp.",
   "ownership": {
-    "inst_pct": 0.32799,
-    "insider_pct": 0.03279,
-    "inst_count": 121,
+    "inst_pct": 0.32801998,
+    "insider_pct": 0.07531,
+    "inst_count": 122,
     "analyst_count": 4,
     "rec_mean": 1.25,
     "rec_key": "strong_buy",
-    "target_mean": 12.25,
-    "short_pct_float": 0.1535,
-    "shares_short": 4073591,
-    "short_days_to_cover": 4.16,
-    "short_as_of": "2026-11-13",
-    "as_of": "2026-12-04"
+    "target_mean": 11.5,
+    "short_pct_float": 0.1599,
+    "shares_short": 4244195,
+    "short_days_to_cover": 3.86,
+    "short_as_of": "2026-11-30",
+    "as_of": "2026-12-10"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-07",
+      "reporter_name": "Mateen Justin",
+      "relationship": "Director",
+      "transaction_date": "2026-12-04",
+      "code": "P",
+      "shares": 25000.0,
+      "price": 4.7448,
+      "total_value": 118619.99999999999,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001193125-26-490050"
+    },
+    {
+      "date_filed": "2026-12-07",
+      "reporter_name": "Mateen Justin",
+      "relationship": "Director",
+      "transaction_date": "2026-12-03",
+      "code": "P",
+      "shares": 395000.0,
+      "price": 5.0643,
+      "total_value": 2000398.5,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001193125-26-490050"
+    },
     {
       "date_filed": "2026-12-03",
       "reporter_name": "Busch Richard",
@@ -916,7 +944,7 @@
     }
   ],
   "valuation": {
-    "share_price": 4.730000019073486,
+    "share_price": 4.845300197601318,
     "shares_basic": 72822306.0,
     "shares_basic_as_of": "2026-11-04",
     "options": 534248,
@@ -925,8 +953,8 @@
     "debt": null,
     "debt_flag": null,
     "ttm_revenue": 270809000.0,
-    "mc_basic": 344449508.76897526,
-    "ev_basic": 337040508.76897526
+    "mc_basic": 352845933.6515837,
+    "ev_basic": 345436933.6515837
   },
   "financials": {
     "income_statement": {
@@ -2147,5 +2175,5 @@
       }
     }
   },
-  "last_updated": "2026-12-04T19:25:21+00:00"
+  "last_updated": "2026-12-10T16:53:11+00:00"
 }

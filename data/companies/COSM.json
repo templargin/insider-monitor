@@ -5,19 +5,75 @@
   "description": "Cosmos Health Inc. manufactures, develops, and trades branded nutraceutical products in Greece, the United Kingdom, Croatia, Bulgaria, the United Arab Emirates, Albania, North Macedonia, and Cyprus. The company provides prescription medications, over-the-counter drugs, medical devices, food supplements, nutraceuticals, cosmetics and other healthcare products under the Sky Premium Life and Mediterranation brand names. It offers ASTO-CHOL (Pravastatin), Diorium (Omeprazole), HEART-FREE (Clopidogrel), LIPICHOL (Atorvastatin), Miltus (Donepezil), Newzypra (Olanzapine), PNEUMO-KAST (Montelukast), Sahar (Pioglitazone), VIVALCID (Leucovorin), and Diabit-is (Sitagliptin). In addition, the company offers branded biocides and antiseptic soaps under the C-Sept and C-Scrub brand names; and other pharmaceutical products include Melatonin Spray, used to reduce insomnia and jet lag; Otikon ear drops, which is a Class II medical device in the form of ear drops; and baby foods, such as organic powder milk, pasta with minced meat, whole grain rice cereals, whole grain cereal porridges, and organic rice creams with vanilla milk, as well as pear, carrot and banana pur\u00e9e under the Bio-bebe brand. It serves wholesalers and retail healthcare providers. The company was founded in 2009 and is headquartered in Thessaloniki, Greece.",
   "ownership": {
     "inst_pct": 0.08322,
-    "insider_pct": 0.23587,
+    "insider_pct": 0.25948,
     "inst_count": 30,
     "analyst_count": 2,
     "rec_mean": 1.0,
     "rec_key": "strong_buy",
-    "target_mean": 18.5,
-    "short_pct_float": 0.0256,
-    "shares_short": 115822,
-    "short_days_to_cover": 0.89,
-    "short_as_of": "2026-11-13",
-    "as_of": "2026-12-04"
+    "target_mean": 18.0,
+    "short_pct_float": 0.0482,
+    "shares_short": 225803,
+    "short_days_to_cover": 1.35,
+    "short_as_of": "2026-11-30",
+    "as_of": "2026-12-10"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-09",
+      "reporter_name": "Terzis Georgios",
+      "relationship": "Officer (Chief Financial Officer)",
+      "transaction_date": "2026-12-08-05:00",
+      "code": "A",
+      "shares": 18595.0,
+      "price": 2.42,
+      "total_value": 44999.9,
+      "security_title": "Common Stock, par value $.001",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001477932-26-007480"
+    },
+    {
+      "date_filed": "2026-12-09",
+      "reporter_name": "Siokas Grigorios",
+      "relationship": "Director, Officer (Chief Executive Officer), 10% Owner",
+      "transaction_date": "2026-12-08-05:00",
+      "code": "P",
+      "shares": 51240.0,
+      "price": 2.42,
+      "total_value": 124000.8,
+      "security_title": "Common Stock, par value $.001",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001477932-26-007474"
+    },
+    {
+      "date_filed": "2026-12-08",
+      "reporter_name": "Siokas Grigorios",
+      "relationship": "Director, Officer (Chief Executive Officer), 10% Owner",
+      "transaction_date": "2026-12-07-05:00",
+      "code": "P",
+      "shares": 44118.0,
+      "price": 3.06,
+      "total_value": 135001.08000000002,
+      "security_title": "Common Stock, par value $.001",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001477932-26-007460"
+    },
+    {
+      "date_filed": "2026-12-07",
+      "reporter_name": "Siokas Grigorios",
+      "relationship": "Director, Officer (Chief Executive Officer), 10% Owner",
+      "transaction_date": "2026-12-04-05:00",
+      "code": "P",
+      "shares": 23841.0,
+      "price": 3.02,
+      "total_value": 71999.82,
+      "security_title": "Common Stock, par value $.001",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001477932-26-007435"
+    },
     {
       "date_filed": "2026-12-03",
       "reporter_name": "Siokas Grigorios",
@@ -846,7 +902,7 @@
     }
   ],
   "valuation": {
-    "share_price": 3.140000104904175,
+    "share_price": 2.390000104904175,
     "shares_basic": 5430385,
     "shares_basic_as_of": "2026-11-23",
     "options": 0,
@@ -855,8 +911,8 @@
     "debt": 2948275,
     "debt_flag": null,
     "ttm_revenue": 73296904.0,
-    "mc_basic": 17051409.469670057,
-    "ev_basic": 18910927.469670057
+    "mc_basic": 12978620.719670057,
+    "ev_basic": 14838138.719670057
   },
   "financials": {
     "income_statement": {
@@ -2154,5 +2210,5 @@
       }
     }
   },
-  "last_updated": "2026-12-04T19:24:59+00:00"
+  "last_updated": "2026-12-10T17:03:20+00:00"
 }
