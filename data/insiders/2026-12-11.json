@@ -1,0 +1,167 @@
+{
+  "url_date": "2026-12-11",
+  "weekday": "Friday",
+  "filing_dates": [
+    "2026-12-10"
+  ],
+  "generated_at": "2026-12-11T11:32:21+00:00",
+  "tickers": [
+    {
+      "ticker": "TCPC",
+      "name": "BlackRock TCP Capital Corp.",
+      "total_value": 1364046.2999999998,
+      "ev_basic": 402140518.4012737,
+      "mc_basic": 328898884.4012737,
+      "insiders": [
+        {
+          "reporter_name": "Saba Capital Management, L.P.",
+          "relationship": "10% Owner",
+          "total_value": 1364046.2999999998,
+          "shares": 339315.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "TXO",
+      "name": "TXO Partners, L.P.",
+      "total_value": 774751.0671000001,
+      "ev_basic": 961091749.3511257,
+      "mc_basic": 698624749.3511257,
+      "insiders": [
+        {
+          "reporter_name": "SIMPSON BOB R",
+          "relationship": "Director, 10% Owner",
+          "total_value": 774751.0671000001,
+          "shares": 61530.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "PRTA",
+      "name": "PROTHENA CORP PUBLIC LTD CO",
+      "total_value": 732032.9999999999,
+      "ev_basic": 147132817.81160736,
+      "mc_basic": 418500817.81160736,
+      "insiders": [
+        {
+          "reporter_name": "SCULLY WILLIAM P",
+          "relationship": "10% Owner",
+          "total_value": 732032.9999999999,
+          "shares": 90000.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "OIG",
+      "name": "Orion180 Insurance Group Inc.",
+      "total_value": 285852.15,
+      "ev_basic": 641965058.5943222,
+      "mc_basic": 751676058.5943222,
+      "insiders": [
+        {
+          "reporter_name": "DEUTSCH ROBERT V",
+          "relationship": "Director",
+          "total_value": 285852.15,
+          "shares": 28443.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "CAL",
+      "name": "CALERES INC",
+      "total_value": 175763.55000000002,
+      "ev_basic": 255955868.04122162,
+      "mc_basic": 292669868.0412216,
+      "insiders": [
+        {
+          "reporter_name": "Schmidt John W",
+          "relationship": "Director, Officer (President & CEO, Caleres)",
+          "total_value": 175763.55000000002,
+          "shares": 20000.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "SCM",
+      "name": "Stellus Capital Investment Corp",
+      "total_value": 115900.0,
+      "ev_basic": 773465067.2126055,
+      "mc_basic": 164849335.21260548,
+      "insiders": [
+        {
+          "reporter_name": "Ladd Robert T.",
+          "relationship": "Director, Officer (President and CEO)",
+          "total_value": 115900.0,
+          "shares": 20000.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "DLX",
+      "name": "DELUXE CORP",
+      "total_value": 100009.04000000001,
+      "ev_basic": 967115323.2651997,
+      "mc_basic": 966715323.2651997,
+      "insiders": [
+        {
+          "reporter_name": "McCarthy Barry C",
+          "relationship": "Director, Officer (President & CEO)",
+          "total_value": 100009.04000000001,
+          "shares": 4792.0,
+          "txn_count": 2
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "MXF",
+      "name": "MEXICO FUND INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "ECF",
+      "name": "ELLSWORTH GROWTH & INCOME FUND LTD",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "LEO",
+      "name": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "TEN",
+      "name": "TSAKOS ENERGY NAVIGATION LTD",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "LX",
+      "name": "LexinFintech Holdings Ltd.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "ECX",
+      "name": "ECARX Holdings Inc.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": null,
+      "name": "Partners Group Growth, LLC",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    }
+  ],
+  "unresolved": []
+}

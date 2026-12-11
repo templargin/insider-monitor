@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:44:48+00:00",
+  "generated_at": "2026-12-11T11:30:31+00:00",
   "entries": [
     {
       "url_date": "2026-08-13",
@@ -4804,7 +4804,7 @@
       "abandoned": false,
       "last_tried_date": "2026-12-11",
       "last_reason": "cannot confirm EV < $1,000M for DGICA: EV=$643.9M with $1,119.4M of unexplained_liabilities (up to $1,763.3M)",
-      "last_tried": "2026-12-11T03:42:33+00:00"
+      "last_tried": "2026-12-11T11:30:29+00:00"
     },
     {
       "url_date": "2026-12-10",
@@ -4865,8 +4865,11 @@
         ]
       },
       "first_seen": "2026-12-10T17:01:26+00:00",
-      "attempts": 1,
-      "abandoned": false
+      "attempts": 2,
+      "abandoned": false,
+      "last_tried_date": "2026-12-11",
+      "last_reason": "cannot confirm EV < $1,000M for DGICA: EV=$643.9M with $1,119.4M of unexplained_liabilities (up to $1,763.3M)",
+      "last_tried": "2026-12-11T11:30:30+00:00"
     },
     {
       "url_date": "2026-12-10",
@@ -4938,8 +4941,11 @@
         ]
       },
       "first_seen": "2026-12-10T17:01:26+00:00",
-      "attempts": 1,
-      "abandoned": false
+      "attempts": 2,
+      "abandoned": false,
+      "last_tried_date": "2026-12-11",
+      "last_reason": "cannot confirm EV < $1,000M for VRTS: EV=$818.5M with $2,626.2M of unexplained_liabilities (up to $3,444.7M)",
+      "last_tried": "2026-12-11T11:30:30+00:00"
     },
     {
       "url_date": "2026-12-10",
@@ -5000,8 +5006,11 @@
         ]
       },
       "first_seen": "2026-12-10T17:01:26+00:00",
-      "attempts": 1,
-      "abandoned": false
+      "attempts": 2,
+      "abandoned": false,
+      "last_tried_date": "2026-12-11",
+      "last_reason": "cannot confirm EV < $1,000M for PNNT: EV=$412.2M with $613.7M of unexplained_liabilities (up to $1,025.9M)",
+      "last_tried": "2026-12-11T11:30:31+00:00"
     }
   ]
 }
