@@ -15,7 +15,7 @@
     "shares_short": 3003306,
     "short_days_to_cover": 7.5,
     "short_as_of": "2026-11-30",
-    "as_of": "2026-12-10"
+    "as_of": "2026-12-11"
   },
   "form4_filings": [
     {
@@ -1305,38 +1305,10 @@
       "table": "nonDerivative",
       "ownership": "D",
       "accession": "0001062993-24-020657"
-    },
-    {
-      "date_filed": "2024-12-10",
-      "reporter_name": "FENCL ERIC R",
-      "relationship": "Officer (CAO, Gen. Counsel & Secretary)",
-      "transaction_date": "2024-12-09",
-      "code": "S",
-      "shares": -9074.0,
-      "price": 40.2835,
-      "total_value": -365532.479,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001062993-24-020367"
-    },
-    {
-      "date_filed": "2024-12-10",
-      "reporter_name": "Rotenberg Lesli",
-      "relationship": "Director",
-      "transaction_date": "2024-12-09",
-      "code": "S",
-      "shares": -2473.0,
-      "price": 41.1028,
-      "total_value": -101647.2244,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001062993-24-020366"
     }
   ],
   "valuation": {
-    "share_price": 21.420000076293945,
+    "share_price": 20.530000686645508,
     "shares_basic": 11982234,
     "shares_basic_as_of": "2026-12-09",
     "options": 0,
@@ -1345,8 +1317,8 @@
     "debt": null,
     "debt_flag": null,
     "ttm_revenue": 507615000.0,
-    "mc_basic": 256659453.1941719,
-    "ev_basic": 246964453.1941719
+    "mc_basic": 245995272.24754715,
+    "ev_basic": 236300272.24754715
   },
   "financials": {
     "income_statement": {
@@ -2381,5 +2353,5 @@
       }
     }
   },
-  "last_updated": "2026-12-10T17:02:05+00:00"
+  "last_updated": "2026-12-11T03:45:08+00:00"
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:01:26+00:00",
+  "generated_at": "2026-12-11T03:44:48+00:00",
   "entries": [
     {
       "url_date": "2026-08-13",
@@ -4800,18 +4800,18 @@
         ]
       },
       "first_seen": "2026-12-10T16:50:49+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "abandoned": false,
-      "last_tried_date": "2026-12-10",
-      "last_reason": "cannot confirm EV < $1,000M for DGICA: EV=$655.5M with $1,119.4M of unexplained_liabilities (up to $1,774.9M)",
-      "last_tried": "2026-12-10T16:59:09+00:00"
+      "last_tried_date": "2026-12-11",
+      "last_reason": "cannot confirm EV < $1,000M for DGICA: EV=$643.9M with $1,119.4M of unexplained_liabilities (up to $1,763.3M)",
+      "last_tried": "2026-12-11T03:42:33+00:00"
     },
     {
       "url_date": "2026-12-10",
       "cik": "800457",
       "ticker": "DGICA",
       "name": "DONEGAL GROUP INC",
-      "reason": "cannot confirm EV < $1,000M for DGICA: EV=$655.5M with $1,119.4M of unexplained_liabilities (up to $1,774.9M)",
+      "reason": "cannot confirm EV < $1,000M for DGICA: EV=$643.9M with $1,119.4M of unexplained_liabilities (up to $1,763.3M)",
       "transient": false,
       "bucket_data": {
         "ticker": "DGICA",
@@ -4865,7 +4865,7 @@
         ]
       },
       "first_seen": "2026-12-10T17:01:26+00:00",
-      "attempts": 0,
+      "attempts": 1,
       "abandoned": false
     },
     {
@@ -4873,7 +4873,7 @@
       "cik": "883237",
       "ticker": "VRTS",
       "name": "VIRTUS INVESTMENT PARTNERS, INC.",
-      "reason": "cannot confirm EV < $1,000M for VRTS: EV=$848.6M with $2,626.2M of unexplained_liabilities (up to $3,474.8M)",
+      "reason": "cannot confirm EV < $1,000M for VRTS: EV=$818.5M with $2,626.2M of unexplained_liabilities (up to $3,444.7M)",
       "transient": false,
       "bucket_data": {
         "ticker": "VRTS",
@@ -4938,7 +4938,7 @@
         ]
       },
       "first_seen": "2026-12-10T17:01:26+00:00",
-      "attempts": 0,
+      "attempts": 1,
       "abandoned": false
     },
     {
@@ -4946,7 +4946,7 @@
       "cik": "1383414",
       "ticker": "PNNT",
       "name": "PENNANTPARK INVESTMENT CORP",
-      "reason": "cannot confirm EV < $1,000M for PNNT: EV=$413.5M with $613.7M of unexplained_liabilities (up to $1,027.2M)",
+      "reason": "cannot confirm EV < $1,000M for PNNT: EV=$412.2M with $613.7M of unexplained_liabilities (up to $1,025.9M)",
       "transient": false,
       "bucket_data": {
         "ticker": "PNNT",
@@ -5000,7 +5000,7 @@
         ]
       },
       "first_seen": "2026-12-10T17:01:26+00:00",
-      "attempts": 0,
+      "attempts": 1,
       "abandoned": false
     }
   ]
