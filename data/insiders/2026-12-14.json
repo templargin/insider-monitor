@@ -1,0 +1,216 @@
+{
+  "url_date": "2026-12-14",
+  "weekday": "Monday",
+  "filing_dates": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+  ],
+  "generated_at": "2026-12-14T11:33:25+00:00",
+  "tickers": [
+    {
+      "ticker": "SUPA",
+      "name": "Superplanet, Inc.",
+      "total_value": 2500000.0,
+      "ev_basic": 8573474.010135889,
+      "mc_basic": 12930474.010135889,
+      "insiders": [
+        {
+          "reporter_name": "Metaplanet Holdings, Inc.",
+          "relationship": "10% Owner",
+          "total_value": 2500000.0,
+          "shares": 25000.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "TCPC",
+      "name": "BlackRock TCP Capital Corp.",
+      "total_value": 1463336.75,
+      "ev_basic": 407174680.10031843,
+      "mc_basic": 333933046.10031843,
+      "insiders": [
+        {
+          "reporter_name": "Saba Capital Management, L.P.",
+          "relationship": "10% Owner",
+          "total_value": 1463336.75,
+          "shares": 370465.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "GAME",
+      "name": "GameSquare Holdings, Inc.",
+      "total_value": 516800.0,
+      "ev_basic": 32298866.04692793,
+      "mc_basic": 28164618.04692793,
+      "insiders": [
+        {
+          "reporter_name": "Porter Stuart D",
+          "relationship": "Director",
+          "total_value": 516800.0,
+          "shares": 323000.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "CWGL",
+      "name": "Crimson Wine Group, Ltd",
+      "total_value": 395662.08,
+      "ev_basic": 99040741.17632365,
+      "mc_basic": 76991741.17632365,
+      "insiders": [
+        {
+          "reporter_name": "STEINBERG JOSEPH S",
+          "relationship": "Director, 10% Owner",
+          "total_value": 197834.78,
+          "shares": 52897.0,
+          "txn_count": 1
+        },
+        {
+          "reporter_name": "Cumming John D.",
+          "relationship": "Director, 10% Owner",
+          "total_value": 197827.30000000002,
+          "shares": 52895.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "TISI",
+      "name": "TEAM INC",
+      "total_value": 275311.6,
+      "ev_basic": 430833577.6953678,
+      "mc_basic": 126910577.69536781,
+      "insiders": [
+        {
+          "reporter_name": "Roeder Clinton William",
+          "relationship": "Officer (Chief Financial Officer)",
+          "total_value": 275311.6,
+          "shares": 10585.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "LEE",
+      "name": "LEE ENTERPRISES, Inc",
+      "total_value": 260713.60000000003,
+      "ev_basic": 549232221.3778749,
+      "mc_basic": 156018221.37787485,
+      "insiders": [
+        {
+          "reporter_name": "Hoffmann David Henry",
+          "relationship": "Director, 10% Owner",
+          "total_value": 260713.60000000003,
+          "shares": 34608.0,
+          "txn_count": 3
+        }
+      ]
+    },
+    {
+      "ticker": "NTB",
+      "name": "Bank of N.T. Butterfield & Son Ltd",
+      "total_value": 156300.0,
+      "ev_basic": 344404830.5562134,
+      "mc_basic": 2053340830.5562134,
+      "insiders": [
+        {
+          "reporter_name": "Lynch Mark T",
+          "relationship": "Director",
+          "total_value": 156300.0,
+          "shares": 3000.0,
+          "txn_count": 1
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "MXF",
+      "name": "MEXICO FUND INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "CMCL",
+      "name": "Caledonia Mining Corp Plc",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "ECF",
+      "name": "ELLSWORTH GROWTH & INCOME FUND LTD",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "LEO",
+      "name": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "JOF",
+      "name": "JAPAN SMALLER CAPITALIZATION FUND INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "GAIIX",
+      "name": "Gladstone Alternative Income Fund",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "YSG",
+      "name": "Yatsen Holding Ltd",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "BORR",
+      "name": "Borr Drilling Ltd",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "ECX",
+      "name": "ECARX Holdings Inc.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": null,
+      "name": "Diameter Credit Co",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    }
+  ],
+  "unresolved": [
+    {
+      "ticker": "DGICA",
+      "name": "DONEGAL GROUP INC",
+      "cik": "800457",
+      "reason": "cannot confirm EV < $1,000M for DGICA: EV=$642.4M with $1,119.4M of unexplained_liabilities (up to $1,761.8M)",
+      "transient": false
+    },
+    {
+      "ticker": "OIG",
+      "name": "Orion180 Insurance Group Inc.",
+      "cik": "2124472",
+      "reason": "cannot confirm EV < $1,000M for OIG: EV=$669.5M with $357.8M of unexplained_liabilities (up to $1,027.4M)",
+      "transient": false
+    },
+    {
+      "ticker": "PNNT",
+      "name": "PENNANTPARK INVESTMENT CORP",
+      "cik": "1383414",
+      "reason": "cannot confirm EV < $1,000M for PNNT: EV=$407.6M with $613.7M of unexplained_liabilities (up to $1,021.4M)",
+      "transient": false
+    }
+  ]
+}

@@ -5,7 +5,7 @@
   "description": "Crimson Wine Group, Ltd., through its subsidiaries, produces and sells luxury wines in the United States. The company operates in two segments, Wholesale and Direct to Consumer. It also involved in selling of bulk wines and grapes and other non-wine retail sales, such as merchandise; and provision of custom winemaking, special event, and tasting services. The company sells its products under the Pine Ridge Vineyards, Archery Summit, Chamisal Vineyards, Seghesio Family Vineyards, Double Canyon, Seven Hills Winery, and Malene Wines brands. It offers wines to distributors; directly to consumers through wine club memberships; wineries' tasting rooms; and through its website, third-party websites, direct phone calls, and other online sales. The company was formerly known as Leucadia Cellars, Ltd. and changed its name to Crimson Wine Group, Ltd. in November 2007. The company was incorporated in 1991 and is headquartered in Napa, California.",
   "ownership": {
     "inst_pct": 0.24481001,
-    "insider_pct": 0.35112,
+    "insider_pct": 0.35476002,
     "inst_count": 10,
     "analyst_count": null,
     "rec_mean": null,
@@ -15,9 +15,65 @@
     "shares_short": null,
     "short_days_to_cover": null,
     "short_as_of": null,
-    "as_of": "2026-11-24"
+    "as_of": "2026-12-14"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-11",
+      "reporter_name": "Cumming John D.",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-12-10",
+      "code": "P",
+      "shares": 52895.0,
+      "price": 3.74,
+      "total_value": 197827.30000000002,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-078587"
+    },
+    {
+      "date_filed": "2026-12-11",
+      "reporter_name": "STEINBERG JOSEPH S",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-12-10",
+      "code": "P",
+      "shares": 52897.0,
+      "price": 3.74,
+      "total_value": 197834.78,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-078586"
+    },
+    {
+      "date_filed": "2026-12-09",
+      "reporter_name": "STEINBERG JOSEPH S",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-12-08",
+      "code": "P",
+      "shares": 12500.0,
+      "price": 3.68,
+      "total_value": 46000.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-078095"
+    },
+    {
+      "date_filed": "2026-12-09",
+      "reporter_name": "Cumming John D.",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-12-08",
+      "code": "P",
+      "shares": 12500.0,
+      "price": 3.68,
+      "total_value": 46000.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-078094"
+    },
     {
       "date_filed": "2026-11-23",
       "reporter_name": "STEINBERG JOSEPH S",
@@ -188,7 +244,7 @@
     }
   ],
   "valuation": {
-    "share_price": 3.690000057220459,
+    "share_price": 3.740000009536743,
     "shares_basic": 20586027,
     "shares_basic_as_of": "2026-10-30",
     "options": 1143400,
@@ -197,8 +253,8 @@
     "debt": 33564000,
     "debt_flag": null,
     "ttm_revenue": 81010000.0,
-    "mc_basic": 75962440.80794191,
-    "ev_basic": 98011440.80794191
+    "mc_basic": 76991741.17632365,
+    "ev_basic": 99040741.17632365
   },
   "financials": {
     "income_statement": {
@@ -1397,5 +1453,5 @@
       }
     }
   },
-  "last_updated": "2026-11-24T20:56:56+00:00"
+  "last_updated": "2026-12-14T11:33:56+00:00"
 }

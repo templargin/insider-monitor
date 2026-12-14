@@ -1,0 +1,1320 @@
+{
+  "ticker": "SUPA",
+  "cik": "1621672",
+  "name": "Superplanet, Inc.",
+  "description": "Superplanet, Inc. operates as a bitcoin treasury company. It is also involved in advertising and media activation businesses. The company was formerly known as Super League Enterprise, Inc. and changed its name to Superplanet, Inc. in December 2026. Superplanet, Inc. was incorporated in 2014 and is based in Santa Monica, California.",
+  "ownership": {
+    "inst_pct": 0.00915,
+    "insider_pct": 0.9299,
+    "inst_count": 25,
+    "analyst_count": 3,
+    "rec_mean": null,
+    "rec_key": null,
+    "target_mean": 10.66667,
+    "short_pct_float": 0.0233,
+    "shares_short": 88456,
+    "short_days_to_cover": 1.03,
+    "short_as_of": "2026-11-13",
+    "as_of": "2026-12-14"
+  },
+  "form4_filings": [
+    {
+      "date_filed": "2026-12-11",
+      "reporter_name": "Metaplanet Holdings, Inc.",
+      "relationship": "10% Owner",
+      "transaction_date": "2026-12-10",
+      "code": "P",
+      "shares": 25000.0,
+      "price": 100.0,
+      "total_value": 2500000.0,
+      "security_title": "Junior Liquidity Support Preferred Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001193125-26-494443"
+    },
+    {
+      "date_filed": "2026-05-08",
+      "reporter_name": "Kalutkiewicz Robert",
+      "relationship": "Director",
+      "transaction_date": "2026-05-06",
+      "code": "A",
+      "shares": 6820.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002133685-26-000004"
+    },
+    {
+      "date_filed": "2026-02-02",
+      "reporter_name": "Frucci Marti J.",
+      "relationship": "Director",
+      "transaction_date": "2026-01-01",
+      "code": "A",
+      "shares": 5284.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002107024-26-000003"
+    },
+    {
+      "date_filed": "2026-01-05",
+      "reporter_name": "HAYNES CLAYTON J",
+      "relationship": "Officer (CFO and Secretary)",
+      "transaction_date": "2026-01-01",
+      "code": "A",
+      "shares": 887500.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001189618-26-000002"
+    },
+    {
+      "date_filed": "2026-01-05",
+      "reporter_name": "HAYNES CLAYTON J",
+      "relationship": "Officer (CFO and Secretary)",
+      "transaction_date": "2026-01-01",
+      "code": "A",
+      "shares": 88000.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Performance Stock Units",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001189618-26-000002"
+    },
+    {
+      "date_filed": "2026-01-05",
+      "reporter_name": "HAYNES CLAYTON J",
+      "relationship": "Officer (CFO and Secretary)",
+      "transaction_date": "2026-01-01",
+      "code": "A",
+      "shares": 149333.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Performance Stock Units",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001189618-26-000002"
+    },
+    {
+      "date_filed": "2026-01-05",
+      "reporter_name": "Edelman Matthew Evan",
+      "relationship": "Director, Officer (CEO & President)",
+      "transaction_date": "2026-01-01",
+      "code": "A",
+      "shares": 1756250.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001768749-26-000002"
+    },
+    {
+      "date_filed": "2026-01-05",
+      "reporter_name": "Edelman Matthew Evan",
+      "relationship": "Director, Officer (CEO & President)",
+      "transaction_date": "2026-01-01",
+      "code": "A",
+      "shares": 176000.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Performance Stock Units",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001768749-26-000002"
+    },
+    {
+      "date_filed": "2026-01-05",
+      "reporter_name": "Edelman Matthew Evan",
+      "relationship": "Director, Officer (CEO & President)",
+      "transaction_date": "2026-01-01",
+      "code": "A",
+      "shares": 298667.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Performance Stock Units",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001768749-26-000002"
+    },
+    {
+      "date_filed": "2025-12-11",
+      "reporter_name": "Williams Hunter",
+      "relationship": "Director",
+      "transaction_date": "2025-12-09",
+      "code": "A",
+      "shares": 50766.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002099982-25-000003"
+    },
+    {
+      "date_filed": "2025-12-03",
+      "reporter_name": "JUNG MARK",
+      "relationship": "Director",
+      "transaction_date": "2025-11-28",
+      "code": "S",
+      "shares": -137.0,
+      "price": 0.8511,
+      "total_value": -116.60069999999999,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001134899-25-000005"
+    }
+  ],
+  "valuation": {
+    "share_price": 3.390000104904175,
+    "shares_basic": 3814299,
+    "shares_basic_as_of": "2026-11-12",
+    "options": 80000,
+    "warrants": 1184000,
+    "cash": 4357000,
+    "debt": null,
+    "debt_flag": null,
+    "ttm_revenue": 11823000.0,
+    "mc_basic": 12930474.010135889,
+    "ev_basic": 8573474.010135889
+  },
+  "financials": {
+    "income_statement": {
+      "quarterly": {
+        "labels": [
+          "Total Revenue",
+          "Revenue YoY %",
+          "Cost of Revenue",
+          "Gross Profit",
+          "Gross Profit YoY %",
+          "Gross Margin %",
+          "",
+          "SG&A",
+          "R&D",
+          "Operating Expense",
+          "",
+          "Operating Income",
+          "Operating Income YoY %",
+          "Operating Margin %",
+          "EBITDA",
+          "EBITDA Margin %",
+          "",
+          "Interest Expense",
+          "Other Income / (Expense)",
+          "Pretax Income",
+          "Tax Provision",
+          "Net Income",
+          "Net Margin %",
+          "",
+          "Diluted EPS",
+          "Basic EPS",
+          "Diluted Avg Shares",
+          "Basic Avg Shares"
+        ],
+        "periods": [
+          "9/30/26",
+          "6/30/26",
+          "3/31/26",
+          "12/31/25"
+        ],
+        "data": [
+          [
+            2611000,
+            3009000,
+            3003000,
+            3200000
+          ],
+          [
+            7.7589764754436645,
+            0.26657780739753417,
+            10.485651214128035,
+            -6.5966141272621135
+          ],
+          [
+            1620000,
+            1765000,
+            1926000,
+            2192000
+          ],
+          [
+            991000,
+            1244000,
+            1077000,
+            1008000
+          ],
+          [
+            -8.24074074074074,
+            -4.965622612681436,
+            -9.949832775919733,
+            0.9009009009009009
+          ],
+          [
+            37.95480658751436,
+            41.34263875041542,
+            35.86413586413586,
+            31.5
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            3508000,
+            3676000,
+            4568000,
+            3612000
+          ],
+          [
+            447000,
+            1214000,
+            668000,
+            622000
+          ],
+          [
+            3852000,
+            4890000,
+            5236000,
+            4234000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -2861000,
+            -3646000,
+            -4159000,
+            -3226000
+          ],
+          [
+            6.227466404457555,
+            -15.930047694753577,
+            -14.54144863673919,
+            29.915272648272865
+          ],
+          [
+            -109.57487552661816,
+            -121.16982386174809,
+            -138.4948384948385,
+            -100.8125
+          ],
+          [
+            -2630000,
+            -2645000,
+            -3612000,
+            -2640000
+          ],
+          [
+            -100.72769054002298,
+            -87.9029577932868,
+            -120.27972027972028,
+            -82.5
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            61000,
+            0,
+            0,
+            6204000
+          ],
+          [
+            null,
+            -744000,
+            null,
+            -721000
+          ],
+          [
+            -2876000,
+            -4390000,
+            -4051000,
+            -10151000
+          ],
+          [
+            0,
+            0,
+            0,
+            -9000
+          ],
+          [
+            -2876000,
+            -4390000,
+            -4051000,
+            -10142000
+          ],
+          [
+            -110.14936805821525,
+            -145.89564639415087,
+            -134.89843489843489,
+            -316.9375
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -0.83,
+            null,
+            null,
+            null
+          ],
+          [
+            -0.83,
+            -2.7,
+            -1.77,
+            19.1
+          ],
+          [
+            3479304,
+            null,
+            null,
+            null
+          ],
+          [
+            3479304,
+            1842300,
+            2434716,
+            null
+          ]
+        ]
+      },
+      "annual": {
+        "labels": [
+          "Total Revenue",
+          "Revenue YoY %",
+          "Cost of Revenue",
+          "Gross Profit",
+          "Gross Profit YoY %",
+          "Gross Margin %",
+          "",
+          "SG&A",
+          "R&D",
+          "Operating Expense",
+          "",
+          "Operating Income",
+          "Operating Income YoY %",
+          "Operating Margin %",
+          "EBITDA",
+          "EBITDA Margin %",
+          "",
+          "Interest Expense",
+          "Other Income / (Expense)",
+          "Pretax Income",
+          "Tax Provision",
+          "Net Income",
+          "Net Margin %",
+          "",
+          "Basic EPS",
+          "Diluted Avg Shares",
+          "Basic Avg Shares"
+        ],
+        "periods": [
+          "LTM",
+          "12/31/25",
+          "12/31/24",
+          "12/31/23",
+          "12/31/22"
+        ],
+        "data": [
+          [
+            11823000,
+            11342000,
+            16182000,
+            25079000,
+            19677000
+          ],
+          [
+            4.240874625286546,
+            -29.909776294648374,
+            -35.475896168108775,
+            27.453371957107283,
+            null
+          ],
+          [
+            7503000,
+            6749000,
+            10080000,
+            15297000,
+            11162000
+          ],
+          [
+            4320000,
+            4593000,
+            6102000,
+            9782000,
+            8515000
+          ],
+          [
+            -5.943827563683866,
+            -24.72959685349066,
+            -37.62011858515641,
+            14.879624192601291,
+            null
+          ],
+          [
+            36.53894950520173,
+            40.49550343854699,
+            37.708565072302555,
+            39.00474500578173,
+            43.27387304975352
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            15364000,
+            14748000,
+            18553000,
+            22708000,
+            24130000
+          ],
+          [
+            2951000,
+            2912000,
+            4447000,
+            9500000,
+            15876000
+          ],
+          [
+            18212000,
+            17646000,
+            22856000,
+            42619000,
+            93475000
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -13892000,
+            -13053000,
+            -16754000,
+            -32837000,
+            -84960000
+          ],
+          [
+            -6.4276411552899715,
+            22.090247105168913,
+            48.978286688796175,
+            61.35004708097929,
+            null
+          ],
+          [
+            -117.49978854774592,
+            -115.08552283547876,
+            -103.53479174391299,
+            -130.9342477770246,
+            -431.7731361488032
+          ],
+          [
+            -11527000,
+            -10860000,
+            -14142000,
+            -27461000,
+            -79557000
+          ],
+          [
+            -97.49640531168062,
+            -95.75030858755069,
+            -87.39340007415647,
+            -109.49798636309262,
+            -404.31468211617624
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            6265000,
+            8435000,
+            559000,
+            50000,
+            679000
+          ],
+          [
+            -1311000,
+            762000,
+            839000,
+            2244000,
+            null
+          ],
+          [
+            -21468000,
+            -20726000,
+            -16474000,
+            -30643000,
+            -85656000
+          ],
+          [
+            -9000,
+            -9000,
+            161000,
+            -313000,
+            -205000
+          ],
+          [
+            -21459000,
+            -20717000,
+            -16635000,
+            -30330000,
+            -85451000
+          ],
+          [
+            -181.50215681299161,
+            -182.65737965085523,
+            -102.79940674823878,
+            -120.93783643685953,
+            -434.2684352289475
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            13.8,
+            -40.43,
+            -1123.63,
+            -13.67,
+            -45.95
+          ],
+          [
+            3479304,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            3479304,
+            492868,
+            18708,
+            null,
+            null
+          ]
+        ]
+      }
+    },
+    "balance_sheet": {
+      "quarterly": {
+        "labels": [
+          "Cash & Equivalents",
+          "Short-term Investments",
+          "Receivables",
+          "Other Current Assets",
+          "Total Current Assets",
+          "",
+          "Net PPE",
+          "Goodwill",
+          "Intangible Assets",
+          "Total Assets",
+          "",
+          "Current Debt",
+          "Other Current Liabilities",
+          "Total Current Liabilities",
+          "Total Liabilities",
+          "",
+          "Retained Earnings",
+          "Total Equity"
+        ],
+        "periods": [
+          "9/30/26",
+          "6/30/26",
+          "3/31/26",
+          "12/31/25"
+        ],
+        "data": [
+          [
+            4357000,
+            1127000,
+            4230000,
+            14390000
+          ],
+          [
+            2474000,
+            5527000,
+            7124000,
+            0
+          ],
+          [
+            3077000,
+            1573000,
+            2625000,
+            2346000
+          ],
+          [
+            3297000,
+            2300000,
+            1629000,
+            1476000
+          ],
+          [
+            13205000,
+            10527000,
+            15608000,
+            18212000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            3000,
+            4000,
+            6000,
+            8000
+          ],
+          [
+            4651000,
+            4651000,
+            1864000,
+            1864000
+          ],
+          [
+            3029000,
+            3174000,
+            1623000,
+            1785000
+          ],
+          [
+            21290000,
+            18758000,
+            19503000,
+            21869000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            1500000
+          ],
+          [
+            5935000,
+            5702000,
+            4809000,
+            2680000
+          ],
+          [
+            5935000,
+            5702000,
+            4809000,
+            4180000
+          ],
+          [
+            6086000,
+            5853000,
+            4960000,
+            4335000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -302107000,
+            -299231000,
+            -294266000,
+            -289962000
+          ],
+          [
+            15204000,
+            12905000,
+            14543000,
+            17534000
+          ]
+        ]
+      },
+      "annual": {
+        "labels": [
+          "Cash & Equivalents",
+          "Short-term Investments",
+          "Receivables",
+          "Other Current Assets",
+          "Total Current Assets",
+          "",
+          "Net PPE",
+          "Goodwill",
+          "Intangible Assets",
+          "Total Assets",
+          "",
+          "Current Debt",
+          "Other Current Liabilities",
+          "Total Current Liabilities",
+          "Other Liabilities",
+          "Total Liabilities",
+          "",
+          "Retained Earnings",
+          "Total Equity"
+        ],
+        "periods": [
+          "LTM",
+          "12/31/25",
+          "12/31/24",
+          "12/31/23",
+          "12/31/22"
+        ],
+        "data": [
+          [
+            4357000,
+            14390000,
+            1310000,
+            7609000,
+            2482000
+          ],
+          [
+            2474000,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            3077000,
+            2346000,
+            3766000,
+            8287000,
+            6134000
+          ],
+          [
+            3297000,
+            1476000,
+            677000,
+            862000,
+            1381000
+          ],
+          [
+            13205000,
+            18212000,
+            5753000,
+            16758000,
+            9997000
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            3000,
+            8000,
+            24000,
+            70000,
+            147000
+          ],
+          [
+            4651000,
+            1864000,
+            1864000,
+            1864000,
+            0
+          ],
+          [
+            3029000,
+            1785000,
+            4070000,
+            6636000,
+            20066000
+          ],
+          [
+            21290000,
+            21869000,
+            11711000,
+            25328000,
+            30210000
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            1500000,
+            null,
+            null,
+            null
+          ],
+          [
+            5935000,
+            2680000,
+            10445000,
+            13371000,
+            10693000
+          ],
+          [
+            5935000,
+            4180000,
+            10445000,
+            13371000,
+            10693000
+          ],
+          [
+            null,
+            null,
+            1096000,
+            1967000,
+            null
+          ],
+          [
+            6086000,
+            4335000,
+            11541000,
+            15338000,
+            11006000
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -302107000,
+            -289962000,
+            -270035000,
+            -249014000,
+            -210743000
+          ],
+          [
+            15204000,
+            17534000,
+            170000,
+            9990000,
+            19204000
+          ]
+        ]
+      }
+    },
+    "cash_flow": {
+      "quarterly": {
+        "labels": [
+          "Net Income",
+          "D&A",
+          "Stock-Based Comp",
+          "\u0394 Working Cap & Other",
+          "Operating Cash Flow",
+          "",
+          "CapEx",
+          "Other Investing",
+          "Investing Cash Flow",
+          "",
+          "Other Financing",
+          "Financing Cash Flow",
+          "",
+          "Free Cash Flow"
+        ],
+        "periods": [
+          "9/30/26",
+          "6/30/26",
+          "3/31/26",
+          "12/31/25"
+        ],
+        "data": [
+          [
+            -2876000,
+            -4390000,
+            -4051000,
+            -10142000
+          ],
+          [
+            231000,
+            1001000,
+            547000,
+            586000
+          ],
+          [
+            802000,
+            955000,
+            1115000,
+            939000
+          ],
+          [
+            -2142000,
+            233000,
+            -134000,
+            4750000
+          ],
+          [
+            -3985000,
+            -2201000,
+            -2523000,
+            -3867000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            0
+          ],
+          [
+            2829000,
+            null,
+            -7637000,
+            null
+          ],
+          [
+            2829000,
+            20000,
+            -7637000,
+            -7000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            4386000,
+            -922000,
+            null,
+            17203000
+          ],
+          [
+            4386000,
+            -922000,
+            0,
+            17203000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            -3867000
+          ]
+        ]
+      },
+      "annual": {
+        "labels": [
+          "Net Income",
+          "D&A",
+          "Stock-Based Comp",
+          "\u0394 Working Cap & Other",
+          "Operating Cash Flow",
+          "",
+          "CapEx",
+          "Other Investing",
+          "Investing Cash Flow",
+          "",
+          "Other Financing",
+          "Financing Cash Flow",
+          "",
+          "Free Cash Flow"
+        ],
+        "periods": [
+          "LTM",
+          "12/31/25",
+          "12/31/24",
+          "12/31/23",
+          "12/31/22"
+        ],
+        "data": [
+          [
+            -21459000,
+            -20717000,
+            -16635000,
+            -30330000,
+            -85451000
+          ],
+          [
+            2365000,
+            2193000,
+            2612000,
+            5376000,
+            5403000
+          ],
+          [
+            3811000,
+            2311000,
+            1289000,
+            2735000,
+            4263000
+          ],
+          [
+            2707000,
+            5541000,
+            1272000,
+            6730000,
+            55959000
+          ],
+          [
+            -12576000,
+            -10672000,
+            -11462000,
+            -15489000,
+            -19826000
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            0,
+            -23000,
+            -8000,
+            -149000
+          ],
+          [
+            -4795000,
+            916000,
+            null,
+            -817000,
+            -1541000
+          ],
+          [
+            -4795000,
+            916000,
+            -283000,
+            -825000,
+            -1690000
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            20667000,
+            22836000,
+            5446000,
+            21441000,
+            9465000
+          ],
+          [
+            20667000,
+            22836000,
+            5446000,
+            21441000,
+            9465000
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            -10672000,
+            -11485000,
+            -15497000,
+            -19975000
+          ]
+        ]
+      }
+    },
+    "ratios": {
+      "quarterly": {
+        "labels": [
+          "Current Ratio",
+          "Quick Ratio",
+          "Debt / Equity",
+          "EBITDA Margin %",
+          "Working Capital",
+          "Net Debt",
+          "ROE %",
+          "ROA %"
+        ],
+        "periods": [
+          "9/30/26",
+          "6/30/26",
+          "3/31/26",
+          "12/31/25"
+        ],
+        "data": [
+          [
+            2.224936815501264,
+            1.846194317783234,
+            3.2455812019130796,
+            4.356937799043062
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            0.08554807801984715
+          ],
+          [
+            -100.72769054002298,
+            -87.9029577932868,
+            -120.27972027972028,
+            -82.5
+          ],
+          [
+            7270000,
+            4825000,
+            10799000,
+            14032000
+          ],
+          [
+            null,
+            null,
+            null,
+            -12890000
+          ],
+          [
+            -18.91607471717969,
+            -34.017822549399455,
+            -27.85532558619267,
+            -57.84190715181932
+          ],
+          [
+            -13.508689525598873,
+            -23.403347904893913,
+            -20.77116341075732,
+            -46.37614888655174
+          ]
+        ]
+      },
+      "annual": {
+        "labels": [
+          "Current Ratio",
+          "Quick Ratio",
+          "Debt / Equity",
+          "EBITDA Margin %",
+          "Working Capital",
+          "Net Debt",
+          "ROE %",
+          "ROA %"
+        ],
+        "periods": [
+          "LTM",
+          "12/31/25",
+          "12/31/24",
+          "12/31/23",
+          "12/31/22"
+        ],
+        "data": [
+          [
+            2.224936815501264,
+            4.356937799043062,
+            0.5507898516036381,
+            1.253309400942338,
+            0.9349106892359488
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            0.08554807801984715,
+            null,
+            null,
+            null
+          ],
+          [
+            -97.49640531168062,
+            -95.75030858755069,
+            -87.39340007415647,
+            -109.49798636309262,
+            -404.31468211617624
+          ],
+          [
+            7270000,
+            14032000,
+            -4692000,
+            3387000,
+            -696000
+          ],
+          [
+            null,
+            -12890000,
+            null,
+            null,
+            null
+          ],
+          [
+            -141.14048934490924,
+            -118.15330215581156,
+            -9785.29411764706,
+            -303.60360360360363,
+            -444.9645907102687
+          ],
+          [
+            -100.79379990605918,
+            -94.73226942247017,
+            -142.04593971479807,
+            -119.74889450410613,
+            -282.85666997682887
+          ]
+        ]
+      }
+    }
+  },
+  "last_updated": "2026-12-14T11:34:13+00:00"
+}
