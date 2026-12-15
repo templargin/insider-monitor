@@ -4,7 +4,7 @@
   "name": "Silvercrest Asset Management Group Inc.",
   "description": "Silvercrest Asset Management Group Inc., a wealth management firm, provides financial advisory and related family office services in the United States. The company serves ultra-high net worth individuals and families, as well as their trusts; endowments; foundations; and other institutional investors. It also manages funds of funds and other investment funds. The company was founded in 2002 and is headquartered in New York, New York.",
   "ownership": {
-    "inst_pct": 0.72518,
+    "inst_pct": 0.72516996,
     "insider_pct": 0.18747999,
     "inst_count": 137,
     "analyst_count": 1,
@@ -15,9 +15,51 @@
     "shares_short": 309445,
     "short_days_to_cover": 7.2,
     "short_as_of": "2026-11-30",
-    "as_of": "2026-12-10"
+    "as_of": "2026-12-15"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-14",
+      "reporter_name": "Equinox Partners Investment Management LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2026-12-14",
+      "code": "P",
+      "shares": 10364.0,
+      "price": 9.34,
+      "total_value": 96799.76,
+      "security_title": "Class A Common Stock, $0.01 par value per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001013594-26-001271"
+    },
+    {
+      "date_filed": "2026-12-14",
+      "reporter_name": "Equinox Partners Investment Management LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2026-12-11",
+      "code": "P",
+      "shares": 72899.0,
+      "price": 9.55,
+      "total_value": 696185.4500000001,
+      "security_title": "Class A Common Stock, $0.01 par value per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001013594-26-001271"
+    },
+    {
+      "date_filed": "2026-12-14",
+      "reporter_name": "Equinox Partners Investment Management LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2026-12-10",
+      "code": "P",
+      "shares": 11619.0,
+      "price": 9.89,
+      "total_value": 114911.91,
+      "security_title": "Class A Common Stock, $0.01 par value per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001013594-26-001271"
+    },
     {
       "date_filed": "2026-12-08",
       "reporter_name": "Equinox Partners Investment Management LLC",
@@ -356,7 +398,7 @@
     }
   ],
   "valuation": {
-    "share_price": 9.920000076293945,
+    "share_price": 9.710000038146973,
     "shares_basic": 11847767.0,
     "shares_basic_as_of": "2026-10-26",
     "options": 86764,
@@ -369,8 +411,8 @@
       "concept": null
     },
     "ttm_revenue": 126857000.0,
-    "mc_basic": 117529849.54391289,
-    "ev_basic": 99022849.54391289
+    "mc_basic": 115041818.02195644,
+    "ev_basic": 96534818.02195644
   },
   "financials": {
     "income_statement": {
@@ -1479,5 +1521,5 @@
       }
     }
   },
-  "last_updated": "2026-12-10T16:56:15+00:00"
+  "last_updated": "2026-12-15T07:54:39+00:00"
 }

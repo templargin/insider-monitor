@@ -1,0 +1,2583 @@
+{
+  "ticker": "QSI",
+  "cik": "1816431",
+  "name": "Quantum-Si Inc",
+  "description": "Quantum-Si incorporated, a life sciences company, develops proprietary, universal, and single-molecule detection platform applied to proteomics to enable next-gen protein sequencing (NGPS). The company offers Platinum and Platinum Pro NGPS instruments for single-molecule, amino acid level resolution, and automated data analysis; library preparation kits to prepare a customer's protein sample for sequencing; and sequencing kits, which contain the reagents and consumables used to perform NGPS. It also provides Platinum analysis software, a cloud-based solution that automates data analysis workflows and visualizes the sequencing results. The company was founded in 2013 and is headquartered in Branford, Connecticut.",
+  "ownership": {
+    "inst_pct": 0.19851999,
+    "insider_pct": 0.104090005,
+    "inst_count": 140,
+    "analyst_count": 4,
+    "rec_mean": 1.5,
+    "rec_key": "strong_buy",
+    "target_mean": 2.475,
+    "short_pct_float": 0.0855,
+    "shares_short": 15324477,
+    "short_days_to_cover": 2.59,
+    "short_as_of": "2026-11-30",
+    "as_of": "2026-12-15"
+  },
+  "form4_filings": [
+    {
+      "date_filed": "2026-12-14",
+      "reporter_name": "Kummeth Charles R.",
+      "relationship": "Director",
+      "transaction_date": "2026-12-11",
+      "code": "P",
+      "shares": 962158.0,
+      "price": 0.982,
+      "total_value": 944839.156,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001193125-26-495264"
+    },
+    {
+      "date_filed": "2026-12-14",
+      "reporter_name": "Kummeth Charles R.",
+      "relationship": "Director",
+      "transaction_date": "2026-12-10",
+      "code": "P",
+      "shares": 37842.0,
+      "price": 0.97,
+      "total_value": 36706.74,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001193125-26-495264"
+    },
+    {
+      "date_filed": "2026-09-23",
+      "reporter_name": "Hawkins Jeffrey Alan",
+      "relationship": "Director, Officer (President & CEO)",
+      "transaction_date": "2026-09-22",
+      "code": "S",
+      "shares": -9709.0,
+      "price": 0.7608,
+      "total_value": -7386.6072,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-037481"
+    },
+    {
+      "date_filed": "2026-09-23",
+      "reporter_name": "Keyes Jeffry R.",
+      "relationship": "Officer (Chief Financial Officer)",
+      "transaction_date": "2026-09-22",
+      "code": "S",
+      "shares": -2493.0,
+      "price": 0.7608,
+      "total_value": -1896.6744,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-037478"
+    },
+    {
+      "date_filed": "2026-09-23",
+      "reporter_name": "LaPointe Christian",
+      "relationship": "Officer (GC & Corp. Secretary)",
+      "transaction_date": "2026-09-22",
+      "code": "S",
+      "shares": -4721.0,
+      "price": 0.7608,
+      "total_value": -3591.7368,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-037476"
+    },
+    {
+      "date_filed": "2026-09-23",
+      "reporter_name": "Hawkins Jeffrey Alan",
+      "relationship": "Director, Officer (President & CEO)",
+      "transaction_date": "2026-09-21",
+      "code": "S",
+      "shares": -20143.0,
+      "price": 0.7558,
+      "total_value": -15224.0794,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-037481"
+    },
+    {
+      "date_filed": "2026-09-23",
+      "reporter_name": "Keyes Jeffry R.",
+      "relationship": "Officer (Chief Financial Officer)",
+      "transaction_date": "2026-09-21",
+      "code": "S",
+      "shares": -5172.0,
+      "price": 0.7558,
+      "total_value": -3908.9976,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-037478"
+    },
+    {
+      "date_filed": "2026-09-23",
+      "reporter_name": "LaPointe Christian",
+      "relationship": "Officer (GC & Corp. Secretary)",
+      "transaction_date": "2026-09-21",
+      "code": "S",
+      "shares": -9795.0,
+      "price": 0.7558,
+      "total_value": -7403.061000000001,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-037476"
+    },
+    {
+      "date_filed": "2026-06-24",
+      "reporter_name": "LaPointe Christian",
+      "relationship": "Officer (GC & Corp. Secretary)",
+      "transaction_date": "2026-06-23",
+      "code": "S",
+      "shares": -7794.0,
+      "price": 0.899,
+      "total_value": -7006.8060000000005,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-026294"
+    },
+    {
+      "date_filed": "2026-06-24",
+      "reporter_name": "Keyes Jeffry R.",
+      "relationship": "Officer (Chief Financial Officer)",
+      "transaction_date": "2026-06-23",
+      "code": "S",
+      "shares": -4117.0,
+      "price": 0.899,
+      "total_value": -3701.183,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-026290"
+    },
+    {
+      "date_filed": "2026-06-24",
+      "reporter_name": "Vieceli John S.",
+      "relationship": "Officer (Chief Product Officer)",
+      "transaction_date": "2026-06-23",
+      "code": "S",
+      "shares": -15112.0,
+      "price": 0.899,
+      "total_value": -13585.688,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-026287"
+    },
+    {
+      "date_filed": "2026-06-24",
+      "reporter_name": "Hawkins Jeffrey Alan",
+      "relationship": "Director, Officer (President & CEO)",
+      "transaction_date": "2026-06-23",
+      "code": "S",
+      "shares": -11311.0,
+      "price": 0.899,
+      "total_value": -10168.589,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-026285"
+    },
+    {
+      "date_filed": "2026-06-24",
+      "reporter_name": "LaPointe Christian",
+      "relationship": "Officer (GC & Corp. Secretary)",
+      "transaction_date": "2026-06-22",
+      "code": "S",
+      "shares": -7794.0,
+      "price": 0.9574,
+      "total_value": -7461.975600000001,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-026294"
+    },
+    {
+      "date_filed": "2026-06-24",
+      "reporter_name": "Keyes Jeffry R.",
+      "relationship": "Officer (Chief Financial Officer)",
+      "transaction_date": "2026-06-22",
+      "code": "S",
+      "shares": -4116.0,
+      "price": 0.9574,
+      "total_value": -3940.6584000000003,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-026290"
+    },
+    {
+      "date_filed": "2026-06-24",
+      "reporter_name": "Vieceli John S.",
+      "relationship": "Officer (Chief Product Officer)",
+      "transaction_date": "2026-06-22",
+      "code": "S",
+      "shares": -15111.0,
+      "price": 0.9574,
+      "total_value": -14467.2714,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-026287"
+    },
+    {
+      "date_filed": "2026-06-24",
+      "reporter_name": "Hawkins Jeffrey Alan",
+      "relationship": "Director, Officer (President & CEO)",
+      "transaction_date": "2026-06-22",
+      "code": "S",
+      "shares": -11310.0,
+      "price": 0.9574,
+      "total_value": -10828.194,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-026285"
+    },
+    {
+      "date_filed": "2026-05-20",
+      "reporter_name": "Makes Brigid",
+      "relationship": "Director",
+      "transaction_date": "2026-05-18",
+      "code": "A",
+      "shares": 251185.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-26-022240"
+    },
+    {
+      "date_filed": "2026-05-20",
+      "reporter_name": "Fattori Ruth A",
+      "relationship": "Director",
+      "transaction_date": "2026-05-18",
+      "code": "A",
+      "shares": 251185.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-26-022245"
+    },
+    {
+      "date_filed": "2026-05-20",
+      "reporter_name": "Jafri Amir",
+      "relationship": "Director",
+      "transaction_date": "2026-05-18",
+      "code": "A",
+      "shares": 251185.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-26-022244"
+    },
+    {
+      "date_filed": "2026-05-20",
+      "reporter_name": "Dowdy Paula",
+      "relationship": "Director",
+      "transaction_date": "2026-05-18",
+      "code": "A",
+      "shares": 251185.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-26-022239"
+    },
+    {
+      "date_filed": "2026-05-20",
+      "reporter_name": "Kenny John P.",
+      "relationship": "Director",
+      "transaction_date": "2026-05-18",
+      "code": "A",
+      "shares": 251185.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-26-022243"
+    },
+    {
+      "date_filed": "2026-05-20",
+      "reporter_name": "RAKIN KEVIN",
+      "relationship": "Director",
+      "transaction_date": "2026-05-18",
+      "code": "A",
+      "shares": 251185.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-26-022238"
+    },
+    {
+      "date_filed": "2026-05-20",
+      "reporter_name": "Mendel Scott",
+      "relationship": "Director",
+      "transaction_date": "2026-05-18",
+      "code": "A",
+      "shares": 251185.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-26-022242"
+    },
+    {
+      "date_filed": "2026-05-20",
+      "reporter_name": "Kummeth Charles R.",
+      "relationship": "Director",
+      "transaction_date": "2026-05-18",
+      "code": "A",
+      "shares": 251185.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-26-022241"
+    },
+    {
+      "date_filed": "2026-05-20",
+      "reporter_name": "ROTHBERG JONATHAN M",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2026-05-18",
+      "code": "A",
+      "shares": 251185.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-26-022237"
+    },
+    {
+      "date_filed": "2026-04-22",
+      "reporter_name": "Keyes Jeffry R.",
+      "relationship": "Officer (Chief Financial Officer)",
+      "transaction_date": "2026-04-21",
+      "code": "S",
+      "shares": -37381.0,
+      "price": 0.995,
+      "total_value": -37194.095,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-016155"
+    },
+    {
+      "date_filed": "2026-04-22",
+      "reporter_name": "Hawkins Jeffrey Alan",
+      "relationship": "Director, Officer (President & CEO)",
+      "transaction_date": "2026-04-21",
+      "code": "S",
+      "shares": -83712.0,
+      "price": 0.995,
+      "total_value": -83293.44,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-016152"
+    },
+    {
+      "date_filed": "2026-04-22",
+      "reporter_name": "Keyes Jeffry R.",
+      "relationship": "Officer (Chief Financial Officer)",
+      "transaction_date": "2026-04-20",
+      "code": "S",
+      "shares": -37382.0,
+      "price": 1.0064,
+      "total_value": -37621.2448,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-016155"
+    },
+    {
+      "date_filed": "2026-04-22",
+      "reporter_name": "Hawkins Jeffrey Alan",
+      "relationship": "Director, Officer (President & CEO)",
+      "transaction_date": "2026-04-20",
+      "code": "S",
+      "shares": -83712.0,
+      "price": 1.0064,
+      "total_value": -84247.7568,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-016152"
+    },
+    {
+      "date_filed": "2026-03-24",
+      "reporter_name": "Keyes Jeffry R.",
+      "relationship": "Officer (Chief Financial Officer)",
+      "transaction_date": "2026-03-23",
+      "code": "S",
+      "shares": -4422.0,
+      "price": 0.8266,
+      "total_value": -3655.2252,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-010949"
+    },
+    {
+      "date_filed": "2026-03-24",
+      "reporter_name": "LaPointe Christian",
+      "relationship": "Officer (GC & Corp. Secretary)",
+      "transaction_date": "2026-03-23",
+      "code": "S",
+      "shares": -6110.0,
+      "price": 0.8266,
+      "total_value": -5050.526,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-010946"
+    },
+    {
+      "date_filed": "2026-03-24",
+      "reporter_name": "Vieceli John S.",
+      "relationship": "Officer (Chief Product Officer)",
+      "transaction_date": "2026-03-23",
+      "code": "S",
+      "shares": -11239.0,
+      "price": 0.8266,
+      "total_value": -9290.1574,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-010945"
+    },
+    {
+      "date_filed": "2026-03-24",
+      "reporter_name": "Hawkins Jeffrey Alan",
+      "relationship": "Director, Officer (President & CEO)",
+      "transaction_date": "2026-03-23",
+      "code": "S",
+      "shares": -12149.0,
+      "price": 0.8266,
+      "total_value": -10042.3634,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-010941"
+    },
+    {
+      "date_filed": "2026-03-24",
+      "reporter_name": "Keyes Jeffry R.",
+      "relationship": "Officer (Chief Financial Officer)",
+      "transaction_date": "2026-03-20",
+      "code": "S",
+      "shares": -4233.0,
+      "price": 0.8483,
+      "total_value": -3590.8539,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-010949"
+    },
+    {
+      "date_filed": "2026-03-24",
+      "reporter_name": "LaPointe Christian",
+      "relationship": "Officer (GC & Corp. Secretary)",
+      "transaction_date": "2026-03-20",
+      "code": "S",
+      "shares": -5849.0,
+      "price": 0.8483,
+      "total_value": -4961.706700000001,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-010946"
+    },
+    {
+      "date_filed": "2026-03-24",
+      "reporter_name": "Vieceli John S.",
+      "relationship": "Officer (Chief Product Officer)",
+      "transaction_date": "2026-03-20",
+      "code": "S",
+      "shares": -10758.0,
+      "price": 0.8483,
+      "total_value": -9126.011400000001,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-010945"
+    },
+    {
+      "date_filed": "2026-03-24",
+      "reporter_name": "Hawkins Jeffrey Alan",
+      "relationship": "Director, Officer (President & CEO)",
+      "transaction_date": "2026-03-20",
+      "code": "S",
+      "shares": -11628.0,
+      "price": 0.8483,
+      "total_value": -9864.0324,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-010941"
+    },
+    {
+      "date_filed": "2026-03-16",
+      "reporter_name": "Keyes Jeffry R.",
+      "relationship": "Officer (Chief Financial Officer)",
+      "transaction_date": "2026-03-12",
+      "code": "A",
+      "shares": 652803.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-009612"
+    },
+    {
+      "date_filed": "2026-03-16",
+      "reporter_name": "Keyes Jeffry R.",
+      "relationship": "Officer (Chief Financial Officer)",
+      "transaction_date": "2026-03-12",
+      "code": "A",
+      "shares": 780847.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (Right to Buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-26-009612"
+    },
+    {
+      "date_filed": "2026-03-16",
+      "reporter_name": "Vieceli John S.",
+      "relationship": "Officer (Chief Product Officer)",
+      "transaction_date": "2026-03-12",
+      "code": "A",
+      "shares": 391681.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-009605"
+    },
+    {
+      "date_filed": "2026-03-16",
+      "reporter_name": "Vieceli John S.",
+      "relationship": "Officer (Chief Product Officer)",
+      "transaction_date": "2026-03-12",
+      "code": "A",
+      "shares": 468508.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (Right to Buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-26-009605"
+    },
+    {
+      "date_filed": "2026-03-16",
+      "reporter_name": "Hawkins Jeffrey Alan",
+      "relationship": "Director, Officer (President & CEO)",
+      "transaction_date": "2026-03-12",
+      "code": "A",
+      "shares": 1305606.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-009602"
+    },
+    {
+      "date_filed": "2026-03-16",
+      "reporter_name": "Hawkins Jeffrey Alan",
+      "relationship": "Director, Officer (President & CEO)",
+      "transaction_date": "2026-03-12",
+      "code": "A",
+      "shares": 1561695.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (Right to Buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-26-009602"
+    },
+    {
+      "date_filed": "2026-03-16",
+      "reporter_name": "LaPointe Christian",
+      "relationship": "Officer (GC & Corp. Secretary)",
+      "transaction_date": "2026-03-12",
+      "code": "A",
+      "shares": 261121.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-009598"
+    },
+    {
+      "date_filed": "2026-03-16",
+      "reporter_name": "LaPointe Christian",
+      "relationship": "Officer (GC & Corp. Secretary)",
+      "transaction_date": "2026-03-12",
+      "code": "A",
+      "shares": 312339.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (Right to Buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-26-009598"
+    },
+    {
+      "date_filed": "2026-03-09",
+      "reporter_name": "Kummeth Charles R.",
+      "relationship": "Director",
+      "transaction_date": "2026-03-05",
+      "code": "P",
+      "shares": 500000.0,
+      "price": 0.9196,
+      "total_value": 459800.0,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-008322"
+    },
+    {
+      "date_filed": "2026-03-09",
+      "reporter_name": "Dowdy Paula",
+      "relationship": "Director",
+      "transaction_date": "2026-03-05",
+      "code": "P",
+      "shares": 109890.0,
+      "price": 0.9505,
+      "total_value": 104450.445,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-008320"
+    },
+    {
+      "date_filed": "2026-02-26",
+      "reporter_name": "Jafri Amir",
+      "relationship": "Director",
+      "transaction_date": "2026-02-24",
+      "code": "A",
+      "shares": 114055.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-26-006970"
+    },
+    {
+      "date_filed": "2025-12-22",
+      "reporter_name": "Vieceli John S.",
+      "relationship": "Officer (Chief Product Officer)",
+      "transaction_date": "2025-12-22",
+      "code": "S",
+      "shares": -21927.0,
+      "price": 1.276,
+      "total_value": -27978.852,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002032947-25-000005"
+    },
+    {
+      "date_filed": "2025-12-22",
+      "reporter_name": "LaPointe Christian",
+      "relationship": "Officer (GC & Corp. Secretary)",
+      "transaction_date": "2025-12-22",
+      "code": "S",
+      "shares": -11951.0,
+      "price": 1.276,
+      "total_value": -15249.476,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001856912-25-000005"
+    },
+    {
+      "date_filed": "2025-12-22",
+      "reporter_name": "Keyes Jeffry R.",
+      "relationship": "Officer (Chief Financial Officer)",
+      "transaction_date": "2025-12-22",
+      "code": "S",
+      "shares": -8627.0,
+      "price": 1.276,
+      "total_value": -11008.052,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001557736-25-000006"
+    },
+    {
+      "date_filed": "2025-12-22",
+      "reporter_name": "Hawkins Jeffrey Alan",
+      "relationship": "Director, Officer (President & CEO)",
+      "transaction_date": "2025-12-22",
+      "code": "S",
+      "shares": -23707.0,
+      "price": 1.276,
+      "total_value": -30250.132,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001505034-25-000005"
+    },
+    {
+      "date_filed": "2025-10-17",
+      "reporter_name": "ROTHBERG JONATHAN M",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2025-10-16",
+      "code": "S",
+      "shares": -26095.0,
+      "price": 3.07,
+      "total_value": -80111.65,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001140361-25-038534"
+    },
+    {
+      "date_filed": "2025-09-24",
+      "reporter_name": "LaPointe Christian",
+      "relationship": "Officer (GC & Corp. Secretary)",
+      "transaction_date": "2025-09-23",
+      "code": "S",
+      "shares": -5364.0,
+      "price": 1.635,
+      "total_value": -8770.14,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-036049"
+    },
+    {
+      "date_filed": "2025-09-24",
+      "reporter_name": "Hawkins Jeffrey Alan",
+      "relationship": "Director, Officer (President & CEO)",
+      "transaction_date": "2025-09-23",
+      "code": "S",
+      "shares": -10643.0,
+      "price": 1.635,
+      "total_value": -17401.305,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-036048"
+    },
+    {
+      "date_filed": "2025-09-24",
+      "reporter_name": "Vieceli John S.",
+      "relationship": "Officer (Chief Product Officer)",
+      "transaction_date": "2025-09-23",
+      "code": "S",
+      "shares": -9843.0,
+      "price": 1.635,
+      "total_value": -16093.305,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-036047"
+    },
+    {
+      "date_filed": "2025-09-24",
+      "reporter_name": "Keyes Jeffry R.",
+      "relationship": "Officer (Chief Financial Officer)",
+      "transaction_date": "2025-09-23",
+      "code": "S",
+      "shares": -3873.0,
+      "price": 1.635,
+      "total_value": -6332.3550000000005,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-036046"
+    },
+    {
+      "date_filed": "2025-09-24",
+      "reporter_name": "Bennett Todd C.",
+      "relationship": "Officer (Chief Commercial Officer)",
+      "transaction_date": "2025-09-23",
+      "code": "S",
+      "shares": -18482.0,
+      "price": 1.635,
+      "total_value": -30218.07,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-036045"
+    },
+    {
+      "date_filed": "2025-09-24",
+      "reporter_name": "LaPointe Christian",
+      "relationship": "Officer (GC & Corp. Secretary)",
+      "transaction_date": "2025-09-22",
+      "code": "S",
+      "shares": -5364.0,
+      "price": 1.6826,
+      "total_value": -9025.466400000001,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-036049"
+    },
+    {
+      "date_filed": "2025-09-24",
+      "reporter_name": "Hawkins Jeffrey Alan",
+      "relationship": "Director, Officer (President & CEO)",
+      "transaction_date": "2025-09-22",
+      "code": "S",
+      "shares": -10643.0,
+      "price": 1.6826,
+      "total_value": -17907.9118,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-036048"
+    },
+    {
+      "date_filed": "2025-09-24",
+      "reporter_name": "Vieceli John S.",
+      "relationship": "Officer (Chief Product Officer)",
+      "transaction_date": "2025-09-22",
+      "code": "S",
+      "shares": -9843.0,
+      "price": 1.6826,
+      "total_value": -16561.8318,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-036047"
+    },
+    {
+      "date_filed": "2025-09-24",
+      "reporter_name": "Keyes Jeffry R.",
+      "relationship": "Officer (Chief Financial Officer)",
+      "transaction_date": "2025-09-22",
+      "code": "S",
+      "shares": -3873.0,
+      "price": 1.6826,
+      "total_value": -6516.7098000000005,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-036046"
+    },
+    {
+      "date_filed": "2025-09-24",
+      "reporter_name": "Bennett Todd C.",
+      "relationship": "Officer (Chief Commercial Officer)",
+      "transaction_date": "2025-09-22",
+      "code": "S",
+      "shares": -18482.0,
+      "price": 1.6826,
+      "total_value": -31097.8132,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-036045"
+    },
+    {
+      "date_filed": "2025-06-24",
+      "reporter_name": "Hawkins Jeffrey Alan",
+      "relationship": "Director, Officer (President & CEO)",
+      "transaction_date": "2025-06-23",
+      "code": "S",
+      "shares": -23705.0,
+      "price": 1.6139,
+      "total_value": -38257.4995,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-023516"
+    },
+    {
+      "date_filed": "2025-06-24",
+      "reporter_name": "Vieceli John S.",
+      "relationship": "Officer (Chief Product Officer)",
+      "transaction_date": "2025-06-23",
+      "code": "S",
+      "shares": -21923.0,
+      "price": 1.6139,
+      "total_value": -35381.5297,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-023514"
+    },
+    {
+      "date_filed": "2025-06-24",
+      "reporter_name": "LaPointe Christian",
+      "relationship": "Officer (GC & Corp. Secretary)",
+      "transaction_date": "2025-06-23",
+      "code": "S",
+      "shares": -11946.0,
+      "price": 1.6139,
+      "total_value": -19279.6494,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-023512"
+    },
+    {
+      "date_filed": "2025-06-24",
+      "reporter_name": "Keyes Jeffry R.",
+      "relationship": "Officer (Chief Financial Officer)",
+      "transaction_date": "2025-06-23",
+      "code": "S",
+      "shares": -8624.0,
+      "price": 1.6139,
+      "total_value": -13918.273599999999,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-023510"
+    },
+    {
+      "date_filed": "2025-05-21",
+      "reporter_name": "Kenny John P.",
+      "relationship": "Director",
+      "transaction_date": "2025-05-19",
+      "code": "A",
+      "shares": 126095.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-25-020048"
+    },
+    {
+      "date_filed": "2025-05-21",
+      "reporter_name": "Kummeth Charles R.",
+      "relationship": "Director",
+      "transaction_date": "2025-05-19",
+      "code": "A",
+      "shares": 126095.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-25-020047"
+    },
+    {
+      "date_filed": "2025-05-21",
+      "reporter_name": "Makes Brigid",
+      "relationship": "Director",
+      "transaction_date": "2025-05-19",
+      "code": "A",
+      "shares": 126095.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-25-020046"
+    },
+    {
+      "date_filed": "2025-05-21",
+      "reporter_name": "ROTHBERG JONATHAN M",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2025-05-19",
+      "code": "A",
+      "shares": 126095.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-25-020045"
+    },
+    {
+      "date_filed": "2025-05-21",
+      "reporter_name": "Dowdy Paula",
+      "relationship": "Director",
+      "transaction_date": "2025-05-19",
+      "code": "A",
+      "shares": 126095.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-25-020043"
+    },
+    {
+      "date_filed": "2025-05-21",
+      "reporter_name": "RAKIN KEVIN",
+      "relationship": "Director",
+      "transaction_date": "2025-05-19",
+      "code": "A",
+      "shares": 126095.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-25-020042"
+    },
+    {
+      "date_filed": "2025-05-21",
+      "reporter_name": "Mendel Scott",
+      "relationship": "Director",
+      "transaction_date": "2025-05-19",
+      "code": "A",
+      "shares": 126095.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-25-020041"
+    },
+    {
+      "date_filed": "2025-05-21",
+      "reporter_name": "Fattori Ruth A",
+      "relationship": "Director",
+      "transaction_date": "2025-05-19",
+      "code": "A",
+      "shares": 126095.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-25-020040"
+    },
+    {
+      "date_filed": "2025-05-21",
+      "reporter_name": "Jafri Amir",
+      "relationship": "Director",
+      "transaction_date": "2025-05-19",
+      "code": "A",
+      "shares": 126095.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001140361-25-020039"
+    },
+    {
+      "date_filed": "2025-03-24",
+      "reporter_name": "Hawkins Jeffrey Alan",
+      "relationship": "Director, Officer (President & CEO)",
+      "transaction_date": "2025-03-21",
+      "code": "S",
+      "shares": -23707.0,
+      "price": 1.3855,
+      "total_value": -32846.0485,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-010084"
+    },
+    {
+      "date_filed": "2025-03-24",
+      "reporter_name": "LaPointe Christian",
+      "relationship": "Officer (General Counsel & Corp. Secr.)",
+      "transaction_date": "2025-03-21",
+      "code": "S",
+      "shares": -4896.0,
+      "price": 1.3855,
+      "total_value": -6783.407999999999,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-010082"
+    },
+    {
+      "date_filed": "2025-03-24",
+      "reporter_name": "Keyes Jeffry R.",
+      "relationship": "Officer (Chief Financial Officer)",
+      "transaction_date": "2025-03-21",
+      "code": "S",
+      "shares": -8626.0,
+      "price": 1.3855,
+      "total_value": -11951.323,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-010078"
+    },
+    {
+      "date_filed": "2025-03-24",
+      "reporter_name": "Vieceli John S.",
+      "relationship": "Officer (Chief Product Officer)",
+      "transaction_date": "2025-03-21",
+      "code": "S",
+      "shares": -4317.0,
+      "price": 1.3855,
+      "total_value": -5981.2035,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-010074"
+    },
+    {
+      "date_filed": "2025-03-14",
+      "reporter_name": "LaPointe Christian",
+      "relationship": "Officer (General Counsel & Corp. Secr.)",
+      "transaction_date": "2025-03-12",
+      "code": "A",
+      "shares": 416666.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-008852"
+    },
+    {
+      "date_filed": "2025-03-14",
+      "reporter_name": "Keyes Jeffry R.",
+      "relationship": "Officer (Chief Financial Officer)",
+      "transaction_date": "2025-03-12",
+      "code": "A",
+      "shares": 750000.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-008851"
+    },
+    {
+      "date_filed": "2025-03-14",
+      "reporter_name": "Bennett Todd C.",
+      "relationship": "Officer (Chief Commercial Officer)",
+      "transaction_date": "2025-03-12",
+      "code": "A",
+      "shares": 208333.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-008850"
+    },
+    {
+      "date_filed": "2025-03-14",
+      "reporter_name": "Vieceli John S.",
+      "relationship": "Officer (Chief Product Officer)",
+      "transaction_date": "2025-03-12",
+      "code": "A",
+      "shares": 708333.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-008849"
+    },
+    {
+      "date_filed": "2025-03-14",
+      "reporter_name": "Hawkins Jeffrey Alan",
+      "relationship": "Director, Officer (President & CEO)",
+      "transaction_date": "2025-03-12",
+      "code": "A",
+      "shares": 1666666.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-25-008848"
+    },
+    {
+      "date_filed": "2024-12-31",
+      "reporter_name": "ROTHBERG JONATHAN M",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2024-12-27",
+      "code": "S",
+      "shares": -834253.0,
+      "price": 3.3034,
+      "total_value": -2755871.3602,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001140361-24-050719"
+    },
+    {
+      "date_filed": "2024-12-31",
+      "reporter_name": "ROTHBERG JONATHAN M",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2024-12-27",
+      "code": "S",
+      "shares": -42313.0,
+      "price": 4.0959,
+      "total_value": -173309.81670000002,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001140361-24-050719"
+    },
+    {
+      "date_filed": "2024-12-31",
+      "reporter_name": "ROTHBERG JONATHAN M",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2024-12-27",
+      "code": "S",
+      "shares": -834254.0,
+      "price": 3.3034,
+      "total_value": -2755874.6636,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001140361-24-050719"
+    },
+    {
+      "date_filed": "2024-12-31",
+      "reporter_name": "ROTHBERG JONATHAN M",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2024-12-27",
+      "code": "S",
+      "shares": -42313.0,
+      "price": 4.0959,
+      "total_value": -173309.81670000002,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001140361-24-050719"
+    },
+    {
+      "date_filed": "2024-12-31",
+      "reporter_name": "ROTHBERG JONATHAN M",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2024-12-27",
+      "code": "S",
+      "shares": -834254.0,
+      "price": 3.3034,
+      "total_value": -2755874.6636,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001140361-24-050719"
+    },
+    {
+      "date_filed": "2024-12-31",
+      "reporter_name": "ROTHBERG JONATHAN M",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2024-12-27",
+      "code": "S",
+      "shares": -42313.0,
+      "price": 4.0959,
+      "total_value": -173309.81670000002,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001140361-24-050719"
+    },
+    {
+      "date_filed": "2024-12-31",
+      "reporter_name": "ROTHBERG JONATHAN M",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2024-12-27",
+      "code": "S",
+      "shares": -834254.0,
+      "price": 3.3034,
+      "total_value": -2755874.6636,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001140361-24-050719"
+    },
+    {
+      "date_filed": "2024-12-31",
+      "reporter_name": "ROTHBERG JONATHAN M",
+      "relationship": "Director, 10% Owner",
+      "transaction_date": "2024-12-27",
+      "code": "S",
+      "shares": -42313.0,
+      "price": 4.0959,
+      "total_value": -173309.81670000002,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001140361-24-050719"
+    },
+    {
+      "date_filed": "2024-12-26",
+      "reporter_name": "Vieceli John S.",
+      "relationship": "Officer (Chief Product Officer)",
+      "transaction_date": "2024-12-23",
+      "code": "S",
+      "shares": -4306.0,
+      "price": 1.2936,
+      "total_value": -5570.2416,
+      "security_title": "Class A Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-24-050424"
+    }
+  ],
+  "valuation": {
+    "share_price": 1.1699999570846558,
+    "shares_basic": 219742414.0,
+    "shares_basic_as_of": "2026-11-03",
+    "options": null,
+    "warrants": null,
+    "cash": 25578000,
+    "debt": null,
+    "debt_flag": null,
+    "ttm_revenue": 1265000.0,
+    "mc_basic": 257098614.94967866,
+    "ev_basic": 231520614.94967866
+  },
+  "financials": {
+    "income_statement": {
+      "quarterly": {
+        "labels": [
+          "Total Revenue",
+          "Revenue YoY %",
+          "Cost of Revenue",
+          "Gross Profit",
+          "Gross Profit YoY %",
+          "Gross Margin %",
+          "",
+          "SG&A",
+          "R&D",
+          "Operating Expense",
+          "",
+          "Operating Income",
+          "Operating Income YoY %",
+          "Operating Margin %",
+          "EBITDA",
+          "EBITDA Margin %",
+          "",
+          "Other Income / (Expense)",
+          "Pretax Income",
+          "Tax Provision",
+          "Net Income",
+          "Net Margin %",
+          "",
+          "Diluted EPS",
+          "Basic EPS",
+          "Diluted Avg Shares",
+          "Basic Avg Shares"
+        ],
+        "periods": [
+          "9/30/26",
+          "6/30/26",
+          "3/31/26",
+          "12/31/25"
+        ],
+        "data": [
+          [
+            212000,
+            344000,
+            258000,
+            451000
+          ],
+          [
+            -61.594202898550726,
+            -41.793570219966156,
+            -69.35866983372921,
+            -62.16442953020134
+          ],
+          [
+            138000,
+            172000,
+            184000,
+            329000
+          ],
+          [
+            74000,
+            172000,
+            74000,
+            122000
+          ],
+          [
+            -61.855670103092784,
+            -50.997150997150996,
+            -84.77366255144032,
+            -80.0
+          ],
+          [
+            34.905660377358494,
+            50.0,
+            28.68217054263566,
+            27.0509977827051
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            10071000,
+            9977000,
+            9640000,
+            10270000
+          ],
+          [
+            13779000,
+            15824000,
+            14487000,
+            10946000
+          ],
+          [
+            23850000,
+            25801000,
+            24127000,
+            21216000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -23776000,
+            -25629000,
+            -24053000,
+            -21094000
+          ],
+          [
+            40.22075277198099,
+            14.910358565737052,
+            4.217107359031539,
+            31.23838706522802
+          ],
+          [
+            -11215.094339622641,
+            -7450.290697674419,
+            -9322.868217054263,
+            -4677.161862527716
+          ],
+          [
+            -22606000,
+            -24400000,
+            -22828000,
+            -19921000
+          ],
+          [
+            -10663.207547169812,
+            -7093.023255813953,
+            -8848.062015503876,
+            -4417.073170731707
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            1460000,
+            2095000,
+            2260000,
+            3491000
+          ],
+          [
+            -22316000,
+            -23534000,
+            -21793000,
+            -17603000
+          ],
+          [
+            0,
+            0,
+            -122000,
+            8000
+          ],
+          [
+            -22316000,
+            -23534000,
+            -21671000,
+            -17611000
+          ],
+          [
+            -10526.415094339623,
+            -6841.279069767442,
+            -8399.612403100775,
+            -3904.878048780488
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -0.1,
+            -0.11,
+            -0.1,
+            -0.07
+          ],
+          [
+            -0.1,
+            -0.11,
+            -0.1,
+            -0.07
+          ],
+          [
+            218984000,
+            217802000,
+            216472000,
+            null
+          ],
+          [
+            218984000,
+            217802000,
+            216472000,
+            null
+          ]
+        ]
+      },
+      "annual": {
+        "labels": [
+          "Total Revenue",
+          "Revenue YoY %",
+          "Cost of Revenue",
+          "Gross Profit",
+          "Gross Profit YoY %",
+          "Gross Margin %",
+          "",
+          "SG&A",
+          "R&D",
+          "Operating Expense",
+          "",
+          "Operating Income",
+          "Operating Income YoY %",
+          "Operating Margin %",
+          "EBITDA",
+          "EBITDA Margin %",
+          "",
+          "Interest Expense",
+          "Other Income / (Expense)",
+          "Pretax Income",
+          "Tax Provision",
+          "Net Income",
+          "Net Margin %",
+          "",
+          "Diluted EPS",
+          "Basic EPS",
+          "Diluted Avg Shares",
+          "Basic Avg Shares"
+        ],
+        "periods": [
+          "LTM",
+          "12/31/25",
+          "12/31/24",
+          "12/31/23",
+          "12/31/22"
+        ],
+        "data": [
+          [
+            1265000,
+            2436000,
+            3058000,
+            1082000,
+            0
+          ],
+          [
+            -48.07060755336617,
+            -20.340091563113145,
+            182.62476894639556,
+            null,
+            null
+          ],
+          [
+            823000,
+            1283000,
+            1458000,
+            594000,
+            0
+          ],
+          [
+            442000,
+            1153000,
+            1600000,
+            488000,
+            null
+          ],
+          [
+            -61.6652211621856,
+            -27.9375,
+            227.86885245901638,
+            null,
+            null
+          ],
+          [
+            34.940711462450594,
+            47.331691297208536,
+            52.32177894048397,
+            45.10166358595194,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            39958000,
+            44754000,
+            50535000,
+            44634000,
+            42296000
+          ],
+          [
+            55036000,
+            53759000,
+            59641000,
+            67025000,
+            72062000
+          ],
+          [
+            94994000,
+            117252000,
+            110176000,
+            111659000,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -94552000,
+            -116099000,
+            -108576000,
+            -111171000,
+            -123841000
+          ],
+          [
+            18.559160716285238,
+            -6.928787208959623,
+            2.3342418436462746,
+            10.230860538916836,
+            null
+          ],
+          [
+            -7474.466403162055,
+            -4765.968801313629,
+            -3550.5559189012424,
+            -10274.584103512016,
+            null
+          ],
+          [
+            -89755000,
+            -111645000,
+            -103976000,
+            -107015000,
+            -121257000
+          ],
+          [
+            -7095.256916996047,
+            -4583.128078817734,
+            -3400.1308044473512,
+            -9890.480591497228,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            0,
+            0
+          ],
+          [
+            9306000,
+            14818000,
+            7625000,
+            15211000,
+            -8601000
+          ],
+          [
+            -85246000,
+            -101281000,
+            -100951000,
+            -95960000,
+            -132442000
+          ],
+          [
+            -114000,
+            58000,
+            56000,
+            0,
+            0
+          ],
+          [
+            -85132000,
+            -101339000,
+            -101007000,
+            -95960000,
+            -132442000
+          ],
+          [
+            -6729.802371541502,
+            -4160.057471264367,
+            -3303.0412034009155,
+            -8868.761552680222,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -0.38,
+            -0.51,
+            -0.71,
+            -0.68,
+            -0.95
+          ],
+          [
+            -0.38,
+            -0.51,
+            -0.71,
+            -0.68,
+            -0.95
+          ],
+          [
+            218984000,
+            197765000,
+            143196000,
+            141300000,
+            139255000
+          ],
+          [
+            218984000,
+            197765000,
+            143196000,
+            141300000,
+            139255000
+          ]
+        ]
+      }
+    },
+    "balance_sheet": {
+      "quarterly": {
+        "labels": [
+          "Cash & Equivalents",
+          "Short-term Investments",
+          "Receivables",
+          "Inventory",
+          "Other Current Assets",
+          "Total Current Assets",
+          "",
+          "Net PPE",
+          "Operating Lease ROU",
+          "Other Assets",
+          "Total Assets",
+          "",
+          "Accounts Payable",
+          "Current Lease Liabilities",
+          "Other Current Liabilities",
+          "Total Current Liabilities",
+          "Long-term Lease Liabilities",
+          "Total Liabilities",
+          "",
+          "Retained Earnings",
+          "Total Equity"
+        ],
+        "periods": [
+          "9/30/26",
+          "6/30/26",
+          "3/31/26",
+          "12/31/25"
+        ],
+        "data": [
+          [
+            25578000,
+            23653000,
+            36200000,
+            21639000
+          ],
+          [
+            77929000,
+            88088000,
+            91138000,
+            141271000
+          ],
+          [
+            109000,
+            57000,
+            203000,
+            561000
+          ],
+          [
+            1640000,
+            2027000,
+            2191000,
+            3197000
+          ],
+          [
+            7115000,
+            5262000,
+            5232000,
+            9192000
+          ],
+          [
+            112371000,
+            119087000,
+            134964000,
+            175860000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            9562000,
+            10905000,
+            12030000,
+            13194000
+          ],
+          [
+            2308000,
+            2707000,
+            3098000,
+            3464000
+          ],
+          [
+            48646000,
+            60876000,
+            63256000,
+            53089000
+          ],
+          [
+            172887000,
+            193575000,
+            213348000,
+            245607000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            1408000,
+            1591000,
+            1790000,
+            1623000
+          ],
+          [
+            1845000,
+            1843000,
+            1841000,
+            1844000
+          ],
+          [
+            8403000,
+            8512000,
+            7078000,
+            19558000
+          ],
+          [
+            11656000,
+            11946000,
+            10709000,
+            23025000
+          ],
+          [
+            932000,
+            1410000,
+            1870000,
+            2322000
+          ],
+          [
+            12668000,
+            13374000,
+            12604000,
+            25381000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -765501000,
+            -743185000,
+            -719651000,
+            -697980000
+          ],
+          [
+            160219000,
+            180201000,
+            200744000,
+            220226000
+          ]
+        ]
+      },
+      "annual": {
+        "labels": [
+          "Cash & Equivalents",
+          "Short-term Investments",
+          "Receivables",
+          "Inventory",
+          "Other Current Assets",
+          "Total Current Assets",
+          "",
+          "Net PPE",
+          "Operating Lease ROU",
+          "Goodwill",
+          "Intangible Assets",
+          "Other Assets",
+          "Total Assets",
+          "",
+          "Accounts Payable",
+          "Current Lease Liabilities",
+          "Other Current Liabilities",
+          "Total Current Liabilities",
+          "Long-term Lease Liabilities",
+          "Other Liabilities",
+          "Total Liabilities",
+          "Mezzanine Equity",
+          "",
+          "Retained Earnings",
+          "Total Equity"
+        ],
+        "periods": [
+          "LTM",
+          "12/31/25",
+          "12/31/24",
+          "12/31/23",
+          "12/31/22"
+        ],
+        "data": [
+          [
+            25578000,
+            21639000,
+            49241000,
+            133860000,
+            84319000
+          ],
+          [
+            77929000,
+            141271000,
+            160362000,
+            null,
+            null
+          ],
+          [
+            109000,
+            561000,
+            1333000,
+            368000,
+            0
+          ],
+          [
+            1640000,
+            3197000,
+            4067000,
+            3945000,
+            0
+          ],
+          [
+            7115000,
+            9192000,
+            3006000,
+            128137000,
+            273863000
+          ],
+          [
+            112371000,
+            175860000,
+            218009000,
+            266310000,
+            358182000
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            9562000,
+            13194000,
+            15993000,
+            16275000,
+            16849000
+          ],
+          [
+            2308000,
+            3464000,
+            13061000,
+            14438000,
+            15757000
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            0
+          ],
+          [
+            null,
+            null,
+            0,
+            532000,
+            0
+          ],
+          [
+            48646000,
+            53089000,
+            null,
+            null,
+            null
+          ],
+          [
+            172887000,
+            245607000,
+            247871000,
+            298250000,
+            391485000
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            1408000,
+            1623000,
+            1931000,
+            1766000,
+            3903000
+          ],
+          [
+            1845000,
+            1844000,
+            3698000,
+            1566000,
+            1369000
+          ],
+          [
+            8403000,
+            19558000,
+            12558000,
+            8277000,
+            10434000
+          ],
+          [
+            11656000,
+            23025000,
+            18187000,
+            11609000,
+            15706000
+          ],
+          [
+            932000,
+            2322000,
+            9250000,
+            13737000,
+            16077000
+          ],
+          [
+            null,
+            null,
+            5014000,
+            1285000,
+            996000
+          ],
+          [
+            12668000,
+            25381000,
+            32451000,
+            26631000,
+            32779000
+          ],
+          [
+            null,
+            null,
+            null,
+            0,
+            0
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -765501000,
+            -697980000,
+            -596641000,
+            -495634000,
+            -399674000
+          ],
+          [
+            160219000,
+            220226000,
+            215420000,
+            271619000,
+            358706000
+          ]
+        ]
+      }
+    },
+    "cash_flow": {
+      "quarterly": {
+        "labels": [
+          "Net Income",
+          "D&A",
+          "Stock-Based Comp",
+          "\u0394 Working Cap & Other",
+          "Operating Cash Flow",
+          "",
+          "CapEx",
+          "Other Investing",
+          "Investing Cash Flow",
+          "",
+          "Financing Cash Flow",
+          "",
+          "Effect of FX on Cash",
+          "",
+          "Free Cash Flow"
+        ],
+        "periods": [
+          "9/30/26",
+          "6/30/26",
+          "3/31/26",
+          "12/31/25"
+        ],
+        "data": [
+          [
+            -22316000,
+            -23534000,
+            -21671000,
+            -17611000
+          ],
+          [
+            1170000,
+            1229000,
+            1225000,
+            1173000
+          ],
+          [
+            2836000,
+            3050000,
+            2565000,
+            2688000
+          ],
+          [
+            -2175000,
+            811000,
+            -7757000,
+            -2597000
+          ],
+          [
+            -20485000,
+            -18444000,
+            -25638000,
+            -16347000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -95000,
+            -78000,
+            -279000,
+            17000
+          ],
+          [
+            22529000,
+            8200000,
+            40550000,
+            7007000
+          ],
+          [
+            22434000,
+            8122000,
+            40271000,
+            7024000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            0,
+            0,
+            0,
+            54000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -24000,
+            -23000,
+            -72000,
+            -2000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -20580000,
+            -18522000,
+            -25917000,
+            -16330000
+          ]
+        ]
+      },
+      "annual": {
+        "labels": [
+          "Net Income",
+          "D&A",
+          "Stock-Based Comp",
+          "\u0394 Working Cap & Other",
+          "Operating Cash Flow",
+          "",
+          "CapEx",
+          "Other Investing",
+          "Investing Cash Flow",
+          "",
+          "Stock Issuance",
+          "Other Financing",
+          "Financing Cash Flow",
+          "",
+          "Effect of FX on Cash",
+          "",
+          "Free Cash Flow"
+        ],
+        "periods": [
+          "LTM",
+          "12/31/25",
+          "12/31/24",
+          "12/31/23",
+          "12/31/22"
+        ],
+        "data": [
+          [
+            -85132000,
+            -101339000,
+            -101007000,
+            -95960000,
+            -132442000
+          ],
+          [
+            4797000,
+            4454000,
+            4600000,
+            4156000,
+            2584000
+          ],
+          [
+            11139000,
+            10773000,
+            8887000,
+            8516000,
+            11206000
+          ],
+          [
+            -11718000,
+            -8605000,
+            -275000,
+            -10748000,
+            28092000
+          ],
+          [
+            -80914000,
+            -94717000,
+            -87795000,
+            -94036000,
+            -90560000
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -435000,
+            -2517000,
+            -4583000,
+            -4510000,
+            -10741000
+          ],
+          [
+            78286000,
+            -25803000,
+            -28092000,
+            147938000,
+            147926000
+          ],
+          [
+            77851000,
+            -28320000,
+            -32675000,
+            143428000,
+            137185000
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            0,
+            34789000,
+            0,
+            0
+          ],
+          [
+            null,
+            95423000,
+            1087000,
+            null,
+            1909000
+          ],
+          [
+            54000,
+            95423000,
+            35876000,
+            149000,
+            1909000
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -121000,
+            12000,
+            -25000,
+            0,
+            0
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -81349000,
+            -97234000,
+            -92378000,
+            -98546000,
+            -101301000
+          ]
+        ]
+      }
+    },
+    "ratios": {
+      "quarterly": {
+        "labels": [
+          "Current Ratio",
+          "Quick Ratio",
+          "Debt / Equity",
+          "EBITDA Margin %",
+          "Working Capital",
+          "Net Debt",
+          "ROE %",
+          "ROA %"
+        ],
+        "periods": [
+          "9/30/26",
+          "6/30/26",
+          "3/31/26",
+          "12/31/25"
+        ],
+        "data": [
+          [
+            9.640614275909403,
+            9.968776159383895,
+            12.60285740965543,
+            7.637785016286645
+          ],
+          [
+            9.499914207275223,
+            9.799095931692618,
+            12.39826314315062,
+            7.498935939196525
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -10663.207547169812,
+            -7093.023255813953,
+            -8848.062015503876,
+            -4417.073170731707
+          ],
+          [
+            100715000,
+            107141000,
+            124255000,
+            152835000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -13.928435453972375,
+            -13.059860933069183,
+            -10.795341330251464,
+            -7.996785120739604
+          ],
+          [
+            -12.907853106364273,
+            -12.1575616686039,
+            -10.157582916174514,
+            -7.170398237835241
+          ]
+        ]
+      },
+      "annual": {
+        "labels": [
+          "Current Ratio",
+          "Quick Ratio",
+          "Debt / Equity",
+          "EBITDA Margin %",
+          "Working Capital",
+          "Net Debt",
+          "ROE %",
+          "ROA %"
+        ],
+        "periods": [
+          "LTM",
+          "12/31/25",
+          "12/31/24",
+          "12/31/23",
+          "12/31/22"
+        ],
+        "data": [
+          [
+            9.640614275909403,
+            7.637785016286645,
+            11.987078682575467,
+            22.939960375570678,
+            22.805424678466828
+          ],
+          [
+            9.499914207275223,
+            7.498935939196525,
+            11.763457414636829,
+            22.60013782410199,
+            22.805424678466828
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -7095.256916996047,
+            -4583.128078817734,
+            -3400.1308044473512,
+            -9890.480591497228,
+            null
+          ],
+          [
+            100715000,
+            152835000,
+            199822000,
+            254701000,
+            342476000
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            -53.134771781124584,
+            -46.015910927865015,
+            -46.88840404790641,
+            -35.32889819931595,
+            -36.922159094077045
+          ],
+          [
+            -49.24141202056835,
+            -41.26063182238291,
+            -40.749825514077884,
+            -32.174350377200334,
+            -33.83067039605604
+          ]
+        ]
+      }
+    }
+  },
+  "last_updated": "2026-12-15T08:06:38+00:00"
+}

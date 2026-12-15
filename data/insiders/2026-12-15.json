@@ -1,0 +1,199 @@
+{
+  "url_date": "2026-12-15",
+  "weekday": "Tuesday",
+  "filing_dates": [
+    "2026-12-14"
+  ],
+  "generated_at": "2026-12-15T07:54:27+00:00",
+  "tickers": [
+    {
+      "ticker": "LENZ",
+      "name": "LENZ Therapeutics, Inc.",
+      "total_value": 2912749.4248,
+      "ev_basic": 56482014.31069994,
+      "mc_basic": 87035014.31069994,
+      "insiders": [
+        {
+          "reporter_name": "Leonard Braden Michael",
+          "relationship": "10% Owner",
+          "total_value": 2912749.4248,
+          "shares": 1114044.0,
+          "txn_count": 4
+        }
+      ]
+    },
+    {
+      "ticker": "QSI",
+      "name": "Quantum-Si Inc",
+      "total_value": 981545.896,
+      "ev_basic": 231520614.94967866,
+      "mc_basic": 257098614.94967866,
+      "insiders": [
+        {
+          "reporter_name": "Kummeth Charles R.",
+          "relationship": "Director",
+          "total_value": 981545.896,
+          "shares": 1000000.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "SAMG",
+      "name": "Silvercrest Asset Management Group Inc.",
+      "total_value": 907897.1200000001,
+      "ev_basic": 96534818.02195644,
+      "mc_basic": 115041818.02195644,
+      "insiders": [
+        {
+          "reporter_name": "Equinox Partners Investment Management LLC",
+          "relationship": "10% Owner",
+          "total_value": 907897.1200000001,
+          "shares": 94882.0,
+          "txn_count": 3
+        }
+      ]
+    },
+    {
+      "ticker": "PRTA",
+      "name": "PROTHENA CORP PUBLIC LTD CO",
+      "total_value": 403250.0,
+      "ev_basic": 145592337.6434822,
+      "mc_basic": 416960337.6434822,
+      "insiders": [
+        {
+          "reporter_name": "SCULLY WILLIAM P",
+          "relationship": "10% Owner",
+          "total_value": 403250.0,
+          "shares": 50000.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "MCB",
+      "name": "Metropolitan Bank Holding Corp.",
+      "total_value": 164383.0,
+      "ev_basic": 759303892.6999664,
+      "mc_basic": 969773892.6999664,
+      "insiders": [
+        {
+          "reporter_name": "Wolf George J Jr",
+          "relationship": "Director",
+          "total_value": 164383.0,
+          "shares": 2000.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "NWFL",
+      "name": "NORWOOD FINANCIAL CORP",
+      "total_value": 127372.03,
+      "ev_basic": 384701680.0,
+      "mc_basic": 338373680.0,
+      "insiders": [
+        {
+          "reporter_name": "Carroll Joseph W",
+          "relationship": "Director",
+          "total_value": 127372.03,
+          "shares": 4000.0,
+          "txn_count": 4
+        }
+      ]
+    },
+    {
+      "ticker": "GEVO",
+      "name": "Gevo, Inc.",
+      "total_value": 112470.0,
+      "ev_basic": 457130799.754982,
+      "mc_basic": 356221799.754982,
+      "insiders": [
+        {
+          "reporter_name": "Werpy Todd Allen",
+          "relationship": "Director",
+          "total_value": 112470.0,
+          "shares": 75000.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "ARAY",
+      "name": "ACCURAY INC",
+      "total_value": 100574.99999999999,
+      "ev_basic": 507621583.4319048,
+      "mc_basic": 448203583.4319048,
+      "insiders": [
+        {
+          "reporter_name": "WHITTERS JOSEPH E",
+          "relationship": "Director",
+          "total_value": 100574.99999999999,
+          "shares": 25000.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "LFMD",
+      "name": "LifeMD, Inc.",
+      "total_value": 100470.1324,
+      "ev_basic": 42845574.19331586,
+      "mc_basic": 64767343.19331586,
+      "insiders": [
+        {
+          "reporter_name": "FEBBO WILLIAM J",
+          "relationship": "Director",
+          "total_value": 100470.1324,
+          "shares": 69443.0,
+          "txn_count": 1
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "GF",
+      "name": "NEW GERMANY FUND INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "NMM",
+      "name": "Navios Maritime Partners L.P.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "BGH",
+      "name": "BARINGS GLOBAL SHORT DURATION HIGH YIELD FUND",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "CSANY",
+      "name": "Cosan S.A.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": null,
+      "name": "Hamilton Lane Venture Capital & Growth Fund",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": "LX",
+      "name": "LexinFintech Holdings Ltd.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "ECX",
+      "name": "ECARX Holdings Inc.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    }
+  ],
+  "unresolved": []
+}
