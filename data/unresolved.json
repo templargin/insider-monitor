@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:49:21+00:00",
+  "generated_at": "2026-12-16T11:33:38+00:00",
   "entries": [
     {
       "url_date": "2026-08-13",
@@ -5118,7 +5118,7 @@
       "abandoned": false,
       "last_tried_date": "2026-12-16",
       "last_reason": "cannot confirm EV < $1,000M for DGICA: EV=$629.3M with $1,119.4M of unexplained_liabilities (up to $1,748.7M)",
-      "last_tried": "2026-12-16T04:49:21+00:00"
+      "last_tried": "2026-12-16T11:30:55+00:00"
     },
     {
       "url_date": "2026-12-14",
@@ -5172,7 +5172,7 @@
       "abandoned": false,
       "last_tried_date": "2026-12-16",
       "last_reason": "cannot confirm EV < $1,000M for OIG: EV=$658.5M with $357.8M of unexplained_liabilities (up to $1,016.4M)",
-      "last_tried": "2026-12-16T04:49:21+00:00"
+      "last_tried": "2026-12-16T11:30:56+00:00"
     },
     {
       "url_date": "2026-12-14",
@@ -5225,8 +5225,59 @@
       "attempts": 2,
       "abandoned": false,
       "last_tried_date": "2026-12-16",
-      "last_reason": "cannot confirm EV < $1,000M for PNNT: EV=$401.1M with $613.7M of unexplained_liabilities (up to $1,014.8M)",
-      "last_tried": "2026-12-16T04:49:21+00:00"
+      "last_reason": "cannot confirm EV < $1,000M for PNNT: EV=$408.9M with $613.7M of unexplained_liabilities (up to $1,022.7M)",
+      "last_tried": "2026-12-16T11:30:56+00:00"
+    },
+    {
+      "url_date": "2026-12-16",
+      "cik": "945394",
+      "ticker": "NASDAQ:SVC",
+      "name": "Service Properties Trust",
+      "reason": "no share price for NASDAQ:SVC",
+      "transient": true,
+      "bucket_data": {
+        "ticker": "NASDAQ:SVC",
+        "name": "Service Properties Trust",
+        "by_reporter": {
+          "1273871": {
+            "reporter_cik": "1273871",
+            "reporter_name": "PORTNOY ADAM D.",
+            "relationship": "Director",
+            "total_value": 1059000.0,
+            "shares": 200000.0,
+            "txn_count": 1
+          }
+        },
+        "filings": [
+          {
+            "form_meta": {
+              "reporter_name": "PORTNOY ADAM D.",
+              "reporter_cik": "1273871",
+              "relationship": "Director",
+              "issuer_cik": "945394",
+              "issuer_ticker": "NASDAQ:SVC",
+              "issuer_name": "Service Properties Trust"
+            },
+            "purchase_txns": [
+              {
+                "table": "nonDerivative",
+                "security_title": "Common Shares of Beneficial Interest",
+                "transaction_date": "2026-12-14",
+                "code": "P",
+                "shares": 200000.0,
+                "price": 5.295,
+                "total_value": 1059000.0,
+                "ownership": "I",
+                "ad_code": "A"
+              }
+            ],
+            "value": 1059000.0
+          }
+        ]
+      },
+      "first_seen": "2026-12-16T11:33:38+00:00",
+      "attempts": 0,
+      "abandoned": false
     }
   ]
 }

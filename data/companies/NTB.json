@@ -4,9 +4,9 @@
   "name": "Bank of N.T. Butterfield & Son Ltd",
   "description": "The Bank of N.T. Butterfield & Son Limited provides a range of community, commercial, and private banking services to individuals and small to medium-sized businesses. The company offers retail and corporate checking, savings, and term deposits. It also provides lending products and services, including residential mortgage lending, automobile lending, credit cards, consumer financing, overdraft facilities to retail customers, commercial real estate lending, and commercial and industrial loans. In addition, the company offers cash and liquidity management, foreign exchange, custody administration, and settlement services. Further, it provides personal and business deposit services, residential and commercial mortgages, small and medium-sized enterprise and corporate loans, credit and debit cards, merchant acquiring, and mobile and internet banking services; and treasury services, wealth management, and fiduciary services. Additionally, the company offers discretionary investment management, managed portfolio services, money market, and mutual fund offerings, as well as advisory and self-directed brokerage options. It operates through offices in the Cayman Islands, Guernsey, Jersey, the United Kingdom, The Bahamas, Hong Kong, Switzerland, Singapore, Mauritius, and Canada, as well as Bermuda. The Bank of N.T. Butterfield & Son Limited was founded in 1784 and is headquartered in Hamilton, Bermuda.",
   "ownership": {
-    "inst_pct": 0.77298,
-    "insider_pct": 0.014479999,
-    "inst_count": 328,
+    "inst_pct": 0.77341,
+    "insider_pct": 0.014529999,
+    "inst_count": 330,
     "analyst_count": 3,
     "rec_mean": 2.0,
     "rec_key": "buy",
@@ -15,9 +15,23 @@
     "shares_short": 800853,
     "short_days_to_cover": 3.87,
     "short_as_of": "2026-11-30",
-    "as_of": "2026-12-14"
+    "as_of": "2026-12-16"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-15",
+      "reporter_name": "Lynch Mark T",
+      "relationship": "Director",
+      "transaction_date": "2026-12-14",
+      "code": "P",
+      "shares": 2000.0,
+      "price": 51.0,
+      "total_value": 102000.0,
+      "security_title": "Ordinary shares",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001653242-26-000189"
+    },
     {
       "date_filed": "2026-12-11",
       "reporter_name": "Lynch Mark T",
@@ -1448,7 +1462,7 @@
     }
   ],
   "valuation": {
-    "share_price": 51.400001525878906,
+    "share_price": 50.7599983215332,
     "shares_basic": 39948264,
     "shares_basic_as_of": "2025-12-31",
     "options": 0,
@@ -1457,8 +1471,8 @@
     "debt": null,
     "debt_flag": null,
     "ttm_revenue": 606792000.0,
-    "mc_basic": 2053340830.5562134,
-    "ev_basic": 344404830.5562134
+    "mc_basic": 2027773813.5881653,
+    "ev_basic": 318837813.5881653
   },
   "financials": {
     "income_statement": {
@@ -1912,5 +1926,5 @@
       }
     }
   },
-  "last_updated": "2026-12-14T11:34:27+00:00"
+  "last_updated": "2026-12-16T11:39:12+00:00"
 }

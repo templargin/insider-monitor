@@ -3,7 +3,679 @@
   "cik": "1772921",
   "name": "OneWater Marine Inc.",
   "description": "OneWater Marine Inc. operates as a recreational marine retailer in the United States. The company offers new and pre-owned recreational boats and yachts, as well as related marine products comprising parts and accessories. It also provides boat repair and maintenance services; and other ancillary services, including indoor and outdoor storage, and marina services. In addition, the company arranges related boat financing, insurance, and extended service contracts for customers with third-party lenders and insurance companies. Further, it is involved in the rental of boats and personal watercraft. OneWater Marine Inc. was founded in 2014 and is headquartered in Buford, Georgia.",
+  "ownership": {
+    "inst_pct": 0.71614,
+    "insider_pct": 0.30636,
+    "inst_count": 137,
+    "analyst_count": 4,
+    "rec_mean": 2.0,
+    "rec_key": "buy",
+    "target_mean": 13.25,
+    "short_pct_float": 0.0853,
+    "shares_short": 998996,
+    "short_days_to_cover": 6.41,
+    "short_as_of": "2026-11-30",
+    "as_of": "2026-12-16"
+  },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-15",
+      "reporter_name": "Singleton Philip Austin Jr.",
+      "relationship": "Director, Officer (Executive Chairman), Other (See Remarks)",
+      "transaction_date": "2026-12-11",
+      "code": "P",
+      "shares": 24595.0,
+      "price": 8.4,
+      "total_value": 206598.0,
+      "security_title": "Class A common stock par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001772921-26-000088"
+    },
+    {
+      "date_filed": "2026-12-14",
+      "reporter_name": "Singleton Philip Austin Jr.",
+      "relationship": "Director, Officer (Executive Chairman), Other (See Remarks)",
+      "transaction_date": "2026-12-10",
+      "code": "P",
+      "shares": 10887.0,
+      "price": 8.28,
+      "total_value": 90144.35999999999,
+      "security_title": "Class A common stock par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001772921-26-000086"
+    },
+    {
+      "date_filed": "2026-12-14",
+      "reporter_name": "Singleton Philip Austin Jr.",
+      "relationship": "Director, Officer (Executive Chairman), Other (See Remarks)",
+      "transaction_date": "2026-12-10",
+      "code": "A",
+      "shares": 217096.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001772921-26-000086"
+    },
+    {
+      "date_filed": "2026-12-14",
+      "reporter_name": "Singleton Philip Austin Jr.",
+      "relationship": "Director, Officer (Executive Chairman), Other (See Remarks)",
+      "transaction_date": "2026-12-10",
+      "code": "F",
+      "shares": -36183.0,
+      "price": 8.81,
+      "total_value": -318772.23000000004,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001772921-26-000086"
+    },
+    {
+      "date_filed": "2026-12-14",
+      "reporter_name": "Singleton Philip Austin Jr.",
+      "relationship": "Director, Officer (Executive Chairman), Other (See Remarks)",
+      "transaction_date": "2026-12-10",
+      "code": "G",
+      "shares": -36183.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001772921-26-000086"
+    },
+    {
+      "date_filed": "2026-12-14",
+      "reporter_name": "Singleton Philip Austin Jr.",
+      "relationship": "Director, Officer (Executive Chairman), Other (See Remarks)",
+      "transaction_date": "2026-12-10",
+      "code": "G",
+      "shares": 36183.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001772921-26-000086"
+    },
+    {
+      "date_filed": "2026-12-14",
+      "reporter_name": "AISQUITH ANTHONY M",
+      "relationship": "Director, Officer (Chief Executive Officer)",
+      "transaction_date": "2026-12-10",
+      "code": "A",
+      "shares": 217096.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001772921-26-000085"
+    },
+    {
+      "date_filed": "2026-12-14",
+      "reporter_name": "AISQUITH ANTHONY M",
+      "relationship": "Director, Officer (Chief Executive Officer)",
+      "transaction_date": "2026-12-10",
+      "code": "F",
+      "shares": -28946.0,
+      "price": 8.81,
+      "total_value": -255014.26,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001772921-26-000085"
+    },
+    {
+      "date_filed": "2026-12-14",
+      "reporter_name": "AISQUITH ANTHONY M",
+      "relationship": "Director, Officer (Chief Executive Officer)",
+      "transaction_date": "2026-12-10",
+      "code": "G",
+      "shares": -43420.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001772921-26-000085"
+    },
+    {
+      "date_filed": "2026-12-14",
+      "reporter_name": "AISQUITH ANTHONY M",
+      "relationship": "Director, Officer (Chief Executive Officer)",
+      "transaction_date": "2026-12-10",
+      "code": "G",
+      "shares": 43420.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001772921-26-000085"
+    },
+    {
+      "date_filed": "2026-12-14",
+      "reporter_name": "EZZELL JACK P",
+      "relationship": "Officer (COO & CFO)",
+      "transaction_date": "2026-12-10",
+      "code": "A",
+      "shares": 90456.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001772921-26-000084"
+    },
+    {
+      "date_filed": "2026-12-14",
+      "reporter_name": "EZZELL JACK P",
+      "relationship": "Officer (COO & CFO)",
+      "transaction_date": "2026-12-10",
+      "code": "F",
+      "shares": -15076.0,
+      "price": 8.81,
+      "total_value": -132819.56,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001772921-26-000084"
+    },
+    {
+      "date_filed": "2026-12-14",
+      "reporter_name": "Troiano John",
+      "relationship": "Director",
+      "transaction_date": "2026-11-25",
+      "code": "A",
+      "shares": 9804.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001213900-26-129425"
+    },
+    {
+      "date_filed": "2026-12-10",
+      "reporter_name": "Troiano John",
+      "relationship": "Director",
+      "transaction_date": "2026-12-09",
+      "code": "S",
+      "shares": -13036.0,
+      "price": 9.3306,
+      "total_value": -121633.7016,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001213900-26-128584"
+    },
+    {
+      "date_filed": "2026-12-10",
+      "reporter_name": "Troiano John",
+      "relationship": "Director",
+      "transaction_date": "2026-12-09",
+      "code": "S",
+      "shares": -3948.0,
+      "price": 9.3306,
+      "total_value": -36837.2088,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001213900-26-128584"
+    },
+    {
+      "date_filed": "2026-12-10",
+      "reporter_name": "Troiano John",
+      "relationship": "Director",
+      "transaction_date": "2026-12-08",
+      "code": "S",
+      "shares": -19189.0,
+      "price": 9.15,
+      "total_value": -175579.35,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001213900-26-128584"
+    },
+    {
+      "date_filed": "2026-12-10",
+      "reporter_name": "Troiano John",
+      "relationship": "Director",
+      "transaction_date": "2026-12-08",
+      "code": "S",
+      "shares": -5811.0,
+      "price": 9.15,
+      "total_value": -53170.65,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001213900-26-128584"
+    },
+    {
+      "date_filed": "2026-12-07",
+      "reporter_name": "Singleton Philip Austin Jr.",
+      "relationship": "Director, Officer (Executive Chairman), Other (See Remarks)",
+      "transaction_date": "2026-12-03",
+      "code": "P",
+      "shares": 7230.0,
+      "price": 8.46,
+      "total_value": 61165.8,
+      "security_title": "Class A common stock par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001772921-26-000061"
+    },
+    {
+      "date_filed": "2026-12-07",
+      "reporter_name": "EZZELL JACK P",
+      "relationship": "Officer (COO & CFO)",
+      "transaction_date": "2026-11-25",
+      "code": "A",
+      "shares": 54902.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001772921-26-000077"
+    },
+    {
+      "date_filed": "2026-12-07",
+      "reporter_name": "Singleton Philip Austin Jr.",
+      "relationship": "Director, Officer (Executive Chairman), Other (See Remarks)",
+      "transaction_date": "2026-11-25",
+      "code": "A",
+      "shares": 131765.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001772921-26-000076"
+    },
+    {
+      "date_filed": "2026-12-07",
+      "reporter_name": "AISQUITH ANTHONY M",
+      "relationship": "Director, Officer (Chief Executive Officer)",
+      "transaction_date": "2026-11-25",
+      "code": "A",
+      "shares": 131765.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001772921-26-000075"
+    },
+    {
+      "date_filed": "2026-12-07",
+      "reporter_name": "Bauza Carmen",
+      "relationship": "Director",
+      "transaction_date": "2026-11-25",
+      "code": "A",
+      "shares": 9804.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001772921-26-000074"
+    },
+    {
+      "date_filed": "2026-12-07",
+      "reporter_name": "Englander Daniel J",
+      "relationship": "Director",
+      "transaction_date": "2026-11-25",
+      "code": "A",
+      "shares": 9804.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001772921-26-000073"
+    },
+    {
+      "date_filed": "2026-12-07",
+      "reporter_name": "Schraudenbach John",
+      "relationship": "Director",
+      "transaction_date": "2026-11-25",
+      "code": "A",
+      "shares": 9804.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001772921-26-000072"
+    },
+    {
+      "date_filed": "2026-12-07",
+      "reporter_name": "Harlam Bari A",
+      "relationship": "Director",
+      "transaction_date": "2026-11-25",
+      "code": "A",
+      "shares": 9804.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001772921-26-000071"
+    },
+    {
+      "date_filed": "2026-12-07",
+      "reporter_name": "ROY J STEVEN",
+      "relationship": "Director",
+      "transaction_date": "2026-11-25",
+      "code": "A",
+      "shares": 9804.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001772921-26-000070"
+    },
+    {
+      "date_filed": "2026-12-02",
+      "reporter_name": "Troiano John",
+      "relationship": "Director",
+      "transaction_date": "2026-11-30",
+      "code": "S",
+      "shares": -17313.0,
+      "price": 9.4204,
+      "total_value": -163095.38520000002,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001654954-26-010313"
+    },
+    {
+      "date_filed": "2026-12-02",
+      "reporter_name": "Troiano John",
+      "relationship": "Director",
+      "transaction_date": "2026-11-30",
+      "code": "S",
+      "shares": -5243.0,
+      "price": 9.4204,
+      "total_value": -49391.1572,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001654954-26-010313"
+    },
+    {
+      "date_filed": "2026-11-24",
+      "reporter_name": "Singleton Philip Austin Jr.",
+      "relationship": "Director, Officer (Executive Chairman), Other (See Remarks)",
+      "transaction_date": "2026-11-20",
+      "code": "G",
+      "shares": -70000.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Class A common stock par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001772921-26-000059"
+    },
+    {
+      "date_filed": "2026-10-05",
+      "reporter_name": "EZZELL JACK P",
+      "relationship": "Officer (COO & CFO)",
+      "transaction_date": "2026-10-01",
+      "code": "F",
+      "shares": -22280.0,
+      "price": 9.53,
+      "total_value": -212328.4,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001772921-26-000052"
+    },
+    {
+      "date_filed": "2026-10-05",
+      "reporter_name": "Singleton Philip Austin Jr.",
+      "relationship": "Director, Officer (Executive Chairman), Other (See Remarks)",
+      "transaction_date": "2026-10-01",
+      "code": "F",
+      "shares": -54527.0,
+      "price": 9.53,
+      "total_value": -519642.30999999994,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001772921-26-000051"
+    },
+    {
+      "date_filed": "2026-10-05",
+      "reporter_name": "Singleton Philip Austin Jr.",
+      "relationship": "Director, Officer (Executive Chairman), Other (See Remarks)",
+      "transaction_date": "2026-10-01",
+      "code": "G",
+      "shares": -54528.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001772921-26-000051"
+    },
+    {
+      "date_filed": "2026-10-05",
+      "reporter_name": "Singleton Philip Austin Jr.",
+      "relationship": "Director, Officer (Executive Chairman), Other (See Remarks)",
+      "transaction_date": "2026-10-01",
+      "code": "G",
+      "shares": 54528.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001772921-26-000051"
+    },
+    {
+      "date_filed": "2026-10-05",
+      "reporter_name": "AISQUITH ANTHONY M",
+      "relationship": "Director, Officer (Chief Executive Officer)",
+      "transaction_date": "2026-10-01",
+      "code": "F",
+      "shares": -43621.0,
+      "price": 9.53,
+      "total_value": -415708.12999999995,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001772921-26-000050"
+    },
+    {
+      "date_filed": "2026-10-05",
+      "reporter_name": "AISQUITH ANTHONY M",
+      "relationship": "Director, Officer (Chief Executive Officer)",
+      "transaction_date": "2026-10-01",
+      "code": "G",
+      "shares": -65434.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001772921-26-000050"
+    },
+    {
+      "date_filed": "2026-10-05",
+      "reporter_name": "AISQUITH ANTHONY M",
+      "relationship": "Director, Officer (Chief Executive Officer)",
+      "transaction_date": "2026-10-01",
+      "code": "G",
+      "shares": 65434.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001772921-26-000050"
+    },
+    {
+      "date_filed": "2026-09-08",
+      "reporter_name": "Bos Teresa D.",
+      "relationship": "10% Owner, Other (Member of 10% owner group)",
+      "transaction_date": "2026-09-04",
+      "code": "S",
+      "shares": -56429.0,
+      "price": 12.1,
+      "total_value": -682790.9,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-035945"
+    },
+    {
+      "date_filed": "2026-09-03",
+      "reporter_name": "Bos Teresa D.",
+      "relationship": "10% Owner, Other (Member of 10% owner group)",
+      "transaction_date": "2026-09-02",
+      "code": "S",
+      "shares": -52120.0,
+      "price": 12.03,
+      "total_value": -627003.6,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-035630"
+    },
+    {
+      "date_filed": "2026-08-25",
+      "reporter_name": "Bos Teresa D.",
+      "relationship": "10% Owner, Other (Member of 10% owner group)",
+      "transaction_date": "2026-08-24",
+      "code": "S",
+      "shares": -11251.0,
+      "price": 12.537,
+      "total_value": -141053.787,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-034330"
+    },
+    {
+      "date_filed": "2026-08-12",
+      "reporter_name": "Bos Teresa D.",
+      "relationship": "10% Owner, Other (Member of 10% owner group)",
+      "transaction_date": "2026-08-11",
+      "code": "S",
+      "shares": -110250.0,
+      "price": 12.81,
+      "total_value": -1412302.5,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-032398"
+    },
+    {
+      "date_filed": "2026-08-12",
+      "reporter_name": "Bos Teresa D.",
+      "relationship": "10% Owner, Other (Member of 10% owner group)",
+      "transaction_date": "2026-08-10",
+      "code": "S",
+      "shares": -19871.0,
+      "price": 12.64,
+      "total_value": -251169.44,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-032398"
+    },
+    {
+      "date_filed": "2026-08-12",
+      "reporter_name": "Bos Teresa D.",
+      "relationship": "10% Owner, Other (Member of 10% owner group)",
+      "transaction_date": "2026-08-05",
+      "code": "S",
+      "shares": -8.0,
+      "price": 13.0,
+      "total_value": -104.0,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-032398"
+    },
+    {
+      "date_filed": "2026-06-05",
+      "reporter_name": "Bos Teresa D.",
+      "relationship": "10% Owner, Other (Member of 10% owner group)",
+      "transaction_date": "2026-06-03",
+      "code": "S",
+      "shares": -45.0,
+      "price": 11.2044,
+      "total_value": -504.198,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001140361-26-024279"
+    },
+    {
+      "date_filed": "2026-05-12",
+      "reporter_name": "Troiano John",
+      "relationship": "Director",
+      "transaction_date": "2026-05-08-05:00",
+      "code": "S",
+      "shares": -18801.0,
+      "price": 12.0716,
+      "total_value": -226958.1516,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001654954-26-004712"
+    },
+    {
+      "date_filed": "2026-05-12",
+      "reporter_name": "Troiano John",
+      "relationship": "Director",
+      "transaction_date": "2026-05-08-05:00",
+      "code": "S",
+      "shares": -9043.0,
+      "price": 12.0658,
+      "total_value": -109111.0294,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001654954-26-004712"
+    },
+    {
+      "date_filed": "2026-05-12",
+      "reporter_name": "Troiano John",
+      "relationship": "Director",
+      "transaction_date": "2026-05-07-05:00",
+      "code": "S",
+      "shares": -2560.0,
+      "price": 12.1573,
+      "total_value": -31122.688,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001654954-26-004712"
+    },
+    {
+      "date_filed": "2026-05-12",
+      "reporter_name": "Troiano John",
+      "relationship": "Director",
+      "transaction_date": "2026-05-07-05:00",
+      "code": "S",
+      "shares": -1111.0,
+      "price": 12.1588,
+      "total_value": -13508.4268,
+      "security_title": "Class A common stock, par value $0.01",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001654954-26-004712"
+    },
     {
       "date_filed": "2026-05-06",
       "reporter_name": "Singleton Philip Austin Jr.",
@@ -815,752 +1487,20 @@
       "table": "nonDerivative",
       "ownership": "I",
       "accession": "0001772921-24-000109"
-    },
-    {
-      "date_filed": "2024-12-12",
-      "reporter_name": "AISQUITH ANTHONY M",
-      "relationship": "Director, Officer (Chief Operating Officer)",
-      "transaction_date": "2024-12-10",
-      "code": "A",
-      "shares": 43674.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000107"
-    },
-    {
-      "date_filed": "2024-12-12",
-      "reporter_name": "AISQUITH ANTHONY M",
-      "relationship": "Director, Officer (Chief Operating Officer)",
-      "transaction_date": "2024-12-10",
-      "code": "F",
-      "shares": -5095.0,
-      "price": 20.88,
-      "total_value": -106383.59999999999,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000107"
-    },
-    {
-      "date_filed": "2024-12-12",
-      "reporter_name": "AISQUITH ANTHONY M",
-      "relationship": "Director, Officer (Chief Operating Officer)",
-      "transaction_date": "2024-12-10",
-      "code": "G",
-      "shares": -9463.0,
-      "price": 0.0,
-      "total_value": -0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000107"
-    },
-    {
-      "date_filed": "2024-12-12",
-      "reporter_name": "AISQUITH ANTHONY M",
-      "relationship": "Director, Officer (Chief Operating Officer)",
-      "transaction_date": "2024-12-10",
-      "code": "G",
-      "shares": 9463.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000107"
-    },
-    {
-      "date_filed": "2024-12-12",
-      "reporter_name": "Singleton Philip Austin Jr.",
-      "relationship": "Director, Officer (CEO - See Remarks), Other (See Remarks)",
-      "transaction_date": "2024-12-10",
-      "code": "A",
-      "shares": 43674.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000105"
-    },
-    {
-      "date_filed": "2024-12-12",
-      "reporter_name": "Singleton Philip Austin Jr.",
-      "relationship": "Director, Officer (CEO - See Remarks), Other (See Remarks)",
-      "transaction_date": "2024-12-10",
-      "code": "F",
-      "shares": -6456.0,
-      "price": 20.88,
-      "total_value": -134801.28,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000105"
-    },
-    {
-      "date_filed": "2024-12-12",
-      "reporter_name": "Singleton Philip Austin Jr.",
-      "relationship": "Director, Officer (CEO - See Remarks), Other (See Remarks)",
-      "transaction_date": "2024-12-10",
-      "code": "G",
-      "shares": -8102.0,
-      "price": 0.0,
-      "total_value": -0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000105"
-    },
-    {
-      "date_filed": "2024-12-12",
-      "reporter_name": "Singleton Philip Austin Jr.",
-      "relationship": "Director, Officer (CEO - See Remarks), Other (See Remarks)",
-      "transaction_date": "2024-12-10",
-      "code": "G",
-      "shares": 8102.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000105"
-    },
-    {
-      "date_filed": "2024-12-12",
-      "reporter_name": "EZZELL JACK P",
-      "relationship": "Officer (Chief Financial Officer)",
-      "transaction_date": "2024-12-10",
-      "code": "A",
-      "shares": 17678.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000103"
-    },
-    {
-      "date_filed": "2024-12-12",
-      "reporter_name": "EZZELL JACK P",
-      "relationship": "Officer (Chief Financial Officer)",
-      "transaction_date": "2024-12-10",
-      "code": "F",
-      "shares": -2946.0,
-      "price": 20.88,
-      "total_value": -61512.479999999996,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000103"
-    },
-    {
-      "date_filed": "2024-12-09",
-      "reporter_name": "Singleton Philip Austin Jr.",
-      "relationship": "Director, Officer (CEO - See Remarks), Other (See Remarks)",
-      "transaction_date": "2024-12-05",
-      "code": "P",
-      "shares": 9582.0,
-      "price": 20.82,
-      "total_value": 199497.24,
-      "security_title": "Class A common stock par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000098"
-    },
-    {
-      "date_filed": "2024-11-29",
-      "reporter_name": "Singleton Philip Austin Jr.",
-      "relationship": "Director, Officer (CEO - See Remarks), Other (See Remarks)",
-      "transaction_date": "2024-11-26",
-      "code": "P",
-      "shares": 1046.0,
-      "price": 20.85,
-      "total_value": 21809.100000000002,
-      "security_title": "Class A common stock par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000095"
-    },
-    {
-      "date_filed": "2024-11-21",
-      "reporter_name": "ROY J STEVEN",
-      "relationship": "Director",
-      "transaction_date": "2024-11-20",
-      "code": "P",
-      "shares": 2500.0,
-      "price": 19.05,
-      "total_value": 47625.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000093"
-    },
-    {
-      "date_filed": "2024-11-21",
-      "reporter_name": "Singleton Philip Austin Jr.",
-      "relationship": "Director, Officer (CEO - See Remarks), Other (See Remarks)",
-      "transaction_date": "2024-11-20",
-      "code": "P",
-      "shares": 11579.0,
-      "price": 18.74,
-      "total_value": 216990.46,
-      "security_title": "Class A common stock par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000091"
-    },
-    {
-      "date_filed": "2024-11-21",
-      "reporter_name": "Singleton Philip Austin Jr.",
-      "relationship": "Director, Officer (CEO - See Remarks), Other (See Remarks)",
-      "transaction_date": "2024-11-19",
-      "code": "P",
-      "shares": 11939.0,
-      "price": 19.42,
-      "total_value": 231855.38000000003,
-      "security_title": "Class A common stock par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000091"
-    },
-    {
-      "date_filed": "2024-10-03",
-      "reporter_name": "BODINE CHRIS W",
-      "relationship": "Director",
-      "transaction_date": "2024-10-01",
-      "code": "A",
-      "shares": 5228.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000086"
-    },
-    {
-      "date_filed": "2024-10-03",
-      "reporter_name": "Harlam Bari A",
-      "relationship": "Director",
-      "transaction_date": "2024-10-01",
-      "code": "A",
-      "shares": 5228.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000084"
-    },
-    {
-      "date_filed": "2024-10-03",
-      "reporter_name": "Bauza Carmen",
-      "relationship": "Director",
-      "transaction_date": "2024-10-01",
-      "code": "A",
-      "shares": 5228.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000082"
-    },
-    {
-      "date_filed": "2024-10-03",
-      "reporter_name": "Lamkin Jeffrey B.",
-      "relationship": "Director",
-      "transaction_date": "2024-10-01",
-      "code": "A",
-      "shares": 5228.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000080"
-    },
-    {
-      "date_filed": "2024-10-03",
-      "reporter_name": "Schraudenbach John",
-      "relationship": "Director",
-      "transaction_date": "2024-10-01",
-      "code": "A",
-      "shares": 5228.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000078"
-    },
-    {
-      "date_filed": "2024-10-03",
-      "reporter_name": "ROY J STEVEN",
-      "relationship": "Director",
-      "transaction_date": "2024-10-01",
-      "code": "A",
-      "shares": 5228.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000076"
-    },
-    {
-      "date_filed": "2024-10-02",
-      "reporter_name": "Troiano John",
-      "relationship": "Director",
-      "transaction_date": "2024-10-01",
-      "code": "A",
-      "shares": 5228.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001654954-24-012660"
-    },
-    {
-      "date_filed": "2024-10-02",
-      "reporter_name": "AISQUITH ANTHONY M",
-      "relationship": "Director, Officer (Chief Operating Officer)",
-      "transaction_date": "2024-10-01",
-      "code": "A",
-      "shares": 42159.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000074"
-    },
-    {
-      "date_filed": "2024-10-02",
-      "reporter_name": "AISQUITH ANTHONY M",
-      "relationship": "Director, Officer (Chief Operating Officer)",
-      "transaction_date": "2024-10-01",
-      "code": "F",
-      "shares": -19619.0,
-      "price": 23.91,
-      "total_value": -469090.29,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000074"
-    },
-    {
-      "date_filed": "2024-10-02",
-      "reporter_name": "AISQUITH ANTHONY M",
-      "relationship": "Director, Officer (Chief Operating Officer)",
-      "transaction_date": "2024-10-01",
-      "code": "G",
-      "shares": -33406.0,
-      "price": 0.0,
-      "total_value": -0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000074"
-    },
-    {
-      "date_filed": "2024-10-02",
-      "reporter_name": "AISQUITH ANTHONY M",
-      "relationship": "Director, Officer (Chief Operating Officer)",
-      "transaction_date": "2024-10-01",
-      "code": "G",
-      "shares": 33406.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000074"
-    },
-    {
-      "date_filed": "2024-10-02",
-      "reporter_name": "EZZELL JACK P",
-      "relationship": "Officer (Chief Financial Officer)",
-      "transaction_date": "2024-10-01",
-      "code": "A",
-      "shares": 17064.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000073"
-    },
-    {
-      "date_filed": "2024-10-02",
-      "reporter_name": "EZZELL JACK P",
-      "relationship": "Officer (Chief Financial Officer)",
-      "transaction_date": "2024-10-01",
-      "code": "F",
-      "shares": -10191.0,
-      "price": 23.91,
-      "total_value": -243666.81,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000073"
-    },
-    {
-      "date_filed": "2024-10-02",
-      "reporter_name": "Singleton Philip Austin Jr.",
-      "relationship": "Director, Officer (CEO - See Remarks), Other (See Remarks)",
-      "transaction_date": "2024-10-01",
-      "code": "A",
-      "shares": 42159.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000070"
-    },
-    {
-      "date_filed": "2024-10-02",
-      "reporter_name": "Singleton Philip Austin Jr.",
-      "relationship": "Director, Officer (CEO - See Remarks), Other (See Remarks)",
-      "transaction_date": "2024-10-01",
-      "code": "F",
-      "shares": -22122.0,
-      "price": 23.91,
-      "total_value": -528937.02,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000070"
-    },
-    {
-      "date_filed": "2024-10-02",
-      "reporter_name": "Singleton Philip Austin Jr.",
-      "relationship": "Director, Officer (CEO - See Remarks), Other (See Remarks)",
-      "transaction_date": "2024-10-01",
-      "code": "G",
-      "shares": -30903.0,
-      "price": 0.0,
-      "total_value": -0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000070"
-    },
-    {
-      "date_filed": "2024-10-02",
-      "reporter_name": "Singleton Philip Austin Jr.",
-      "relationship": "Director, Officer (CEO - See Remarks), Other (See Remarks)",
-      "transaction_date": "2024-10-01",
-      "code": "G",
-      "shares": 30903.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000070"
-    },
-    {
-      "date_filed": "2024-10-02",
-      "reporter_name": "AISQUITH ANTHONY M",
-      "relationship": "Director, Officer (Chief Operating Officer)",
-      "transaction_date": "2024-09-30",
-      "code": "F",
-      "shares": -12247.0,
-      "price": 24.15,
-      "total_value": -295765.05,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000074"
-    },
-    {
-      "date_filed": "2024-10-02",
-      "reporter_name": "AISQUITH ANTHONY M",
-      "relationship": "Director, Officer (Chief Operating Officer)",
-      "transaction_date": "2024-09-30",
-      "code": "G",
-      "shares": -14971.0,
-      "price": 0.0,
-      "total_value": -0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000074"
-    },
-    {
-      "date_filed": "2024-10-02",
-      "reporter_name": "AISQUITH ANTHONY M",
-      "relationship": "Director, Officer (Chief Operating Officer)",
-      "transaction_date": "2024-09-30",
-      "code": "G",
-      "shares": 14971.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000074"
-    },
-    {
-      "date_filed": "2024-10-02",
-      "reporter_name": "EZZELL JACK P",
-      "relationship": "Officer (Chief Financial Officer)",
-      "transaction_date": "2024-09-30",
-      "code": "F",
-      "shares": -4536.0,
-      "price": 24.15,
-      "total_value": -109544.4,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000073"
-    },
-    {
-      "date_filed": "2024-10-02",
-      "reporter_name": "Singleton Philip Austin Jr.",
-      "relationship": "Director, Officer (CEO - See Remarks), Other (See Remarks)",
-      "transaction_date": "2024-09-30",
-      "code": "F",
-      "shares": -7988.0,
-      "price": 24.15,
-      "total_value": -192910.19999999998,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000070"
-    },
-    {
-      "date_filed": "2024-10-02",
-      "reporter_name": "Singleton Philip Austin Jr.",
-      "relationship": "Director, Officer (CEO - See Remarks), Other (See Remarks)",
-      "transaction_date": "2024-09-30",
-      "code": "G",
-      "shares": -19231.0,
-      "price": 0.0,
-      "total_value": -0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001772921-24-000070"
-    },
-    {
-      "date_filed": "2024-10-02",
-      "reporter_name": "Singleton Philip Austin Jr.",
-      "relationship": "Director, Officer (CEO - See Remarks), Other (See Remarks)",
-      "transaction_date": "2024-09-30",
-      "code": "G",
-      "shares": 19231.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000070"
-    },
-    {
-      "date_filed": "2024-09-10",
-      "reporter_name": "AISQUITH ANTHONY M",
-      "relationship": "Director, Officer (Chief Operating Officer)",
-      "transaction_date": "2024-09-10",
-      "code": "P",
-      "shares": 5000.0,
-      "price": 21.25,
-      "total_value": 106250.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000061"
-    },
-    {
-      "date_filed": "2024-09-10",
-      "reporter_name": "AISQUITH ANTHONY M",
-      "relationship": "Director, Officer (Chief Operating Officer)",
-      "transaction_date": "2024-09-06",
-      "code": "P",
-      "shares": 5000.0,
-      "price": 21.75,
-      "total_value": 108750.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000061"
-    },
-    {
-      "date_filed": "2024-09-09",
-      "reporter_name": "Singleton Philip Austin Jr.",
-      "relationship": "Director, Officer (CEO - See Remarks), Other (See Remarks)",
-      "transaction_date": "2024-09-06",
-      "code": "P",
-      "shares": 5.0,
-      "price": 21.41,
-      "total_value": 107.05,
-      "security_title": "Class A common stock par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000059"
-    },
-    {
-      "date_filed": "2024-09-09",
-      "reporter_name": "Singleton Philip Austin Jr.",
-      "relationship": "Director, Officer (CEO - See Remarks), Other (See Remarks)",
-      "transaction_date": "2024-09-05",
-      "code": "P",
-      "shares": 6700.0,
-      "price": 22.39,
-      "total_value": 150013.0,
-      "security_title": "Class A common stock par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000059"
-    },
-    {
-      "date_filed": "2024-08-26",
-      "reporter_name": "Singleton Philip Austin Jr.",
-      "relationship": "Director, Officer (CEO - See Remarks), Other (See Remarks)",
-      "transaction_date": "2024-08-22",
-      "code": "P",
-      "shares": 3334.0,
-      "price": 23.04,
-      "total_value": 76815.36,
-      "security_title": "Class A common stock par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000057"
-    },
-    {
-      "date_filed": "2024-08-26",
-      "reporter_name": "Lamkin Jeffrey B.",
-      "relationship": "Director",
-      "transaction_date": "2024-08-22",
-      "code": "P",
-      "shares": 414.0,
-      "price": 22.94,
-      "total_value": 9497.16,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000055"
-    },
-    {
-      "date_filed": "2024-08-14",
-      "reporter_name": "Lamkin Jeffrey B.",
-      "relationship": "Director",
-      "transaction_date": "2024-08-14",
-      "code": "P",
-      "shares": 2567.0,
-      "price": 22.9,
-      "total_value": 58784.299999999996,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000053"
-    },
-    {
-      "date_filed": "2024-08-14",
-      "reporter_name": "Lamkin Jeffrey B.",
-      "relationship": "Director",
-      "transaction_date": "2024-08-12",
-      "code": "P",
-      "shares": 3009.0,
-      "price": 22.67,
-      "total_value": 68214.03,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000053"
-    },
-    {
-      "date_filed": "2024-08-09",
-      "reporter_name": "Lamkin Jeffrey B.",
-      "relationship": "Director",
-      "transaction_date": "2024-08-09",
-      "code": "P",
-      "shares": 30919.0,
-      "price": 22.27,
-      "total_value": 688566.13,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000050"
-    },
-    {
-      "date_filed": "2024-08-09",
-      "reporter_name": "Lamkin Jeffrey B.",
-      "relationship": "Director",
-      "transaction_date": "2024-08-08",
-      "code": "P",
-      "shares": 14986.0,
-      "price": 22.37,
-      "total_value": 335236.82,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000050"
-    },
-    {
-      "date_filed": "2024-08-09",
-      "reporter_name": "Singleton Philip Austin Jr.",
-      "relationship": "Director, Officer (CEO - See Remarks), Other (See Remarks)",
-      "transaction_date": "2024-08-07",
-      "code": "P",
-      "shares": 5000.0,
-      "price": 21.82,
-      "total_value": 109100.0,
-      "security_title": "Class A common stock par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000051"
-    },
-    {
-      "date_filed": "2024-08-09",
-      "reporter_name": "Lamkin Jeffrey B.",
-      "relationship": "Director",
-      "transaction_date": "2024-08-07",
-      "code": "P",
-      "shares": 10800.0,
-      "price": 21.82,
-      "total_value": 235656.0,
-      "security_title": "Class A common stock, par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000050"
-    },
-    {
-      "date_filed": "2024-08-05",
-      "reporter_name": "Singleton Philip Austin Jr.",
-      "relationship": "Director, Officer (CEO - See Remarks), Other (See Remarks)",
-      "transaction_date": "2024-08-01",
-      "code": "P",
-      "shares": 15000.0,
-      "price": 22.31,
-      "total_value": 334650.0,
-      "security_title": "Class A common stock par value $0.01",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001772921-24-000043"
     }
   ],
   "valuation": {
-    "share_price": 11.614999771118164,
-    "shares_basic": 1000,
-    "shares_basic_as_of": "2019-12-31",
+    "share_price": 7.619999885559082,
+    "shares_basic": 16920058.0,
+    "shares_basic_as_of": "2026-11-20",
     "options": 0,
     "warrants": 0,
-    "cash": 76522000,
-    "debt": 354560000,
-    "ttm_revenue": 1859239000,
-    "mc_basic": 11614.999771118164,
-    "ev_basic": 278049614.9997711,
-    "debt_flag": {
-      "reason": "unexplained_liabilities",
-      "amount": 430390000,
-      "concept": null
-    }
+    "cash": 62577000,
+    "debt": 343245000,
+    "debt_flag": null,
+    "ttm_revenue": 1779598000.0,
+    "mc_basic": 128930840.02365303,
+    "ev_basic": 409598840.02365303
   },
   "financials": {
     "income_statement": {
@@ -1590,47 +1530,47 @@
           "Net Margin %"
         ],
         "periods": [
+          "9/30/26",
           "6/30/26",
           "3/31/26",
-          "12/31/25",
-          "9/30/25"
+          "12/31/25"
         ],
         "data": [
           [
+            426033000,
             530711000,
             442293000,
-            380561000,
-            460135000
+            380561000
           ],
           [
+            -7.411303204494333,
             -4.00695288533889,
             -8.526620353614424,
-            1.2631248436726679,
-            21.77554882163793
+            1.2631248436726679
           ],
           [
+            327247000,
             403230000,
             336763000,
-            291168000,
-            356241000
+            291168000
           ],
           [
+            98786000,
             127481000,
             105530000,
-            89393000,
-            103894000
+            89393000
           ],
           [
+            -4.916549560128592,
             -0.918679029713282,
             -4.420755178378966,
-            6.351869036571728,
-            14.606245794402833
+            6.351869036571728
           ],
           [
+            23.18740567045276,
             24.020794745162622,
             23.859749080360757,
-            23.489795328475594,
-            22.579025720712398
+            23.489795328475594
           ],
           [
             null,
@@ -1639,16 +1579,16 @@
             null
           ],
           [
+            78417000,
             87243000,
             85661000,
-            81350000,
-            84296000
+            81350000
           ],
           [
+            83482000,
             91832000,
             97893000,
-            94567000,
-            234021000
+            94567000
           ],
           [
             null,
@@ -1657,34 +1597,34 @@
             null
           ],
           [
+            15304000,
             35649000,
             7637000,
-            -5174000,
-            -130127000
+            -5174000
           ],
           [
+            111.76081827752887,
             17.347509792949076,
             -53.06373302194088,
-            -162.24024328433856,
-            -2996.216336523481
+            -162.24024328433856
           ],
           [
+            3.5922099931225984,
             6.717215207523492,
             1.7266834428761024,
-            -1.359571790067821,
-            -28.28017864322427
+            -1.359571790067821
           ],
           [
+            19624000,
             40001000,
             12090000,
-            -184000,
-            -124196000
+            -184000
           ],
           [
+            4.606215950407598,
             7.537247202337996,
             2.733482103492481,
-            -0.048349673245550645,
-            -26.99120910167668
+            -0.048349673245550645
           ],
           [
             null,
@@ -1693,40 +1633,40 @@
             null
           ],
           [
+            7053000,
             7070000,
             7345000,
-            8636000,
-            9054000
+            8636000
           ],
           [
+            -6988000,
             -6613000,
             -7667000,
-            -7281000,
-            -7175000
+            -7281000
           ],
           [
+            1263000,
             21966000,
             -7375000,
-            -21091000,
-            -146356000
+            -21091000
           ],
           [
+            752000,
             10293000,
             5526000,
-            -13380000,
-            -33398000
+            -13380000
           ],
           [
+            511000,
             11673000,
             -12901000,
-            -7711000,
-            -112958000
+            -7711000
           ],
           [
+            0.11994376022514688,
             2.199502177267854,
             -2.916844716059264,
-            -2.0262191869371797,
-            -24.54888239321069
+            -2.0262191869371797
           ]
         ]
       },
@@ -1758,53 +1698,53 @@
         ],
         "periods": [
           "LTM",
+          "9/30/26",
           "9/30/25",
           "9/30/24",
-          "9/30/23",
-          "9/30/22"
+          "9/30/23"
         ],
         "data": [
           [
-            1813700000,
+            1779598000,
+            1779598000,
             1872334000,
             1772630000,
-            1936310000,
-            1744822000
+            1936310000
           ],
           [
-            -3.1315993834433384,
+            0.0,
+            -4.952962452212052,
             5.624636839047065,
             -8.453191895925755,
-            10.974643831863652,
             null
           ],
           [
-            1387402000,
+            1358408000,
+            1358408000,
             1445312000,
             1337567000,
-            1401184000,
-            1191167000
+            1401184000
           ],
           [
-            426298000,
+            421190000,
+            421190000,
             427022000,
             435063000,
-            535126000,
-            553655000
+            535126000
           ],
           [
-            -0.16954629972226257,
+            0.0,
+            -1.3657375966577834,
             -1.8482380712678395,
             -18.69896061862066,
-            -3.3466689544933215,
             null
           ],
           [
-            23.50432816893643,
+            23.66770472882078,
+            23.66770472882078,
             22.806935087436322,
             24.543362122947258,
-            27.63638053824026,
-            31.73131700540227
+            27.63638053824026
           ],
           [
             null,
@@ -1814,18 +1754,18 @@
             null
           ],
           [
-            338550000,
+            332671000,
+            332671000,
             343285000,
             332680000,
-            345524000,
-            302113000
+            345524000
           ],
           [
-            518313000,
+            367774000,
+            367774000,
             512472000,
             370245000,
-            517059000,
-            335822000
+            517059000
           ],
           [
             null,
@@ -1835,39 +1775,39 @@
             null
           ],
           [
-            -92015000,
+            53416000,
+            53416000,
             -85450000,
             64818000,
-            18067000,
-            217833000
+            18067000
           ],
           [
-            -7.682855471035693,
+            0.0,
+            162.51141018139262,
             -231.83066432163906,
             258.7645984391432,
-            -91.70603168482278,
             null
           ],
           [
-            -5.0733307603241995,
+            3.0015767605942467,
+            3.0015767605942467,
             -4.563822480390785,
             3.656600644240479,
-            0.9330634041036817,
-            12.484539970266308
+            0.9330634041036817
           ],
           [
-            -72289000,
+            71531000,
+            71531000,
             -61010000,
             87005000,
-            44856000,
-            234129000
+            44856000
           ],
           [
-            -3.9857197993052877,
+            4.019503281078086,
+            4.019503281078086,
             -3.2584998189425605,
             4.90824368311492,
-            2.3165712101884512,
-            13.418503434734317
+            2.3165712101884512
           ],
           [
             null,
@@ -1877,53 +1817,53 @@
             null
           ],
           [
-            32105000,
+            30104000,
+            30104000,
             36183000,
             37050000,
-            34557000,
-            13201000
+            34557000
           ],
           [
-            -28736000,
+            -28549000,
+            -28549000,
             -29898000,
             -34101000,
-            -26033000,
-            -8796000
+            -26033000
           ],
           [
-            -152856000,
+            -5237000,
+            -5237000,
             -151531000,
             -6333000,
-            -42523000,
-            195836000
+            -42523000
           ],
           [
-            -30959000,
+            3191000,
+            3191000,
             -35301000,
             -157000,
-            -3412000,
-            43225000
+            -3412000
           ],
           [
-            -121897000,
+            -8428000,
+            -8428000,
             -116230000,
             -6176000,
-            -39111000,
-            152611000
+            -39111000
           ],
           [
-            -121897000,
+            -8428000,
+            -8428000,
             -114582000,
             -5705000,
-            -38592000,
-            130944000
+            -38592000
           ],
           [
-            -6.720902023487898,
+            -0.4735901029333591,
+            -0.4735901029333591,
             -6.207759940267068,
             -0.34840886140931837,
-            -2.0198728509381247,
-            8.746508239808989
+            -2.0198728509381247
           ]
         ]
       }
@@ -1958,41 +1898,41 @@
           "Total Equity"
         ],
         "periods": [
+          "9/30/26",
           "6/30/26",
           "3/31/26",
-          "12/31/25",
-          "9/30/25"
+          "12/31/25"
         ],
         "data": [
           [
+            62577000,
             78892000,
             76522000,
-            42435000,
-            64820000
+            42435000
           ],
           [
+            49795000,
             64492000,
             60661000,
-            39600000,
-            60885000
+            39600000
           ],
           [
+            507042000,
             485527000,
             551354000,
-            601509000,
-            539793000
+            601509000
           ],
           [
+            50235000,
             46192000,
             44073000,
-            98757000,
-            53715000
+            98757000
           ],
           [
+            669649000,
             675103000,
             732610000,
-            782301000,
-            719213000
+            782301000
           ],
           [
             null,
@@ -2001,16 +1941,16 @@
             null
           ],
           [
+            55541000,
             58214000,
             57958000,
-            59069000,
-            91576000
+            59069000
           ],
           [
+            113891000,
             115592000,
             119674000,
-            123149000,
-            128988000
+            123149000
           ],
           [
             258954000,
@@ -2019,22 +1959,22 @@
             258954000
           ],
           [
+            120562000,
             121932000,
             122502000,
-            128721000,
-            130198000
+            128721000
           ],
           [
+            76384000,
             74216000,
             84118000,
-            89841000,
-            74896000
+            89841000
           ],
           [
+            1294981000,
             1304011000,
             1375816000,
-            1442035000,
-            1403825000
+            1442035000
           ],
           [
             null,
@@ -2043,58 +1983,58 @@
             null
           ],
           [
+            25675000,
             37061000,
             40457000,
-            42752000,
-            43758000
+            42752000
           ],
           [
+            45786000,
             23920000,
             23606000,
-            73575000,
-            77895000
+            73575000
           ],
           [
+            16835000,
             16757000,
             16742000,
-            16491000,
-            16615000
+            16491000
           ],
           [
+            473996000,
             475856000,
             551476000,
-            557230000,
-            493028000
+            557230000
           ],
           [
+            562292000,
             553594000,
             632281000,
-            690048000,
-            631296000
+            690048000
           ],
           [
+            296531000,
             324226000,
             329978000,
-            325776000,
-            334197000
+            325776000
           ],
           [
+            101758000,
             103381000,
             107338000,
-            110858000,
-            115977000
+            110858000
           ],
           [
+            40046000,
             36759000,
             36802000,
-            37860000,
-            37402000
+            37860000
           ],
           [
+            1000627000,
             1017960000,
             1106399000,
-            1164542000,
-            1118872000
+            1164542000
           ],
           [
             null,
@@ -2103,16 +2043,16 @@
             null
           ],
           [
+            36526000,
             36015000,
             24342000,
-            37243000,
-            44954000
+            37243000
           ],
           [
+            294354000,
             286051000,
             269417000,
-            277493000,
-            284953000
+            277493000
           ]
         ]
       },
@@ -2146,46 +2086,46 @@
         ],
         "periods": [
           "LTM",
+          "9/30/26",
           "9/30/25",
           "9/30/24",
-          "9/30/23",
-          "9/30/22"
+          "9/30/23"
         ],
         "data": [
           [
-            78892000,
+            62577000,
+            62577000,
             64820000,
             27337000,
-            93310000,
-            60947000
+            93310000
           ],
           [
-            64492000,
+            49795000,
+            49795000,
             60885000,
             73269000,
-            113175000,
-            57960000
+            113175000
           ],
           [
-            485527000,
+            507042000,
+            507042000,
             539793000,
             590838000,
-            609616000,
-            372959000
+            609616000
           ],
           [
-            46192000,
+            50235000,
+            50235000,
             53715000,
             85922000,
-            65798000,
-            75024000
+            65798000
           ],
           [
-            675103000,
+            669649000,
+            669649000,
             719213000,
             777366000,
-            881899000,
-            566890000
+            881899000
           ],
           [
             null,
@@ -2195,46 +2135,46 @@
             null
           ],
           [
-            58214000,
+            55541000,
+            55541000,
             91576000,
             93224000,
-            81532000,
-            109713000
+            81532000
           ],
           [
-            115592000,
+            113891000,
+            113891000,
             128988000,
             138829000,
-            135667000,
-            123955000
+            135667000
           ],
           [
             258954000,
             258954000,
+            258954000,
             336602000,
-            336602000,
-            378588000
+            336602000
           ],
           [
-            121932000,
+            120562000,
+            120562000,
             130198000,
             205391000,
-            212324000,
-            306471000
+            212324000
           ],
           [
-            74216000,
+            76384000,
+            76384000,
             74896000,
             38577000,
-            41135000,
-            11811000
+            41135000
           ],
           [
-            1304011000,
+            1294981000,
+            1294981000,
             1403825000,
             1589989000,
-            1689159000,
-            1497428000
+            1689159000
           ],
           [
             null,
@@ -2244,67 +2184,67 @@
             null
           ],
           [
-            37061000,
+            25675000,
+            25675000,
             43758000,
             32106000,
-            27113000,
-            27306000
+            27113000
           ],
           [
-            23920000,
+            45786000,
+            45786000,
             77895000,
             7874000,
-            29324000,
-            21642000
+            29324000
           ],
           [
-            16757000,
+            16835000,
+            16835000,
             16615000,
             15704000,
-            14568000,
-            12981000
+            14568000
           ],
           [
-            475856000,
+            473996000,
+            473996000,
             493028000,
             552035000,
-            597946000,
-            390168000
+            597946000
           ],
           [
-            553594000,
+            562292000,
+            562292000,
             631296000,
             607719000,
-            668951000,
-            452097000
+            668951000
           ],
           [
-            324226000,
+            296531000,
+            296531000,
             334197000,
             414934000,
-            428439000,
-            421162000
+            428439000
           ],
           [
-            103381000,
+            101758000,
+            101758000,
             115977000,
             126001000,
-            123310000,
-            112127000
+            123310000
           ],
           [
-            36759000,
+            40046000,
+            40046000,
             37402000,
             50582000,
-            54381000,
-            67165000
+            54381000
           ],
           [
-            1017960000,
+            1000627000,
+            1000627000,
             1118872000,
             1199236000,
-            1275081000,
-            1052551000
+            1275081000
           ],
           [
             null,
@@ -2314,18 +2254,18 @@
             null
           ],
           [
-            36015000,
+            36526000,
+            36526000,
             44954000,
             159625000,
-            165432000,
-            204880000
+            165432000
           ],
           [
-            286051000,
+            294354000,
+            294354000,
             284953000,
             390753000,
-            414078000,
-            444877000
+            414078000
           ]
         ]
       }
@@ -2340,7 +2280,6 @@
           "Operating Cash Flow",
           "",
           "CapEx",
-          "Acquisitions",
           "Other Investing",
           "Investing Cash Flow",
           "",
@@ -2354,41 +2293,41 @@
           "Free Cash Flow"
         ],
         "periods": [
+          "9/30/26",
           "6/30/26",
           "3/31/26",
-          "12/31/25",
-          "9/30/25"
+          "12/31/25"
         ],
         "data": [
           [
+            511000,
             11673000,
             -12901000,
-            -7711000,
-            -112958000
+            -7711000
           ],
           [
+            4320000,
             4352000,
             4453000,
-            4990000,
-            5931000
+            4990000
           ],
           [
+            3262000,
             4006000,
             2805000,
-            2136000,
-            3782000
+            2136000
           ],
           [
+            -18878000,
             60325000,
             58087000,
-            -75703000,
-            113178000
+            -75703000
           ],
           [
+            -10785000,
             80356000,
             52444000,
-            -76288000,
-            9933000
+            -76288000
           ],
           [
             null,
@@ -2397,82 +2336,76 @@
             null
           ],
           [
+            -1806000,
             -2767000,
             -2263000,
-            -1940000,
-            -2722000
+            -1940000
+          ],
+          [
+            null,
+            null,
+            48597000,
+            null
+          ],
+          [
+            -1938000,
+            -2763000,
+            46334000,
+            -2073000
           ],
           [
             null,
             null,
             null,
+            null
+          ],
+          [
+            548000,
+            1374000,
+            10924000,
+            3477000
+          ],
+          [
+            -7336000,
+            -8153000,
+            -57905000,
+            -14849000
+          ],
+          [
+            3193000,
+            -68445000,
+            -17727000,
+            67348000
+          ],
+          [
+            -3595000,
+            -75224000,
+            -64708000,
+            55976000
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            3000,
+            1000,
+            17000,
             0
           ],
           [
             null,
-            48597000,
-            null,
-            null
-          ],
-          [
-            -2763000,
-            46334000,
-            -2073000,
-            -2863000
-          ],
-          [
-            null,
             null,
             null,
             null
           ],
           [
-            1374000,
-            10924000,
-            3477000,
-            6478000
-          ],
-          [
-            -8153000,
-            -57905000,
-            -14849000,
-            -15082000
-          ],
-          [
-            -68445000,
-            -17727000,
-            67348000,
-            -15548000
-          ],
-          [
-            -75224000,
-            -64708000,
-            55976000,
-            -24152000
-          ],
-          [
-            null,
-            null,
-            null,
-            null
-          ],
-          [
-            1000,
-            17000,
-            0,
-            -4000
-          ],
-          [
-            null,
-            null,
-            null,
-            null
-          ],
-          [
+            -12591000,
             77589000,
             50181000,
-            -78228000,
-            7211000
+            -78228000
           ]
         ]
       },
@@ -2491,7 +2424,6 @@
           "",
           "Debt Issuance",
           "Debt Repayment",
-          "Stock Issuance",
           "Stock Buyback",
           "Dividends Paid",
           "Other Financing",
@@ -2503,46 +2435,46 @@
         ],
         "periods": [
           "LTM",
+          "9/30/26",
           "9/30/25",
           "9/30/24",
-          "9/30/23",
-          "9/30/22"
+          "9/30/23"
         ],
         "data": [
           [
-            -121897000,
+            -8428000,
+            -8428000,
             -116230000,
             -6176000,
-            -39111000,
-            152611000
+            -39111000
           ],
           [
-            19726000,
+            18115000,
+            18115000,
             24440000,
             22187000,
-            26789000,
-            16296000
+            26789000
           ],
           [
-            12729000,
+            12209000,
+            12209000,
             10499000,
             8443000,
-            8962000,
-            10013000
+            8962000
           ],
           [
-            155887000,
+            23831000,
+            23831000,
             173044000,
             10385000,
-            -126400000,
-            -171473000
+            -126400000
           ],
           [
-            66445000,
+            45727000,
+            45727000,
             91753000,
             34839000,
-            -129760000,
-            7447000
+            -129760000
           ],
           [
             null,
@@ -2552,32 +2484,32 @@
             null
           ],
           [
-            -9692000,
+            -8776000,
+            -8776000,
             -12019000,
             -25918000,
-            -21251000,
-            -11403000
+            -21251000
           ],
           [
             null,
+            0,
             713000,
             -5712000,
-            -28882000,
-            -459540000
+            -28882000
           ],
           [
-            48327000,
+            48336000,
+            48336000,
             null,
             44948000,
-            -1468000,
-            -5901000
+            -1468000
           ],
           [
-            38635000,
+            39560000,
+            39560000,
             -11604000,
             13318000,
-            -51601000,
-            -476844000
+            -51601000
           ],
           [
             null,
@@ -2587,18 +2519,25 @@
             null
           ],
           [
-            22253000,
+            16323000,
+            16323000,
             27524000,
             43392000,
-            30000000,
-            412492000
+            30000000
           ],
           [
-            -95989000,
+            -88243000,
+            -88243000,
             -42146000,
             -78381000,
-            -18338000,
-            -88033000
+            -18338000
+          ],
+          [
+            null,
+            null,
+            0,
+            0,
+            -1579000
           ],
           [
             null,
@@ -2608,32 +2547,18 @@
             0
           ],
           [
-            null,
-            0,
-            0,
-            -1579000,
-            -354000
-          ],
-          [
-            null,
-            null,
-            null,
-            0,
-            0
-          ],
-          [
-            -34372000,
+            -15631000,
+            -15631000,
             -27992000,
             -79123000,
-            203632000,
-            132298000
+            203632000
           ],
           [
-            -108108000,
+            -87551000,
+            -87551000,
             -42614000,
             -114112000,
-            213715000,
-            456403000
+            213715000
           ],
           [
             null,
@@ -2643,11 +2568,11 @@
             null
           ],
           [
-            14000,
+            21000,
+            21000,
             -52000,
             -18000,
-            9000,
-            -8000
+            9000
           ],
           [
             null,
@@ -2657,11 +2582,11 @@
             null
           ],
           [
-            56753000,
+            36951000,
+            36951000,
             79734000,
             8921000,
-            -151011000,
-            -3956000
+            -151011000
           ]
         ]
       }
@@ -2679,59 +2604,59 @@
           "ROA %"
         ],
         "periods": [
+          "9/30/26",
           "6/30/26",
           "3/31/26",
-          "12/31/25",
-          "9/30/25"
+          "12/31/25"
         ],
         "data": [
           [
+            1.1909274896317217,
             1.2194911794564247,
             1.1586778663284205,
-            1.1336906997774068,
-            1.1392643070762367
+            1.1336906997774068
           ],
           [
+            0.28918604568444867,
             0.3424459080120088,
             0.28667000906242635,
-            0.2619991652754591,
-            0.2842089922952149
+            0.2619991652754591
           ],
           [
+            1.1629432587972306,
             1.2170766751383495,
             1.3124041912722657,
-            1.439139005308242,
-            1.446175334177917
+            1.439139005308242
           ],
           [
+            4.606215950407598,
             7.537247202337996,
             2.733482103492481,
-            -0.048349673245550645,
-            -26.99120910167668
+            -0.048349673245550645
           ],
           [
+            107357000,
             121509000,
             100329000,
-            92253000,
-            87917000
+            92253000
           ],
           [
+            279740000,
             269254000,
             277062000,
-            356916000,
-            347272000
+            356916000
           ],
           [
+            0.1736004946425053,
             4.080740846911914,
             -4.788487734626991,
-            -2.778808834817455,
-            -39.640923239972906
+            -2.778808834817455
           ],
           [
+            0.03946003840982995,
             0.8951611604503337,
             -0.9376980642760369,
-            -0.5347304330338722,
-            -8.046444535465604
+            -0.5347304330338722
           ]
         ]
       },
@@ -2748,90 +2673,71 @@
         ],
         "periods": [
           "LTM",
+          "9/30/26",
           "9/30/25",
           "9/30/24",
-          "9/30/23",
-          "9/30/22"
+          "9/30/23"
         ],
         "data": [
           [
-            1.2194911794564247,
+            1.1909274896317217,
+            1.1909274896317217,
             1.1392643070762367,
             1.279153687806371,
-            1.3183312380129486,
-            1.2539123241251324
+            1.3183312380129486
           ],
           [
-            0.3424459080120088,
+            0.28918604568444867,
+            0.28918604568444867,
             0.2842089922952149,
             0.3069313284593702,
-            0.40702981234798963,
-            0.42895882963169407
+            0.40702981234798963
           ],
           [
-            1.2170766751383495,
+            1.1629432587972306,
+            1.1629432587972306,
             1.446175334177917,
             1.082033919125381,
-            1.1054994469640986,
-            0.995340285067558
+            1.1054994469640986
           ],
           [
-            -3.9857197993052877,
+            4.019503281078086,
+            4.019503281078086,
             -3.2584998189425605,
             4.90824368311492,
-            2.3165712101884512,
-            13.418503434734317
+            2.3165712101884512
           ],
           [
-            121509000,
+            107357000,
+            107357000,
             87917000,
             169647000,
-            212948000,
-            114793000
+            212948000
           ],
           [
-            269254000,
+            279740000,
+            279740000,
             347272000,
             395471000,
-            364453000,
-            381857000
+            364453000
           ],
           [
-            -42.61372971952554,
+            -2.8632191171174846,
+            -2.8632191171174846,
             -40.789182777510675,
             -1.5805380892789052,
-            -9.44532189587469,
-            34.30408854582278
+            -9.44532189587469
           ],
           [
-            -9.347850593284873,
+            -0.6508203595265104,
+            -0.6508203595265104,
             -8.279522020194825,
             -0.3884303602100392,
-            -2.3154125810536486,
-            10.19154176361067
+            -2.3154125810536486
           ]
         ]
       }
     }
   },
-  "last_updated": "2026-05-11T15:51:21+00:00",
-  "ownership": {
-    "inst_pct": 0.74728996,
-    "insider_pct": 0.29638,
-    "inst_count": 135,
-    "analyst_count": 4,
-    "rec_mean": 2.0,
-    "rec_key": "buy",
-    "target_mean": 13.0,
-    "short_pct_float": 0.1354,
-    "shares_short": 1544856,
-    "short_days_to_cover": 14.4,
-    "short_as_of": "2026-06-29",
-    "as_of": "2026-07-13"
-  },
-  "screen": {
-    "qualifies": null,
-    "reason": "share count for ONEW predates its balance sheet (2019-12-31 < 2026-03-31)",
-    "checked_at": "2026-07-15T16:49:40+00:00"
-  }
+  "last_updated": "2026-12-16T11:39:49+00:00"
 }

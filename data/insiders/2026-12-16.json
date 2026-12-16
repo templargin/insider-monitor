@@ -1,0 +1,218 @@
+{
+  "url_date": "2026-12-16",
+  "weekday": "Wednesday",
+  "filing_dates": [
+    "2026-12-15"
+  ],
+  "generated_at": "2026-12-16T11:33:38+00:00",
+  "tickers": [
+    {
+      "ticker": "PROK",
+      "name": "PROKIDNEY CORP.",
+      "total_value": 38749997.58,
+      "ev_basic": 242257447.700552,
+      "mc_basic": 323548447.700552,
+      "insiders": [
+        {
+          "reporter_name": "Legorreta Pablo G.",
+          "relationship": "Director, 10% Owner",
+          "total_value": 28749997.9,
+          "shares": 24364405.0,
+          "txn_count": 1
+        },
+        {
+          "reporter_name": "Control Empresarial de Capitales S.A. de C.V.",
+          "relationship": "10% Owner, Other (Add'l Rep. Persons-see Ex.99-1)",
+          "total_value": 9999999.68,
+          "shares": 8474576.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "SEVN",
+      "name": "Seven Hills Realty Trust",
+      "total_value": 504785.70399999997,
+      "ev_basic": 537783598.0770645,
+      "mc_basic": 152019598.0770645,
+      "insiders": [
+        {
+          "reporter_name": "PORTNOY ADAM D.",
+          "relationship": "Director, 10% Owner",
+          "total_value": 504785.70399999997,
+          "shares": 75000.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "CHMG",
+      "name": "CHEMUNG FINANCIAL CORP",
+      "total_value": 487108.0056,
+      "ev_basic": 398856340.739151,
+      "mc_basic": 338417340.739151,
+      "insiders": [
+        {
+          "reporter_name": "STREETER JEFFREY B",
+          "relationship": "Director",
+          "total_value": 487108.0056,
+          "shares": 6862.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "ONEW",
+      "name": "OneWater Marine Inc.",
+      "total_value": 206598.0,
+      "ev_basic": 409598840.02365303,
+      "mc_basic": 128930840.02365303,
+      "insiders": [
+        {
+          "reporter_name": "Singleton Philip Austin Jr.",
+          "relationship": "Director, Officer (Executive Chairman), Other (See Remarks)",
+          "total_value": 206598.0,
+          "shares": 24595.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "EQBK",
+      "name": "EQUITY BANCSHARES INC",
+      "total_value": 200196.0,
+      "ev_basic": 1364061713.0485687,
+      "mc_basic": 873869713.0485687,
+      "insiders": [
+        {
+          "reporter_name": "Schlehuber Lisa Ann",
+          "relationship": "Director",
+          "total_value": 200196.0,
+          "shares": 4550.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "PRPO",
+      "name": "Precipio, Inc.",
+      "total_value": 179609.0,
+      "ev_basic": 37748673.07641983,
+      "mc_basic": 40179673.07641983,
+      "insiders": [
+        {
+          "reporter_name": "Cohen David Seth",
+          "relationship": "Director",
+          "total_value": 179609.0,
+          "shares": 8086.0,
+          "txn_count": 5
+        }
+      ]
+    },
+    {
+      "ticker": "COFS",
+      "name": "CHOICEONE FINANCIAL SERVICES INC",
+      "total_value": 160653.7,
+      "ev_basic": 424315847.40747833,
+      "mc_basic": 470552847.40747833,
+      "insiders": [
+        {
+          "reporter_name": "Burrough Eric E",
+          "relationship": "Director",
+          "total_value": 160653.7,
+          "shares": 5000.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "AOMC",
+      "name": "ODYSSEY MARINE EXPLORATION INC",
+      "total_value": 124773.2,
+      "ev_basic": 34889759.260894775,
+      "mc_basic": 21022471.260894775,
+      "insiders": [
+        {
+          "reporter_name": "Justh Mark B",
+          "relationship": "Director, Officer (CEO)",
+          "total_value": 124773.2,
+          "shares": 17000.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "BHR",
+      "name": "Braemar Hotels & Resorts Inc.",
+      "total_value": 103680.0,
+      "ev_basic": 473981910.43744254,
+      "mc_basic": 109886910.43744254,
+      "insiders": [
+        {
+          "reporter_name": "Haggerty Stephen G",
+          "relationship": "Director",
+          "total_value": 103680.0,
+          "shares": 51000.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "NTB",
+      "name": "Bank of N.T. Butterfield & Son Ltd",
+      "total_value": 102000.0,
+      "ev_basic": 318837813.5881653,
+      "mc_basic": 2027773813.5881653,
+      "insiders": [
+        {
+          "reporter_name": "Lynch Mark T",
+          "relationship": "Director",
+          "total_value": 102000.0,
+          "shares": 2000.0,
+          "txn_count": 1
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "MXF",
+      "name": "MEXICO FUND INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "JOF",
+      "name": "JAPAN SMALLER CAPITALIZATION FUND INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "NMM",
+      "name": "Navios Maritime Partners L.P.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "YSG",
+      "name": "Yatsen Holding Ltd",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "BBCI",
+      "name": "Bradbury Capital Inc.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    }
+  ],
+  "unresolved": [
+    {
+      "ticker": "NASDAQ:SVC",
+      "name": "Service Properties Trust",
+      "cik": "945394",
+      "reason": "no share price for NASDAQ:SVC",
+      "transient": true
+    }
+  ]
+}

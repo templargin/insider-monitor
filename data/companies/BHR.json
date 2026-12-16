@@ -4,20 +4,76 @@
   "name": "Braemar Hotels & Resorts Inc.",
   "description": "Braemar Hotels & Resorts Inc. is a real estate investment trust focused on the high-growth luxury hotel and resort sector. The Company targets high-performance luxury urban and resort properties, specializing in assets that generate revenue per available room at least twice the U.S. national average. Its industry-leading portfolio features luxury properties across the United States and the U.S. territories in the Caribbean. Braemar leverages deep industry expertise and disciplined asset management to drive outsized performance. Braemar Hotels & Resorts Inc. was established in 2013 and was incorporated in Maryland.",
   "ownership": {
-    "inst_pct": 0.58052,
-    "insider_pct": 0.1898,
-    "inst_count": 166,
+    "inst_pct": 0.57658,
+    "insider_pct": 0.19114,
+    "inst_count": 167,
     "analyst_count": 1,
-    "rec_mean": 3.0,
-    "rec_key": "hold",
+    "rec_mean": null,
+    "rec_key": null,
     "target_mean": 2.0,
-    "short_pct_float": 0.0359,
-    "shares_short": 2368675,
-    "short_days_to_cover": 3.54,
-    "short_as_of": "2026-11-13",
-    "as_of": "2026-12-02"
+    "short_pct_float": 0.0341,
+    "shares_short": 2248148,
+    "short_days_to_cover": 4.11,
+    "short_as_of": "2026-11-30",
+    "as_of": "2026-12-16"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-15",
+      "reporter_name": "Haggerty Stephen G",
+      "relationship": "Director",
+      "transaction_date": "2026-12-15",
+      "code": "P",
+      "shares": 50000.0,
+      "price": 1.72,
+      "total_value": 86000.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001104659-26-137336"
+    },
+    {
+      "date_filed": "2026-12-15",
+      "reporter_name": "Haggerty Stephen G",
+      "relationship": "Director",
+      "transaction_date": "2026-12-15",
+      "code": "P",
+      "shares": 1000.0,
+      "price": 17.68,
+      "total_value": 17680.0,
+      "security_title": "Series D Redeemable Preferred Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001104659-26-137336"
+    },
+    {
+      "date_filed": "2026-12-03",
+      "reporter_name": "Hirsch Daniel J.",
+      "relationship": "Director",
+      "transaction_date": "2026-12-03",
+      "code": "P",
+      "shares": 35000.0,
+      "price": 1.87,
+      "total_value": 65450.00000000001,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001104659-26-134466"
+    },
+    {
+      "date_filed": "2026-12-03",
+      "reporter_name": "Hirsch Daniel J.",
+      "relationship": "Director",
+      "transaction_date": "2026-12-02",
+      "code": "P",
+      "shares": 15000.0,
+      "price": 1.8,
+      "total_value": 27000.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001104659-26-134466"
+    },
     {
       "date_filed": "2026-12-01",
       "reporter_name": "Coe Justin",
@@ -773,24 +829,10 @@
       "table": "derivative",
       "ownership": "D",
       "accession": "0001104659-24-131703"
-    },
-    {
-      "date_filed": "2024-12-05",
-      "reporter_name": "Vaziri Abteen",
-      "relationship": "Director",
-      "transaction_date": "2024-11-13",
-      "code": "S",
-      "shares": -1782.0,
-      "price": 3.76,
-      "total_value": -6700.32,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001104659-24-125896"
     }
   ],
   "valuation": {
-    "share_price": 1.7200000286102295,
+    "share_price": 1.600000023841858,
     "shares_basic": 68679318,
     "shares_basic_as_of": "2026-11-03",
     "options": 0,
@@ -803,8 +845,8 @@
       "concept": null
     },
     "ttm_revenue": 647149000.0,
-    "mc_basic": 118128428.92493105,
-    "ev_basic": 482223428.92493105
+    "mc_basic": 109886910.43744254,
+    "ev_basic": 473981910.43744254
   },
   "financials": {
     "income_statement": {
@@ -1997,5 +2039,5 @@
       }
     }
   },
-  "last_updated": "2026-12-02T11:32:30+00:00"
+  "last_updated": "2026-12-16T11:38:49+00:00"
 }
