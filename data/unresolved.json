@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:33:44+00:00",
+  "generated_at": "2026-12-17T16:47:50+00:00",
   "entries": [
     {
       "url_date": "2026-08-13",
@@ -5280,58 +5280,7 @@
       "abandoned": false,
       "last_tried_date": "2026-12-17",
       "last_reason": "no share price for NASDAQ:SVC",
-      "last_tried": "2026-12-17T11:30:42+00:00"
-    },
-    {
-      "url_date": "2026-12-17",
-      "cik": "1801169",
-      "ticker": "OPEN",
-      "name": "Opendoor Technologies Inc.",
-      "reason": "cannot confirm EV < $1,000M for OPEN: EV=$987.2M with $2,022.0M of unexplained_liabilities (up to $3,009.2M)",
-      "transient": false,
-      "bucket_data": {
-        "ticker": "OPEN",
-        "name": "Opendoor Technologies Inc.",
-        "by_reporter": {
-          "1962729": {
-            "reporter_cik": "1962729",
-            "reporter_name": "Nejatian Kasra",
-            "relationship": "Director, Officer (Chief Executive Officer)",
-            "total_value": 203219.224,
-            "shares": 229886.0,
-            "txn_count": 1
-          }
-        },
-        "filings": [
-          {
-            "form_meta": {
-              "reporter_name": "Nejatian Kasra",
-              "reporter_cik": "1962729",
-              "relationship": "Director, Officer (Chief Executive Officer)",
-              "issuer_cik": "1801169",
-              "issuer_ticker": "OPEN",
-              "issuer_name": "Opendoor Technologies Inc."
-            },
-            "purchase_txns": [
-              {
-                "table": "nonDerivative",
-                "security_title": "Common Stock",
-                "transaction_date": "2026-12-15",
-                "code": "P",
-                "shares": 229886.0,
-                "price": 0.884,
-                "total_value": 203219.224,
-                "ownership": "I",
-                "ad_code": "A"
-              }
-            ],
-            "value": 203219.224
-          }
-        ]
-      },
-      "first_seen": "2026-12-17T11:33:44+00:00",
-      "attempts": 0,
-      "abandoned": false
+      "last_tried": "2026-12-17T16:47:50+00:00"
     }
   ]
 }

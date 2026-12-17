@@ -4,14 +4,14 @@
   "filing_dates": [
     "2026-12-16"
   ],
-  "generated_at": "2026-12-17T11:33:44+00:00",
+  "generated_at": "2026-12-17T16:50:58+00:00",
   "tickers": [
     {
       "ticker": "SIF",
       "name": "SIFCO INDUSTRIES INC",
       "total_value": 4212742.3,
-      "ev_basic": 113260075.39300537,
-      "mc_basic": 113351075.39300537,
+      "ev_basic": 130265239.16064453,
+      "mc_basic": 130356239.16064453,
       "insiders": [
         {
           "reporter_name": "Topline Capital Partners, LP",
@@ -33,8 +33,8 @@
       "ticker": "LOBO",
       "name": "LOBO TECHNOLOGIES LTD.",
       "total_value": 2200000.0,
-      "ev_basic": 12474340.742288351,
-      "mc_basic": 10318749.742288351,
+      "ev_basic": 12461772.390102983,
+      "mc_basic": 10306181.390102983,
       "insiders": [
         {
           "reporter_name": "Xu Huajian",
@@ -49,8 +49,8 @@
       "ticker": "NXGL",
       "name": "NEXGEL, INC.",
       "total_value": 1114811.5,
-      "ev_basic": 6878760.728481293,
-      "mc_basic": 1458760.7284812927,
+      "ev_basic": 6561918.621353149,
+      "mc_basic": 1141918.6213531494,
       "insiders": [
         {
           "reporter_name": "Kieser Brian Joseph",
@@ -65,8 +65,8 @@
       "ticker": "OXM",
       "name": "OXFORD INDUSTRIES INC",
       "total_value": 267471.0,
-      "ev_basic": 423211385.4907799,
-      "mc_basic": 344150385.4907799,
+      "ev_basic": 441955959.2407799,
+      "mc_basic": 362894959.2407799,
       "insiders": [
         {
           "reporter_name": "Ruperto Frank A",
@@ -81,8 +81,8 @@
       "ticker": "INFU",
       "name": "InfuSystem Holdings, Inc",
       "total_value": 210481.95,
-      "ev_basic": 298259880.8020477,
-      "mc_basic": 287680880.8020477,
+      "ev_basic": 306673947.29048157,
+      "mc_basic": 296094947.29048157,
       "insiders": [
         {
           "reporter_name": "HUSS BEVERLY A",
@@ -97,8 +97,8 @@
       "ticker": "KLXE",
       "name": "KLX Energy Services Holdings, Inc.",
       "total_value": 166000.0,
-      "ev_basic": 96731085.3420499,
-      "mc_basic": 85631085.3420499,
+      "ev_basic": 101424934.9536429,
+      "mc_basic": 90324934.9536429,
       "insiders": [
         {
           "reporter_name": "Edmonds Franklin S. Jr.",
@@ -129,8 +129,8 @@
       "ticker": "LFMD",
       "name": "LifeMD, Inc.",
       "total_value": 113520.0,
-      "ev_basic": 58795736.71573675,
-      "mc_basic": 80717505.71573675,
+      "ev_basic": 58554067.76121044,
+      "mc_basic": 80475836.76121044,
       "insiders": [
         {
           "reporter_name": "Schreiber Justin",
@@ -192,13 +192,5 @@
       "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
     }
   ],
-  "unresolved": [
-    {
-      "ticker": "OPEN",
-      "name": "Opendoor Technologies Inc.",
-      "cik": "1801169",
-      "reason": "cannot confirm EV < $1,000M for OPEN: EV=$987.2M with $2,022.0M of unexplained_liabilities (up to $3,009.2M)",
-      "transient": false
-    }
-  ]
+  "unresolved": []
 }
