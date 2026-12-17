@@ -5,7 +5,7 @@
   "description": "Precipio, Inc., a healthcare biotechnology company, provides cancer diagnostic products, reagents, and services in the United States. It provides diagnostic blood cancer testing services. The company offers HemeScreen, a suite of robust genetic diagnostic panels; and IV-Cell, a proprietary cell culture media that enables simultaneous culturing of four hematopoietic cell lineages. It offers biomarker testing and clinical project services to bio-pharma customers. Precipio, Inc. is based in New Haven, Connecticut.",
   "ownership": {
     "inst_pct": 0.24393,
-    "insider_pct": 0.1265,
+    "insider_pct": 0.13101,
     "inst_count": 26,
     "analyst_count": null,
     "rec_mean": null,
@@ -15,9 +15,37 @@
     "shares_short": 48900,
     "short_days_to_cover": 2.07,
     "short_as_of": "2026-11-30",
-    "as_of": "2026-12-16"
+    "as_of": "2026-12-17"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-16",
+      "reporter_name": "Cohen David Seth",
+      "relationship": "Director",
+      "transaction_date": "2026-12-15",
+      "code": "P",
+      "shares": 2380.0,
+      "price": 24.0,
+      "total_value": 57120.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001104659-26-137954"
+    },
+    {
+      "date_filed": "2026-12-16",
+      "reporter_name": "Cohen David Seth",
+      "relationship": "Director",
+      "transaction_date": "2026-12-15",
+      "code": "P",
+      "shares": 2500.0,
+      "price": 23.51,
+      "total_value": 58775.00000000001,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001104659-26-137954"
+    },
     {
       "date_filed": "2026-12-15",
       "reporter_name": "Cohen David Seth",
@@ -1126,7 +1154,7 @@
     }
   ],
   "valuation": {
-    "share_price": 24.299999237060547,
+    "share_price": 23.780000686645508,
     "shares_basic": 1792935,
     "shares_basic_as_of": "2026-11-06",
     "options": 791233,
@@ -1135,8 +1163,8 @@
     "debt": 1145000,
     "debt_flag": null,
     "ttm_revenue": 27762000.0,
-    "mc_basic": 43568319.13209915,
-    "ev_basic": 41137319.13209915
+    "mc_basic": 42635995.53111076,
+    "ev_basic": 40204995.53111076
   },
   "financials": {
     "income_statement": {
@@ -2316,5 +2344,5 @@
       }
     }
   },
-  "last_updated": "2026-12-16T20:07:52+00:00"
+  "last_updated": "2026-12-17T11:35:05+00:00"
 }

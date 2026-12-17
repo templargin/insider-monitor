@@ -3,7 +3,763 @@
   "cik": "1337013",
   "name": "InfuSystem Holdings, Inc",
   "description": "InfuSystem Holdings, Inc., through its subsidiaries, provides infusion pumps and related products and services in the United States and Canada. It operates through two segments: Patient Services and Device Solutions. The company supplies electronic ambulatory infusion pumps and associated disposable supply kits to oncology, infusion, and hospital outpatient chemotherapy clinics for the treatment of various cancers, including colorectal cancer, pain management, and other disease states. It also sells and rents new and pre-owned pole-mounted and ambulatory infusion pumps, and other durable medical equipment; sells treatment-related consumables; and provides biomedical recertification, maintenance, and repair services for oncology practices, as well as other healthcare site settings comprising hospitals, home care and home infusion providers, skilled nursing and acute care facilities, pain centers, and others. In addition, the company offers local and field-based customer support, as well as operates pump service and repair centers. The company was incorporated in 2005 and is headquartered in Rochester Hills, Michigan.",
+  "ownership": {
+    "inst_pct": 0.87733,
+    "insider_pct": 0.07324,
+    "inst_count": 187,
+    "analyst_count": 3,
+    "rec_mean": null,
+    "rec_key": null,
+    "target_mean": 18.5,
+    "short_pct_float": 0.0255,
+    "shares_short": 488601,
+    "short_days_to_cover": 2.8,
+    "short_as_of": "2026-11-30",
+    "as_of": "2026-12-17"
+  },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-16",
+      "reporter_name": "HUSS BEVERLY A",
+      "relationship": "Director",
+      "transaction_date": "2026-12-14",
+      "code": "P",
+      "shares": 14700.0,
+      "price": 14.3185,
+      "total_value": 210481.95,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-079857"
+    },
+    {
+      "date_filed": "2026-12-08",
+      "reporter_name": "Funke Jerod",
+      "relationship": "Officer (EVP-Chief HR Officer)",
+      "transaction_date": "2026-12-08",
+      "code": "S",
+      "shares": -6460.0,
+      "price": 15.0,
+      "total_value": -96900.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-077985"
+    },
+    {
+      "date_filed": "2026-12-08",
+      "reporter_name": "Funke Jerod",
+      "relationship": "Officer (EVP-Chief HR Officer)",
+      "transaction_date": "2026-12-07",
+      "code": "S",
+      "shares": -3193.0,
+      "price": 15.3,
+      "total_value": -48852.9,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-077985"
+    },
+    {
+      "date_filed": "2026-12-08",
+      "reporter_name": "Funke Jerod",
+      "relationship": "Officer (EVP-Chief HR Officer)",
+      "transaction_date": "2026-12-04",
+      "code": "S",
+      "shares": -1220.0,
+      "price": 15.3,
+      "total_value": -18666.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-077985"
+    },
+    {
+      "date_filed": "2026-11-19",
+      "reporter_name": "Lachance Carrie",
+      "relationship": "Director, Officer (President and CEO)",
+      "transaction_date": "2026-11-17",
+      "code": "A",
+      "shares": 50000.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-075146"
+    },
+    {
+      "date_filed": "2026-11-19",
+      "reporter_name": "Lachance Carrie",
+      "relationship": "Director, Officer (President and CEO)",
+      "transaction_date": "2026-11-17",
+      "code": "F",
+      "shares": -19675.0,
+      "price": 14.79,
+      "total_value": -290993.25,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-075146"
+    },
+    {
+      "date_filed": "2026-10-13",
+      "reporter_name": "Funke Jerod",
+      "relationship": "Officer (EVP-Chief HR Officer)",
+      "transaction_date": "2026-10-09",
+      "code": "M",
+      "shares": 7157.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-065786"
+    },
+    {
+      "date_filed": "2026-10-13",
+      "reporter_name": "Funke Jerod",
+      "relationship": "Officer (EVP-Chief HR Officer)",
+      "transaction_date": "2026-10-09",
+      "code": "F",
+      "shares": -2101.0,
+      "price": 13.56,
+      "total_value": -28489.56,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-065786"
+    },
+    {
+      "date_filed": "2026-10-13",
+      "reporter_name": "Funke Jerod",
+      "relationship": "Officer (EVP-Chief HR Officer)",
+      "transaction_date": "2026-10-09",
+      "code": "M",
+      "shares": -7157.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Units",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-065786"
+    },
+    {
+      "date_filed": "2026-09-11",
+      "reporter_name": "Shuda Scott",
+      "relationship": "Director",
+      "transaction_date": "2026-09-10",
+      "code": "J",
+      "shares": -20000.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001628280-26-061606"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Steele Barry G",
+      "relationship": "Officer (Executive VP and CFO)",
+      "transaction_date": "2026-05-18",
+      "code": "M",
+      "shares": 8715.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036711"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Steele Barry G",
+      "relationship": "Officer (Executive VP and CFO)",
+      "transaction_date": "2026-05-18",
+      "code": "F",
+      "shares": -3800.0,
+      "price": 8.9,
+      "total_value": -33820.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036711"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Steele Barry G",
+      "relationship": "Officer (Executive VP and CFO)",
+      "transaction_date": "2026-05-18",
+      "code": "M",
+      "shares": -8715.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Units",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036711"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Lachance Carrie",
+      "relationship": "Director, Officer (President and CEO)",
+      "transaction_date": "2026-05-18",
+      "code": "M",
+      "shares": 8932.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036709"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Lachance Carrie",
+      "relationship": "Director, Officer (President and CEO)",
+      "transaction_date": "2026-05-18",
+      "code": "F",
+      "shares": -3515.0,
+      "price": 8.9,
+      "total_value": -31283.5,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036709"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Lachance Carrie",
+      "relationship": "Director, Officer (President and CEO)",
+      "transaction_date": "2026-05-18",
+      "code": "M",
+      "shares": -8932.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Units",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036709"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Chupa Addam",
+      "relationship": "Officer (Executive VP and CIO)",
+      "transaction_date": "2026-05-18",
+      "code": "M",
+      "shares": 5447.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036708"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Chupa Addam",
+      "relationship": "Officer (Executive VP and CIO)",
+      "transaction_date": "2026-05-18",
+      "code": "F",
+      "shares": -1994.0,
+      "price": 8.9,
+      "total_value": -17746.600000000002,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036708"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Chupa Addam",
+      "relationship": "Officer (Executive VP and CIO)",
+      "transaction_date": "2026-05-18",
+      "code": "M",
+      "shares": -5447.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Units",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036708"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Steele Barry G",
+      "relationship": "Officer (Executive VP and CFO)",
+      "transaction_date": "2026-05-17",
+      "code": "A",
+      "shares": 21323.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036711"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Steele Barry G",
+      "relationship": "Officer (Executive VP and CFO)",
+      "transaction_date": "2026-05-17",
+      "code": "F",
+      "shares": -9297.0,
+      "price": 8.77,
+      "total_value": -81534.69,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036711"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Funke Jerod",
+      "relationship": "Officer (EVP-Chief HR Officer)",
+      "transaction_date": "2026-05-17",
+      "code": "A",
+      "shares": 14570.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036710"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Funke Jerod",
+      "relationship": "Officer (EVP-Chief HR Officer)",
+      "transaction_date": "2026-05-17",
+      "code": "F",
+      "shares": -6462.0,
+      "price": 8.77,
+      "total_value": -56671.74,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036710"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Lachance Carrie",
+      "relationship": "Director, Officer (President and CEO)",
+      "transaction_date": "2026-05-17",
+      "code": "A",
+      "shares": 21855.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036709"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Lachance Carrie",
+      "relationship": "Director, Officer (President and CEO)",
+      "transaction_date": "2026-05-17",
+      "code": "F",
+      "shares": -5322.0,
+      "price": 8.77,
+      "total_value": -46673.939999999995,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036709"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Chupa Addam",
+      "relationship": "Officer (Executive VP and CIO)",
+      "transaction_date": "2026-05-17",
+      "code": "A",
+      "shares": 12184.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036708"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Chupa Addam",
+      "relationship": "Officer (Executive VP and CIO)",
+      "transaction_date": "2026-05-17",
+      "code": "F",
+      "shares": -4460.0,
+      "price": 8.77,
+      "total_value": -39114.2,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036708"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Steele Barry G",
+      "relationship": "Officer (Executive VP and CFO)",
+      "transaction_date": "2026-05-16",
+      "code": "M",
+      "shares": 7511.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036711"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Steele Barry G",
+      "relationship": "Officer (Executive VP and CFO)",
+      "transaction_date": "2026-05-16",
+      "code": "F",
+      "shares": -3275.0,
+      "price": 8.77,
+      "total_value": -28721.75,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036711"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Steele Barry G",
+      "relationship": "Officer (Executive VP and CFO)",
+      "transaction_date": "2026-05-16",
+      "code": "M",
+      "shares": -7511.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Units",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036711"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Funke Jerod",
+      "relationship": "Officer (EVP-Chief HR Officer)",
+      "transaction_date": "2026-05-16",
+      "code": "M",
+      "shares": 5183.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036710"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Funke Jerod",
+      "relationship": "Officer (EVP-Chief HR Officer)",
+      "transaction_date": "2026-05-16",
+      "code": "F",
+      "shares": -2299.0,
+      "price": 8.77,
+      "total_value": -20162.23,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036710"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Funke Jerod",
+      "relationship": "Officer (EVP-Chief HR Officer)",
+      "transaction_date": "2026-05-16",
+      "code": "M",
+      "shares": -5183.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Units",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036710"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Lachance Carrie",
+      "relationship": "Director, Officer (President and CEO)",
+      "transaction_date": "2026-05-16",
+      "code": "M",
+      "shares": 10418.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036709"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Lachance Carrie",
+      "relationship": "Director, Officer (President and CEO)",
+      "transaction_date": "2026-05-16",
+      "code": "F",
+      "shares": -4100.0,
+      "price": 8.77,
+      "total_value": -35957.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036709"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Lachance Carrie",
+      "relationship": "Director, Officer (President and CEO)",
+      "transaction_date": "2026-05-16",
+      "code": "M",
+      "shares": -10418.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Units",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036709"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Chupa Addam",
+      "relationship": "Officer (Executive VP and CIO)",
+      "transaction_date": "2026-05-16",
+      "code": "M",
+      "shares": 4375.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036708"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Chupa Addam",
+      "relationship": "Officer (Executive VP and CIO)",
+      "transaction_date": "2026-05-16",
+      "code": "F",
+      "shares": -1602.0,
+      "price": 8.77,
+      "total_value": -14049.539999999999,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036708"
+    },
+    {
+      "date_filed": "2026-05-19",
+      "reporter_name": "Chupa Addam",
+      "relationship": "Officer (Executive VP and CIO)",
+      "transaction_date": "2026-05-16",
+      "code": "M",
+      "shares": -4375.0,
+      "price": 0.0,
+      "total_value": -0.0,
+      "security_title": "Restricted Stock Units",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-036708"
+    },
+    {
+      "date_filed": "2026-05-14",
+      "reporter_name": "Hundzinski Ronald T",
+      "relationship": "Director",
+      "transaction_date": "2026-05-12",
+      "code": "A",
+      "shares": 24890.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-035270"
+    },
+    {
+      "date_filed": "2026-05-14",
+      "reporter_name": "Shuda Scott",
+      "relationship": "Director",
+      "transaction_date": "2026-05-12",
+      "code": "A",
+      "shares": 24890.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-035269"
+    },
+    {
+      "date_filed": "2026-05-14",
+      "reporter_name": "SVIOKLA JOHN J",
+      "relationship": "Director",
+      "transaction_date": "2026-05-12",
+      "code": "A",
+      "shares": 24890.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-035263"
+    },
+    {
+      "date_filed": "2026-05-14",
+      "reporter_name": "Chupa Addam",
+      "relationship": "Officer (Executive VP and CIO)",
+      "transaction_date": "2026-05-12",
+      "code": "A",
+      "shares": 20777.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-035261"
+    },
+    {
+      "date_filed": "2026-05-14",
+      "reporter_name": "Chupa Addam",
+      "relationship": "Officer (Executive VP and CIO)",
+      "transaction_date": "2026-05-12",
+      "code": "A",
+      "shares": 9973.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Restricted Stock Units",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-035261"
+    },
+    {
+      "date_filed": "2026-05-14",
+      "reporter_name": "HUSS BEVERLY A",
+      "relationship": "Director",
+      "transaction_date": "2026-05-12",
+      "code": "A",
+      "shares": 24890.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-035260"
+    },
+    {
+      "date_filed": "2026-05-14",
+      "reporter_name": "GENDRON PAUL ANDREW",
+      "relationship": "Director",
+      "transaction_date": "2026-05-12",
+      "code": "A",
+      "shares": 24890.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-035259"
+    },
+    {
+      "date_filed": "2026-05-14",
+      "reporter_name": "Steele Barry G",
+      "relationship": "Officer (Executive VP and CFO)",
+      "transaction_date": "2026-05-12",
+      "code": "A",
+      "shares": 35668.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-035258"
+    },
+    {
+      "date_filed": "2026-05-14",
+      "reporter_name": "Steele Barry G",
+      "relationship": "Officer (Executive VP and CFO)",
+      "transaction_date": "2026-05-12",
+      "code": "A",
+      "shares": 17121.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Restricted Stock Units",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-035258"
+    },
+    {
+      "date_filed": "2026-05-14",
+      "reporter_name": "Lachance Carrie",
+      "relationship": "Director, Officer (President and CEO)",
+      "transaction_date": "2026-05-12",
+      "code": "A",
+      "shares": 62117.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-035257"
+    },
+    {
+      "date_filed": "2026-05-14",
+      "reporter_name": "Lachance Carrie",
+      "relationship": "Director, Officer (President and CEO)",
+      "transaction_date": "2026-05-12",
+      "code": "A",
+      "shares": 29816.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Restricted Stock Units",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-035257"
+    },
+    {
+      "date_filed": "2026-05-14",
+      "reporter_name": "Funke Jerod",
+      "relationship": "Officer (EVP-Chief HR Officer)",
+      "transaction_date": "2026-05-12",
+      "code": "A",
+      "shares": 23913.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-035256"
+    },
+    {
+      "date_filed": "2026-05-14",
+      "reporter_name": "Funke Jerod",
+      "relationship": "Officer (EVP-Chief HR Officer)",
+      "transaction_date": "2026-05-12",
+      "code": "A",
+      "shares": 11478.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Restricted Stock Units",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-035256"
+    },
+    {
+      "date_filed": "2026-05-14",
+      "reporter_name": "Eichenbaum Kenneth D.",
+      "relationship": "Director",
+      "transaction_date": "2026-05-12",
+      "code": "A",
+      "shares": 24890.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-035255"
+    },
     {
       "date_filed": "2026-05-12",
       "reporter_name": "Lachance Carrie",
@@ -661,762 +1417,20 @@
       "table": "derivative",
       "ownership": "D",
       "accession": "0001628280-25-012164"
-    },
-    {
-      "date_filed": "2024-12-06",
-      "reporter_name": "Shuda Scott",
-      "relationship": "Director",
-      "transaction_date": "2024-12-05",
-      "code": "J",
-      "shares": -42241.0,
-      "price": 0.0,
-      "total_value": -0.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "I",
-      "accession": "0001628280-24-050270"
-    },
-    {
-      "date_filed": "2024-11-27",
-      "reporter_name": "Dilorio Richard",
-      "relationship": "Director, Officer (Chief Executive Officer)",
-      "transaction_date": "2024-11-27",
-      "code": "S",
-      "shares": -5398.0,
-      "price": 8.8708,
-      "total_value": -47884.5784,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-049421"
-    },
-    {
-      "date_filed": "2024-11-27",
-      "reporter_name": "Dilorio Richard",
-      "relationship": "Director, Officer (Chief Executive Officer)",
-      "transaction_date": "2024-11-26",
-      "code": "S",
-      "shares": -14602.0,
-      "price": 8.9142,
-      "total_value": -130165.14839999999,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-049421"
-    },
-    {
-      "date_filed": "2024-11-27",
-      "reporter_name": "Dilorio Richard",
-      "relationship": "Director, Officer (Chief Executive Officer)",
-      "transaction_date": "2024-11-25",
-      "code": "S",
-      "shares": -20000.0,
-      "price": 9.3208,
-      "total_value": -186416.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-049421"
-    },
-    {
-      "date_filed": "2024-11-04",
-      "reporter_name": "Chupa Addam",
-      "relationship": "Officer (Executive VP and CIO)",
-      "transaction_date": "2024-10-31",
-      "code": "M",
-      "shares": 20000.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-045082"
-    },
-    {
-      "date_filed": "2024-11-04",
-      "reporter_name": "Chupa Addam",
-      "relationship": "Officer (Executive VP and CIO)",
-      "transaction_date": "2024-10-31",
-      "code": "F",
-      "shares": -8720.0,
-      "price": 6.19,
-      "total_value": -53976.8,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-045082"
-    },
-    {
-      "date_filed": "2024-11-04",
-      "reporter_name": "Chupa Addam",
-      "relationship": "Officer (Executive VP and CIO)",
-      "transaction_date": "2024-10-31",
-      "code": "M",
-      "shares": -20000.0,
-      "price": 0.0,
-      "total_value": -0.0,
-      "security_title": "Restricted Stock Units",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001628280-24-045082"
-    },
-    {
-      "date_filed": "2024-10-11",
-      "reporter_name": "Funke Jerod",
-      "relationship": "Officer (EVP-Chief HR Officer)",
-      "transaction_date": "2024-10-09",
-      "code": "M",
-      "shares": 12500.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-042756"
-    },
-    {
-      "date_filed": "2024-10-11",
-      "reporter_name": "Funke Jerod",
-      "relationship": "Officer (EVP-Chief HR Officer)",
-      "transaction_date": "2024-10-09",
-      "code": "F",
-      "shares": -3669.0,
-      "price": 6.77,
-      "total_value": -24839.129999999997,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-042756"
-    },
-    {
-      "date_filed": "2024-10-11",
-      "reporter_name": "Funke Jerod",
-      "relationship": "Officer (EVP-Chief HR Officer)",
-      "transaction_date": "2024-10-09",
-      "code": "M",
-      "shares": -12500.0,
-      "price": 0.0,
-      "total_value": -0.0,
-      "security_title": "Restricted Stock Units",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001628280-24-042756"
-    },
-    {
-      "date_filed": "2024-09-25",
-      "reporter_name": "Eichenbaum Kenneth D.",
-      "relationship": "Director",
-      "transaction_date": "2024-09-23",
-      "code": "P",
-      "shares": 4000.0,
-      "price": 5.89,
-      "total_value": 23560.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-041314"
-    },
-    {
-      "date_filed": "2024-06-28",
-      "reporter_name": "Dilorio Richard",
-      "relationship": "Director, Officer (Chief Executive Officer)",
-      "transaction_date": "2024-06-26",
-      "code": "M",
-      "shares": 50000.0,
-      "price": 2.69,
-      "total_value": 134500.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-030522"
-    },
-    {
-      "date_filed": "2024-06-28",
-      "reporter_name": "Dilorio Richard",
-      "relationship": "Director, Officer (Chief Executive Officer)",
-      "transaction_date": "2024-06-26",
-      "code": "F",
-      "shares": -34347.0,
-      "price": 6.83,
-      "total_value": -234590.01,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-030522"
-    },
-    {
-      "date_filed": "2024-06-28",
-      "reporter_name": "Dilorio Richard",
-      "relationship": "Director, Officer (Chief Executive Officer)",
-      "transaction_date": "2024-06-26",
-      "code": "M",
-      "shares": -50000.0,
-      "price": 0.0,
-      "total_value": -0.0,
-      "security_title": "Stock Option (right to buy)",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001628280-24-030522"
-    },
-    {
-      "date_filed": "2024-05-23",
-      "reporter_name": "BOYD RALPH F JR",
-      "relationship": "Director",
-      "transaction_date": "2024-05-23",
-      "code": "P",
-      "shares": 4000.0,
-      "price": 7.13,
-      "total_value": 28520.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-025026"
-    },
-    {
-      "date_filed": "2024-05-23",
-      "reporter_name": "HUSS BEVERLY A",
-      "relationship": "Director",
-      "transaction_date": "2024-05-22",
-      "code": "P",
-      "shares": 4300.0,
-      "price": 6.8571,
-      "total_value": 29485.53,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-025024"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Chupa Addam",
-      "relationship": "Officer (Executive VP and CIO)",
-      "transaction_date": "2024-05-21",
-      "code": "P",
-      "shares": 1000.0,
-      "price": 6.67,
-      "total_value": 6670.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024592"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Steele Barry G",
-      "relationship": "Officer (Executive VP and CFO)",
-      "transaction_date": "2024-05-20",
-      "code": "P",
-      "shares": 3000.0,
-      "price": 6.4661,
-      "total_value": 19398.3,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024607"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Funke Jerod",
-      "relationship": "Officer (EVP-Chief HR Officer)",
-      "transaction_date": "2024-05-20",
-      "code": "P",
-      "shares": 1000.0,
-      "price": 6.3875,
-      "total_value": 6387.5,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024598"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "GENDRON PAUL ANDREW",
-      "relationship": "Director",
-      "transaction_date": "2024-05-20",
-      "code": "P",
-      "shares": 5000.0,
-      "price": 6.54,
-      "total_value": 32700.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024587"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Steele Barry G",
-      "relationship": "Officer (Executive VP and CFO)",
-      "transaction_date": "2024-05-18",
-      "code": "M",
-      "shares": 7051.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024607"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Steele Barry G",
-      "relationship": "Officer (Executive VP and CFO)",
-      "transaction_date": "2024-05-18",
-      "code": "F",
-      "shares": -3286.0,
-      "price": 6.44,
-      "total_value": -21161.84,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024607"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Steele Barry G",
-      "relationship": "Officer (Executive VP and CFO)",
-      "transaction_date": "2024-05-18",
-      "code": "M",
-      "shares": -7051.0,
-      "price": 0.0,
-      "total_value": -0.0,
-      "security_title": "Restricted Stock Units",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024607"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Dilorio Richard",
-      "relationship": "Director, Officer (Chief Executive Officer)",
-      "transaction_date": "2024-05-18",
-      "code": "M",
-      "shares": 14103.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024605"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Dilorio Richard",
-      "relationship": "Director, Officer (Chief Executive Officer)",
-      "transaction_date": "2024-05-18",
-      "code": "F",
-      "shares": -6819.0,
-      "price": 6.44,
-      "total_value": -43914.36,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024605"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Dilorio Richard",
-      "relationship": "Director, Officer (Chief Executive Officer)",
-      "transaction_date": "2024-05-18",
-      "code": "M",
-      "shares": -14103.0,
-      "price": 0.0,
-      "total_value": -0.0,
-      "security_title": "Restricted Stock Units",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024605"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Lachance Carrie",
-      "relationship": "Director, Officer (President and COO)",
-      "transaction_date": "2024-05-18",
-      "code": "M",
-      "shares": 8077.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024603"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Lachance Carrie",
-      "relationship": "Director, Officer (President and COO)",
-      "transaction_date": "2024-05-18",
-      "code": "F",
-      "shares": -3179.0,
-      "price": 6.44,
-      "total_value": -20472.760000000002,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024603"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Lachance Carrie",
-      "relationship": "Director, Officer (President and COO)",
-      "transaction_date": "2024-05-18",
-      "code": "M",
-      "shares": -8077.0,
-      "price": 0.0,
-      "total_value": -0.0,
-      "security_title": "Restricted Stock Units",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024603"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "BOYD RALPH F JR",
-      "relationship": "Director",
-      "transaction_date": "2024-05-17",
-      "code": "A",
-      "shares": 35685.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Stock Option (right to buy)",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024609"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Steele Barry G",
-      "relationship": "Officer (Executive VP and CFO)",
-      "transaction_date": "2024-05-17",
-      "code": "A",
-      "shares": 3886.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024607"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Steele Barry G",
-      "relationship": "Officer (Executive VP and CFO)",
-      "transaction_date": "2024-05-17",
-      "code": "F",
-      "shares": -1811.0,
-      "price": 6.44,
-      "total_value": -11662.84,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024607"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Steele Barry G",
-      "relationship": "Officer (Executive VP and CFO)",
-      "transaction_date": "2024-05-17",
-      "code": "A",
-      "shares": 20702.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Restricted Stock Units",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024607"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Steele Barry G",
-      "relationship": "Officer (Executive VP and CFO)",
-      "transaction_date": "2024-05-17",
-      "code": "A",
-      "shares": 93674.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Stock Option (right to buy)",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024607"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Dilorio Richard",
-      "relationship": "Director, Officer (Chief Executive Officer)",
-      "transaction_date": "2024-05-17",
-      "code": "A",
-      "shares": 11659.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024605"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Dilorio Richard",
-      "relationship": "Director, Officer (Chief Executive Officer)",
-      "transaction_date": "2024-05-17",
-      "code": "F",
-      "shares": -5639.0,
-      "price": 6.44,
-      "total_value": -36315.16,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024605"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Dilorio Richard",
-      "relationship": "Director, Officer (Chief Executive Officer)",
-      "transaction_date": "2024-05-17",
-      "code": "A",
-      "shares": 49685.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Restricted Stock Units",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024605"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Dilorio Richard",
-      "relationship": "Director, Officer (Chief Executive Officer)",
-      "transaction_date": "2024-05-17",
-      "code": "A",
-      "shares": 224817.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Stock Option (right to buy)",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024605"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Lachance Carrie",
-      "relationship": "Director, Officer (President and COO)",
-      "transaction_date": "2024-05-17",
-      "code": "A",
-      "shares": 5052.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024603"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Lachance Carrie",
-      "relationship": "Director, Officer (President and COO)",
-      "transaction_date": "2024-05-17",
-      "code": "F",
-      "shares": -1988.0,
-      "price": 6.44,
-      "total_value": -12802.720000000001,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024603"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Lachance Carrie",
-      "relationship": "Director, Officer (President and COO)",
-      "transaction_date": "2024-05-17",
-      "code": "A",
-      "shares": 21219.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Restricted Stock Units",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024603"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Lachance Carrie",
-      "relationship": "Director, Officer (President and COO)",
-      "transaction_date": "2024-05-17",
-      "code": "A",
-      "shares": 96016.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Stock Option (right to buy)",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024603"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Funke Jerod",
-      "relationship": "Officer (EVP-Chief HR Officer)",
-      "transaction_date": "2024-05-17",
-      "code": "A",
-      "shares": 14146.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Restricted Stock Units",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024598"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Funke Jerod",
-      "relationship": "Officer (EVP-Chief HR Officer)",
-      "transaction_date": "2024-05-17",
-      "code": "A",
-      "shares": 64010.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Stock Option (right to buy)",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024598"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Chupa Addam",
-      "relationship": "Officer (Executive VP and CIO)",
-      "transaction_date": "2024-05-17",
-      "code": "A",
-      "shares": 2850.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024592"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Chupa Addam",
-      "relationship": "Officer (Executive VP and CIO)",
-      "transaction_date": "2024-05-17",
-      "code": "F",
-      "shares": -987.0,
-      "price": 6.44,
-      "total_value": -6356.280000000001,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024592"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Chupa Addam",
-      "relationship": "Officer (Executive VP and CIO)",
-      "transaction_date": "2024-05-17",
-      "code": "A",
-      "shares": 11830.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Restricted Stock Units",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024592"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Chupa Addam",
-      "relationship": "Officer (Executive VP and CIO)",
-      "transaction_date": "2024-05-17",
-      "code": "A",
-      "shares": 53528.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Stock Option (right to buy)",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024592"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "Shuda Scott",
-      "relationship": "Director",
-      "transaction_date": "2024-05-17",
-      "code": "A",
-      "shares": 35685.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Stock Option (right to buy)",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024589"
-    },
-    {
-      "date_filed": "2024-05-21",
-      "reporter_name": "GENDRON PAUL ANDREW",
-      "relationship": "Director",
-      "transaction_date": "2024-05-17",
-      "code": "A",
-      "shares": 35685.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Stock Option (right to buy)",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001628280-24-024587"
-    },
-    {
-      "date_filed": "2024-05-16",
-      "reporter_name": "Shuda Scott",
-      "relationship": "Director",
-      "transaction_date": "2024-05-14",
-      "code": "M",
-      "shares": 35000.0,
-      "price": 4.7,
-      "total_value": 164500.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-023875"
-    },
-    {
-      "date_filed": "2024-05-16",
-      "reporter_name": "Shuda Scott",
-      "relationship": "Director",
-      "transaction_date": "2024-05-14",
-      "code": "F",
-      "shares": -23500.0,
-      "price": 7.0,
-      "total_value": -164500.0,
-      "security_title": "Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001628280-24-023875"
-    },
-    {
-      "date_filed": "2024-05-16",
-      "reporter_name": "Shuda Scott",
-      "relationship": "Director",
-      "transaction_date": "2024-05-14",
-      "code": "M",
-      "shares": -35000.0,
-      "price": 0.0,
-      "total_value": -0.0,
-      "security_title": "Stock Option (right to buy)",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0001628280-24-023875"
     }
   ],
   "valuation": {
-    "share_price": 9.050000190734863,
-    "shares_basic": 20181703,
-    "shares_basic_as_of": "2026-05-05",
+    "share_price": 14.359999656677246,
+    "shares_basic": 20033488,
+    "shares_basic_as_of": "2026-11-08",
     "options": 408000,
     "warrants": 0,
-    "cash": 2106000,
-    "debt": 19646000,
-    "ttm_revenue": 142404000.0,
-    "mc_basic": 182644415.99935436,
-    "ev_basic": 200184415.99935436,
-    "debt_flag": null
+    "cash": 9108000,
+    "debt": 19687000,
+    "debt_flag": null,
+    "ttm_revenue": 144436000.0,
+    "mc_basic": 287680880.8020477,
+    "ev_basic": 298259880.8020477
   },
   "financials": {
     "income_statement": {
@@ -1450,47 +1464,47 @@
           "Basic Avg Shares"
         ],
         "periods": [
+          "9/30/26",
           "6/30/26",
           "3/31/26",
-          "12/31/25",
-          "9/30/25"
+          "12/31/25"
         ],
         "data": [
           [
+            37589000,
             36933000,
             33684000,
-            36230000,
-            36488000
+            36230000
           ],
           [
+            3.017430388072791,
             2.585967446252986,
             -2.9726927065330107,
-            7.0373434176317655,
-            3.3069082672706682
+            7.0373434176317655
           ],
           [
+            15862000,
             15520000,
             14002000,
-            15795000,
-            15668000
+            15795000
           ],
           [
+            21727000,
             21413000,
             19682000,
-            20435000,
-            20820000
+            20435000
           ],
           [
+            4.356388088376561,
             7.74378585086042,
             2.6869097928731676,
-            12.181598594642074,
-            9.320031504331846
+            12.181598594642074
           ],
           [
+            57.80148447684163,
             57.977960089892505,
             58.43130269564185,
-            56.40353298371515,
-            57.05985529489147
+            56.40353298371515
           ],
           [
             null,
@@ -1499,16 +1513,16 @@
             null
           ],
           [
+            16816000,
             17086000,
             17883000,
-            16510000,
-            16795000
+            16510000
           ],
           [
+            16981000,
             17261000,
             18092000,
-            16721000,
-            17009000
+            16721000
           ],
           [
             null,
@@ -1517,34 +1531,34 @@
             null
           ],
           [
+            4746000,
             4152000,
             1590000,
-            3714000,
-            3811000
+            3714000
           ],
           [
+            24.534242980844922,
             9.928514694201747,
             157.28155339805826,
-            41.972477064220186,
-            16.72281776416539
+            41.972477064220186
           ],
           [
+            12.62603421213653,
             11.241978718219478,
             4.720342002137514,
-            10.251173060999172,
-            10.444529708397281
+            10.251173060999172
           ],
           [
+            7867000,
             7327000,
             4843000,
-            7063000,
-            7095000
+            7063000
           ],
           [
+            20.9289951847615,
             19.838626702407062,
             14.377746110913193,
-            19.494893734474193,
-            19.444748958561718
+            19.494893734474193
           ],
           [
             null,
@@ -1553,34 +1567,34 @@
             null
           ],
           [
+            257000,
             255000,
             255000,
-            260000,
-            330000
+            260000
           ],
           [
+            4544000,
             3871000,
             1417000,
-            3497000,
-            3427000
+            3497000
           ],
           [
+            1388000,
             640000,
             400000,
-            1461000,
-            1168000
+            1461000
           ],
           [
+            3156000,
             3231000,
             1017000,
-            2036000,
-            2259000
+            2036000
           ],
           [
+            8.396073319322142,
             8.748273901389002,
             3.0192376202351263,
-            5.61965222191554,
-            6.191076518307389
+            5.61965222191554
           ],
           [
             null,
@@ -1590,27 +1604,27 @@
           ],
           [
             0.15,
+            0.15,
             0.05,
-            0.09,
-            0.11
+            0.09
           ],
           [
             0.16,
+            0.16,
             0.05,
-            0.1,
-            0.11
+            0.1
           ],
           [
+            21072355,
             20919895,
             20893767,
-            null,
-            20946607
+            null
           ],
           [
+            19976675,
             20071144,
             20211045,
-            null,
-            20413636
+            null
           ]
         ]
       },
@@ -1652,42 +1666,42 @@
         ],
         "data": [
           [
-            143335000,
+            144436000,
             143436000,
             134861000,
             125785000,
             109914000
           ],
           [
-            -0.07041467971778353,
+            0.6971750467107282,
             6.358398647496311,
             7.2154867432523755,
             14.439470859035247,
             null
           ],
           [
-            60985000,
+            61179000,
             63140000,
             64458000,
             62676000,
             49354000
           ],
           [
-            82350000,
+            83257000,
             80296000,
             70403000,
             63109000,
             60560000
           ],
           [
-            2.5580352695028394,
+            3.6876058583242006,
             14.051958013152849,
             11.557780982110318,
             4.209048877146631,
             null
           ],
           [
-            57.45282031604284,
+            57.642831427068046,
             55.980367550684626,
             52.204121280429476,
             50.1721190921016,
@@ -1701,14 +1715,14 @@
             null
           ],
           [
-            68274000,
+            68295000,
             67456000,
             62521000,
             58031000,
             56412000
           ],
           [
-            69083000,
+            69055000,
             68376000,
             63512000,
             59021000,
@@ -1722,35 +1736,35 @@
             null
           ],
           [
-            13267000,
+            14202000,
             11920000,
             6891000,
             4088000,
             1654000
           ],
           [
-            11.300335570469798,
+            19.144295302013422,
             72.97924829487738,
             68.5665362035225,
             147.1584038694075,
             null
           ],
           [
-            9.255938884431576,
+            9.832728682599905,
             8.31032655679188,
             5.109705548676044,
             3.2499900624080773,
             1.5048128536856087
           ],
           [
-            26328000,
+            27100000,
             25214000,
             19390000,
             16596000,
             15014000
           ],
           [
-            18.36815850978477,
+            18.762635354066852,
             17.578571627764298,
             14.377766737603903,
             13.193942043963906,
@@ -1764,35 +1778,35 @@
             null
           ],
           [
-            1100000,
+            1027000,
             1299000,
             1777000,
             2170000,
             1402000
           ],
           [
-            12212000,
+            13329000,
             10623000,
             5059000,
             1851000,
             130000
           ],
           [
-            3669000,
+            3889000,
             3996000,
             2714000,
             979000,
             112000
           ],
           [
-            8543000,
+            9440000,
             6627000,
             2345000,
             872000,
             18000
           ],
           [
-            5.960163253915652,
+            6.5357667063612945,
             4.620179034551995,
             1.738827385233685,
             0.6932464125293158,
@@ -1806,28 +1820,28 @@
             null
           ],
           [
-            0.4,
+            0.44,
             0.31,
             0.11,
             0.04,
             0
           ],
           [
-            0.42000000000000004,
+            0.47000000000000003,
             0.32,
             0.11,
             0.04,
             0
           ],
           [
-            20919895,
+            21072355,
             21097323,
             21707151,
             21646079,
             21547306
           ],
           [
-            20071144,
+            19976675,
             20657877,
             21271608,
             21024382,
@@ -1864,41 +1878,41 @@
           "Total Equity"
         ],
         "periods": [
+          "9/30/26",
           "6/30/26",
           "3/31/26",
-          "12/31/25",
-          "9/30/25"
+          "12/31/25"
         ],
         "data": [
           [
+            9108000,
             964000,
             2106000,
-            3186000,
-            955000
+            3186000
           ],
           [
+            29554000,
             27205000,
             23980000,
-            22901000,
-            24309000
+            22901000
           ],
           [
+            5151000,
             5519000,
             5832000,
-            5391000,
-            5590000
+            5391000
           ],
           [
+            4100000,
             4584000,
             4744000,
-            4858000,
-            4717000
+            4858000
           ],
           [
+            47913000,
             38272000,
             36662000,
-            36336000,
-            35571000
+            36336000
           ],
           [
             null,
@@ -1907,16 +1921,16 @@
             null
           ],
           [
+            2752000,
             3003000,
             3217000,
-            3359000,
-            3650000
+            3359000
           ],
           [
+            3625000,
             3518000,
             3844000,
-            4178000,
-            4519000
+            4178000
           ],
           [
             3710000,
@@ -1925,22 +1939,22 @@
             3710000
           ],
           [
+            6316000,
             6482000,
             6656000,
-            6866000,
-            7077000
+            6866000
           ],
           [
+            40203000,
             42715000,
             44568000,
-            46111000,
-            44354000
+            46111000
           ],
           [
+            104519000,
             97700000,
             98657000,
-            100560000,
-            98881000
+            100560000
           ],
           [
             null,
@@ -1949,10 +1963,10 @@
             null
           ],
           [
+            9945000,
             8979000,
             9632000,
-            10821000,
-            10024000
+            10821000
           ],
           [
             0,
@@ -1961,34 +1975,34 @@
             0
           ],
           [
+            7928000,
             6321000,
             7510000,
-            9361000,
-            8694000
+            9361000
           ],
           [
+            17873000,
             15300000,
             17142000,
-            20182000,
-            18718000
+            20182000
           ],
           [
+            19687000,
             20424000,
             19646000,
-            19625000,
-            20932000
+            19625000
           ],
           [
+            2809000,
             2830000,
             3120000,
-            3427000,
-            3760000
+            3427000
           ],
           [
+            40369000,
             38554000,
             39908000,
-            43234000,
-            43410000
+            43234000
           ],
           [
             null,
@@ -1997,16 +2011,16 @@
             null
           ],
           [
+            -58261000,
             -60812000,
             -60541000,
-            -60702000,
-            -61432000
+            -60702000
           ],
           [
+            64150000,
             59146000,
             58749000,
-            57326000,
-            55471000
+            57326000
           ]
         ]
       },
@@ -2045,35 +2059,35 @@
         ],
         "data": [
           [
-            964000,
+            9108000,
             3186000,
             527000,
             231000,
             165000
           ],
           [
-            27205000,
+            29554000,
             22901000,
             21200000,
             19830000,
             16871000
           ],
           [
-            5519000,
+            5151000,
             5391000,
             6528000,
             6402000,
             4821000
           ],
           [
-            4584000,
+            4100000,
             4858000,
             3910000,
             4157000,
             2922000
           ],
           [
-            38272000,
+            47913000,
             36336000,
             32165000,
             30620000,
@@ -2087,14 +2101,14 @@
             null
           ],
           [
-            3003000,
+            2752000,
             3359000,
             4030000,
             4321000,
             4385000
           ],
           [
-            3518000,
+            3625000,
             4178000,
             5374000,
             6703000,
@@ -2108,21 +2122,21 @@
             3710000
           ],
           [
-            6482000,
+            6316000,
             6866000,
             6456000,
             7446000,
             8436000
           ],
           [
-            42715000,
+            40203000,
             46111000,
             51879000,
             50115000,
             53910000
           ],
           [
-            97700000,
+            104519000,
             100560000,
             103614000,
             102915000,
@@ -2136,7 +2150,7 @@
             null
           ],
           [
-            8979000,
+            9945000,
             10821000,
             9848000,
             8009000,
@@ -2150,35 +2164,35 @@
             0
           ],
           [
-            6321000,
+            7928000,
             9361000,
             7813000,
             7704000,
             6126000
           ],
           [
-            15300000,
+            17873000,
             20182000,
             17661000,
             15713000,
             14467000
           ],
           [
-            20424000,
+            19687000,
             19625000,
             23864000,
             29101000,
             33157000
           ],
           [
-            2830000,
+            2809000,
             3427000,
             4560000,
             5799000,
             3761000
           ],
           [
-            38554000,
+            40369000,
             43234000,
             46085000,
             50613000,
@@ -2192,14 +2206,14 @@
             null
           ],
           [
-            -60812000,
+            -58261000,
             -60702000,
             -57460000,
             -58625000,
             -59344000
           ],
           [
-            59146000,
+            64150000,
             57326000,
             57529000,
             52302000,
@@ -2229,41 +2243,41 @@
           "Free Cash Flow"
         ],
         "periods": [
+          "9/30/26",
           "6/30/26",
           "3/31/26",
-          "12/31/25",
-          "9/30/25"
+          "12/31/25"
         ],
         "data": [
           [
+            3156000,
             3231000,
             1017000,
-            2036000,
-            2259000
+            2036000
           ],
           [
+            3121000,
             3175000,
             3253000,
-            3349000,
-            3284000
+            3349000
           ],
           [
+            1244000,
             1242000,
             1233000,
-            1272000,
-            1322000
+            1272000
           ],
           [
+            2823000,
             -871000,
             -4533000,
-            469000,
-            1628000
+            469000
           ],
           [
+            10344000,
             6777000,
             970000,
-            7126000,
-            8493000
+            7126000
           ],
           [
             null,
@@ -2272,28 +2286,28 @@
             null
           ],
           [
+            -73000,
             -91000,
             -157000,
-            -133000,
-            -79000
+            -133000
           ],
           [
+            0,
             null,
             null,
-            null,
-            0
+            null
           ],
           [
+            -1897000,
             -4432000,
             -1103000,
-            -2059000,
-            null
+            -2059000
           ],
           [
+            -1970000,
             -4523000,
             -1260000,
-            -2192000,
-            -252000
+            -2192000
           ],
           [
             null,
@@ -2302,22 +2316,22 @@
             null
           ],
           [
+            -605000,
             -3549000,
             -809000,
-            -1306000,
-            -2168000
+            -1306000
           ],
           [
             null,
             null,
-            -1397000,
-            -5838000
+            null,
+            -1397000
           ],
           [
+            -230000,
             -3396000,
             -790000,
-            -2703000,
-            -8006000
+            -2703000
           ],
           [
             null,
@@ -2326,10 +2340,10 @@
             null
           ],
           [
+            10271000,
             6686000,
             813000,
-            6993000,
-            8414000
+            6993000
           ]
         ]
       },
@@ -2361,35 +2375,35 @@
         ],
         "data": [
           [
-            8543000,
+            9440000,
             6627000,
             2345000,
             872000,
             18000
           ],
           [
-            13061000,
+            12898000,
             13294000,
             12499000,
             12508000,
             13360000
           ],
           [
-            5069000,
+            4991000,
             4363000,
             4460000,
             4074000,
             3825000
           ],
           [
-            -3307000,
+            -2112000,
             124000,
             1155000,
             -6231000,
             314000
           ],
           [
-            23366000,
+            25217000,
             24408000,
             20459000,
             11223000,
@@ -2403,7 +2417,7 @@
             null
           ],
           [
-            -460000,
+            -454000,
             -560000,
             -1092000,
             -1024000,
@@ -2417,14 +2431,14 @@
             0
           ],
           [
-            -7767000,
+            -9491000,
             -4818000,
             -12147000,
             -5710000,
             -10496000
           ],
           [
-            -8227000,
+            -9945000,
             -6790000,
             -13239000,
             -6734000,
@@ -2438,21 +2452,21 @@
             null
           ],
           [
-            -7832000,
+            -6269000,
             -9869000,
             -1180000,
             -153000,
             -5459000
           ],
           [
-            -7063000,
+            -850000,
             -5090000,
             -5744000,
             -4270000,
             -601000
           ],
           [
-            -14895000,
+            -7119000,
             -14959000,
             -6924000,
             -4423000,
@@ -2466,7 +2480,7 @@
             null
           ],
           [
-            22906000,
+            24763000,
             23848000,
             19367000,
             10199000,
@@ -2488,59 +2502,59 @@
           "ROA %"
         ],
         "periods": [
+          "9/30/26",
           "6/30/26",
           "3/31/26",
-          "12/31/25",
-          "9/30/25"
+          "12/31/25"
         ],
         "data": [
           [
+            2.6807474962233537,
             2.501437908496732,
             2.138723602846809,
-            1.8004162124665544,
-            1.900363286675927
+            1.8004162124665544
           ],
           [
+            2.392547417892911,
             2.1407189542483662,
             1.7985065919962664,
-            1.5332969973243484,
-            1.6017202692595363
+            1.5332969973243484
           ],
           [
+            0.3068901013250195,
             0.345314983261759,
             0.33440569201177894,
-            0.34234029934061333,
-            0.3773503271979953
+            0.34234029934061333
           ],
           [
+            20.9289951847615,
             19.838626702407062,
             14.377746110913193,
-            19.494893734474193,
-            19.444748958561718
+            19.494893734474193
           ],
           [
+            30040000,
             22972000,
             19520000,
-            16154000,
-            16853000
+            16154000
           ],
           [
+            10579000,
             19460000,
             17540000,
-            16439000,
-            19977000
+            16439000
           ],
           [
+            4.919719407638348,
             5.462753187028708,
             1.7310932952050249,
-            3.551617067299306,
-            4.072398190045249
+            3.551617067299306
           ],
           [
+            3.0195466852916693,
             3.307062436028659,
             1.0308442381179237,
-            2.024661893396977,
-            2.284564274228618
+            2.024661893396977
           ]
         ]
       },
@@ -2564,56 +2578,56 @@
         ],
         "data": [
           [
-            2.501437908496732,
+            2.6807474962233537,
             1.8004162124665544,
             1.8212445501387238,
             1.9487048940367848,
             1.7127946360682933
           ],
           [
-            2.1407189542483662,
+            2.392547417892911,
             1.5332969973243484,
             1.4516165562538927,
             1.5412715585820658,
             1.3795534665099882
           ],
           [
-            0.345314983261759,
+            0.3068901013250195,
             0.34234029934061333,
             0.41481687496740777,
             0.5564031968184773,
             0.6907276628544049
           ],
           [
-            18.36815850978477,
+            18.762635354066852,
             17.578571627764298,
             14.377766737603903,
             13.193942043963906,
             13.659770365922448
           ],
           [
-            22972000,
+            30040000,
             16154000,
             14504000,
             14907000,
             10312000
           ],
           [
-            19460000,
+            10579000,
             16439000,
             23337000,
             28870000,
             32992000
           ],
           [
-            14.443918439116763,
+            14.715510522213561,
             11.56019956040889,
             4.076205044412383,
             1.667240258498719,
             0.03749765639647522
           ],
           [
-            8.744114636642784,
+            9.031850668299544,
             6.590095465393794,
             2.2632076746385623,
             0.8473011708691639,
@@ -2623,24 +2637,5 @@
       }
     }
   },
-  "last_updated": "2026-05-14T01:28:27+00:00",
-  "ownership": {
-    "inst_pct": 0.79245,
-    "insider_pct": 0.07148,
-    "inst_count": 144,
-    "analyst_count": 4,
-    "rec_mean": null,
-    "rec_key": null,
-    "target_mean": 14.875,
-    "short_pct_float": 0.0463,
-    "shares_short": 893621,
-    "short_days_to_cover": 3.19,
-    "short_as_of": "2026-06-29",
-    "as_of": "2026-07-13"
-  },
-  "screen": {
-    "qualifies": true,
-    "reason": null,
-    "checked_at": "2026-07-15T16:49:40+00:00"
-  }
+  "last_updated": "2026-12-17T11:35:20+00:00"
 }
