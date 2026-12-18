@@ -4,9 +4,9 @@
   "name": "BlackRock TCP Capital Corp.",
   "description": "BlackRock TCP Capital Corp. is a business development company specializing in direct equity and debt investments in middle-market, small businesses, debt securities, senior secured loans, junior loans, originated loans, mezzanine, senior debt instruments, bonds, and secondary-market investments. It typically invests in communication services, public relations services, television, wireless telecommunication services, apparel, textile mills, restaurants, retailing, energy, oil and gas extraction, Patent owners and Lessors, Federal and Federally- Sponsored Credit agencies, insurance, hospital and healthcare centers, Biotechnology, engineering services, heavy electrical equipment, tax accounting, scientific and related consulting services, charter freight air transportation, Information technology consulting, application hosting services, software diagram and design, computer aided design, communication equipment, electronics manufacturing equipment, computer components, chemicals. It seeks to invest in the United States. The fund typically invests in debt between $10 million and $35 million in companies with enterprise values between $100 million and $1500 million including complex situations. It prefers to make equity investments in companies for an ownership stake.",
   "ownership": {
-    "inst_pct": 0.42215002,
+    "inst_pct": 0.42231998,
     "insider_pct": 0.00368,
-    "inst_count": 135,
+    "inst_count": 136,
     "analyst_count": 3,
     "rec_mean": null,
     "rec_key": null,
@@ -15,9 +15,51 @@
     "shares_short": 5522016,
     "short_days_to_cover": 6.31,
     "short_as_of": "2026-11-30",
-    "as_of": "2026-12-14"
+    "as_of": "2026-12-18"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-17",
+      "reporter_name": "Saba Capital Management, L.P.",
+      "relationship": "10% Owner",
+      "transaction_date": "2026-12-16",
+      "code": "P",
+      "shares": 224559.0,
+      "price": 3.92,
+      "total_value": 880271.28,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001510281-26-000554"
+    },
+    {
+      "date_filed": "2026-12-16",
+      "reporter_name": "Saba Capital Management, L.P.",
+      "relationship": "10% Owner",
+      "transaction_date": "2026-12-15",
+      "code": "P",
+      "shares": 15110.0,
+      "price": 3.95,
+      "total_value": 59684.5,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001510281-26-000548"
+    },
+    {
+      "date_filed": "2026-12-14",
+      "reporter_name": "Saba Capital Management, L.P.",
+      "relationship": "10% Owner",
+      "transaction_date": "2026-12-11",
+      "code": "P",
+      "shares": 2568.0,
+      "price": 3.94,
+      "total_value": 10117.92,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001510281-26-000541"
+    },
     {
       "date_filed": "2026-12-11",
       "reporter_name": "Saba Capital Management, L.P.",
@@ -524,7 +566,7 @@
     }
   ],
   "valuation": {
-    "share_price": 3.9800000190734863,
+    "share_price": 3.7799999713897705,
     "shares_basic": 83902775,
     "shares_basic_as_of": "2026-11-05",
     "options": 0,
@@ -533,8 +575,8 @@
     "debt": 326378211,
     "debt_flag": null,
     "ttm_revenue": 95168075.0,
-    "mc_basic": 333933046.10031843,
-    "ev_basic": 407174680.10031843
+    "mc_basic": 317152487.09952235,
+    "ev_basic": 390394121.09952235
   },
   "financials": {
     "income_statement": {
@@ -1233,5 +1275,5 @@
       }
     }
   },
-  "last_updated": "2026-12-14T11:34:01+00:00"
+  "last_updated": "2026-12-18T11:35:29+00:00"
 }

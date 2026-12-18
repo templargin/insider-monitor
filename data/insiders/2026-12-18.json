@@ -1,0 +1,236 @@
+{
+  "url_date": "2026-12-18",
+  "weekday": "Friday",
+  "filing_dates": [
+    "2026-12-17"
+  ],
+  "generated_at": "2026-12-18T11:34:40+00:00",
+  "tickers": [
+    {
+      "ticker": "PACK",
+      "name": "Ranpak Holdings Corp.",
+      "total_value": 17363595.0,
+      "ev_basic": 604464974.2974796,
+      "mc_basic": 247064974.29747963,
+      "insiders": [
+        {
+          "reporter_name": "JS Capital Management LLC",
+          "relationship": "10% Owner",
+          "total_value": 17363595.0,
+          "shares": 4630292.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "JUSH",
+      "name": "Jushi Holdings Inc.",
+      "total_value": 10000000.08,
+      "ev_basic": 342516012.0821893,
+      "mc_basic": 80083012.08218935,
+      "insiders": [
+        {
+          "reporter_name": "Cacioppo James",
+          "relationship": "Director, Officer (Chief Executive Officer), 10% Owner",
+          "total_value": 10000000.08,
+          "shares": 23809524.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "TCPC",
+      "name": "BlackRock TCP Capital Corp.",
+      "total_value": 880271.28,
+      "ev_basic": 390394121.09952235,
+      "mc_basic": 317152487.09952235,
+      "insiders": [
+        {
+          "reporter_name": "Saba Capital Management, L.P.",
+          "relationship": "10% Owner",
+          "total_value": 880271.28,
+          "shares": 224559.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "TSSI",
+      "name": "TSS, Inc.",
+      "total_value": 288500.0,
+      "ev_basic": 100036275.89393616,
+      "mc_basic": 138561275.89393616,
+      "insiders": [
+        {
+          "reporter_name": "Woodward Peter H",
+          "relationship": "Director",
+          "total_value": 288500.0,
+          "shares": 70000.0,
+          "txn_count": 3
+        }
+      ]
+    },
+    {
+      "ticker": "VDTA",
+      "name": "Vertical Data Inc.",
+      "total_value": 251001.0,
+      "ev_basic": 44881919.05066061,
+      "mc_basic": 50487766.05066061,
+      "insiders": [
+        {
+          "reporter_name": "Soni Deven",
+          "relationship": "Director, Officer (Chairman, President and CEO), 10% Owner",
+          "total_value": 251001.0,
+          "shares": 83667.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "IE",
+      "name": "Ivanhoe Electric Inc.",
+      "total_value": 150317.1,
+      "ev_basic": 724540933.502903,
+      "mc_basic": 903486933.502903,
+      "insiders": [
+        {
+          "reporter_name": "Melvin Joseph Taylor",
+          "relationship": "Director, Officer (President and CEO)",
+          "total_value": 150317.1,
+          "shares": 27000.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "BGDE",
+      "name": "Big Digital Energy, Inc.",
+      "total_value": 137009.35,
+      "ev_basic": 38338878.92365599,
+      "mc_basic": 12645906.923655987,
+      "insiders": [
+        {
+          "reporter_name": "Endeavor Blockchain, LLC",
+          "relationship": "10% Owner, Other (SEE REMARKS)",
+          "total_value": 137009.35,
+          "shares": 78625.0,
+          "txn_count": 4
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "MXF",
+      "name": "MEXICO FUND INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "CMCL",
+      "name": "Caledonia Mining Corp Plc",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "LEO",
+      "name": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "DSM",
+      "name": "BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "GF",
+      "name": "NEW GERMANY FUND INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "GAIIX",
+      "name": "Gladstone Alternative Income Fund",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "BPRE",
+      "name": "Bluerock Private Real Estate Fund",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "TEN",
+      "name": "TSAKOS ENERGY NAVIGATION LTD",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "NMM",
+      "name": "Navios Maritime Partners L.P.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "FECOF",
+      "name": "First Eagle Credit Opportunities Fund",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "FSCO",
+      "name": "FS Credit Opportunities Corp.",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "YSG",
+      "name": "Yatsen Holding Ltd",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "JMIA",
+      "name": "Jumia Technologies AG",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": null,
+      "name": "Apollo Origination II (Levered) Capital Trust",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": null,
+      "name": "Apollo Origination II (UL) Capital Trust",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": "TMCR",
+      "name": "Metals Royalty Co Inc.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    }
+  ],
+  "unresolved": [
+    {
+      "ticker": "SJT",
+      "name": "SAN JUAN BASIN ROYALTY TRUST",
+      "cik": "319655",
+      "reason": "no companyfacts for CIK 319655",
+      "transient": false
+    },
+    {
+      "ticker": "PYYX",
+      "name": "PYXUS INTERNATIONAL, INC.",
+      "cik": "939930",
+      "reason": "cannot confirm EV < $1,000M for PYYX: EV=$413.8M with $898.3M of unexplained_liabilities (up to $1,312.1M)",
+      "transient": false
+    }
+  ]
+}

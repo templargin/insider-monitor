@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:47:50+00:00",
+  "generated_at": "2026-12-18T11:34:40+00:00",
   "entries": [
     {
       "url_date": "2026-08-13",
@@ -5276,11 +5276,124 @@
         ]
       },
       "first_seen": "2026-12-16T11:33:38+00:00",
-      "attempts": 2,
-      "abandoned": false,
-      "last_tried_date": "2026-12-17",
+      "attempts": 3,
+      "abandoned": true,
+      "last_tried_date": "2026-12-18",
       "last_reason": "no share price for NASDAQ:SVC",
-      "last_tried": "2026-12-17T16:47:50+00:00"
+      "last_tried": "2026-12-18T11:30:53+00:00"
+    },
+    {
+      "url_date": "2026-12-18",
+      "cik": "319655",
+      "ticker": "SJT",
+      "name": "SAN JUAN BASIN ROYALTY TRUST",
+      "reason": "no companyfacts for CIK 319655",
+      "transient": false,
+      "bucket_data": {
+        "ticker": "SJT",
+        "name": "SAN JUAN BASIN ROYALTY TRUST",
+        "by_reporter": {
+          "1168602": {
+            "reporter_cik": "1168602",
+            "reporter_name": "OLIVER ERIC L",
+            "relationship": "10% Owner",
+            "total_value": 528312.6000000001,
+            "shares": 123122.0,
+            "txn_count": 2
+          }
+        },
+        "filings": [
+          {
+            "form_meta": {
+              "reporter_name": "OLIVER ERIC L",
+              "reporter_cik": "1168602",
+              "relationship": "10% Owner",
+              "issuer_cik": "319655",
+              "issuer_ticker": "SJT",
+              "issuer_name": "SAN JUAN BASIN ROYALTY TRUST"
+            },
+            "purchase_txns": [
+              {
+                "table": "nonDerivative",
+                "security_title": "Units of Beneficial Interest",
+                "transaction_date": "2026-12-15",
+                "code": "P",
+                "shares": 63548.0,
+                "price": 4.32,
+                "total_value": 274527.36000000004,
+                "ownership": "I",
+                "ad_code": "A"
+              },
+              {
+                "table": "nonDerivative",
+                "security_title": "Units of Beneficial Interest",
+                "transaction_date": "2026-12-16",
+                "code": "P",
+                "shares": 59574.0,
+                "price": 4.26,
+                "total_value": 253785.24,
+                "ownership": "I",
+                "ad_code": "A"
+              }
+            ],
+            "value": 528312.6000000001
+          }
+        ]
+      },
+      "first_seen": "2026-12-18T11:34:40+00:00",
+      "attempts": 0,
+      "abandoned": false
+    },
+    {
+      "url_date": "2026-12-18",
+      "cik": "939930",
+      "ticker": "PYYX",
+      "name": "PYXUS INTERNATIONAL, INC.",
+      "reason": "cannot confirm EV < $1,000M for PYYX: EV=$413.8M with $898.3M of unexplained_liabilities (up to $1,312.1M)",
+      "transient": false,
+      "bucket_data": {
+        "ticker": "PYYX",
+        "name": "PYXUS INTERNATIONAL, INC.",
+        "by_reporter": {
+          "1313756": {
+            "reporter_cik": "1313756",
+            "reporter_name": "Owl Creek Asset Management, L.P.",
+            "relationship": "10% Owner",
+            "total_value": 14750507.5,
+            "shares": 5900203.0,
+            "txn_count": 1
+          }
+        },
+        "filings": [
+          {
+            "form_meta": {
+              "reporter_name": "Owl Creek Asset Management, L.P.",
+              "reporter_cik": "1313756",
+              "relationship": "10% Owner",
+              "issuer_cik": "939930",
+              "issuer_ticker": "PYYX",
+              "issuer_name": "PYXUS INTERNATIONAL, INC."
+            },
+            "purchase_txns": [
+              {
+                "table": "nonDerivative",
+                "security_title": "Common Stock",
+                "transaction_date": "2026-12-15",
+                "code": "P",
+                "shares": 5900203.0,
+                "price": 2.5,
+                "total_value": 14750507.5,
+                "ownership": "I",
+                "ad_code": "A"
+              }
+            ],
+            "value": 14750507.5
+          }
+        ]
+      },
+      "first_seen": "2026-12-18T11:34:40+00:00",
+      "attempts": 0,
+      "abandoned": false
     }
   ]
 }

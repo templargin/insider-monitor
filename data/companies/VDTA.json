@@ -5,7 +5,7 @@
   "description": "Vertical Data Inc. provides infrastructure and managed services for high-performance AI computing and data centers, integrating hardware, software, and support solutions. The company delivers infrastructure for AI computing, including hardware provisioning and IT infrastructure solutions, and offers managed AI infrastructure services that combine software solutions with localized support for system uptime, performance, and efficiency. It supports AI model deployment, real-time system monitoring, and proactive maintenance, and delivers turnkey solutions such as high-density AI-ready colocation facilities. The company guides customers in selecting hardware and software solutions for specific workloads and ensures access to computing power for AI inference and high-performance workloads in various markets; and graphics processing unit hardware and financing. Vertical Data Inc. serves clients in data centers, high-performance computing, original equipment manufacturing, industrial distribution, contract manufacturing, and technology sectors, as well as enterprises in finance, telecommunications, and energy industries. Vertical Data Inc. was founded in 2024 and is based in Las Vegas, Nevada.",
   "ownership": {
     "inst_pct": 0.0,
-    "insider_pct": 0.64147,
+    "insider_pct": 0.57853,
     "inst_count": 0,
     "analyst_count": null,
     "rec_mean": null,
@@ -15,9 +15,37 @@
     "shares_short": null,
     "short_days_to_cover": null,
     "short_as_of": null,
-    "as_of": "2026-11-10"
+    "as_of": "2026-12-18"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-17",
+      "reporter_name": "Soni Deven",
+      "relationship": "Director, Officer (Chairman, President and CEO), 10% Owner",
+      "transaction_date": "2026-11-02",
+      "code": "P",
+      "shares": 83667.0,
+      "price": 3.0,
+      "total_value": 251001.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0002116336-26-000004"
+    },
+    {
+      "date_filed": "2026-12-17",
+      "reporter_name": "Soni Deven",
+      "relationship": "Director, Officer (Chairman, President and CEO), 10% Owner",
+      "transaction_date": "2026-10-16",
+      "code": "F",
+      "shares": -21134.0,
+      "price": 4.1,
+      "total_value": -86649.4,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0002116336-26-000004"
+    },
     {
       "date_filed": "2026-11-09",
       "reporter_name": "Hamble International Inc.",
@@ -468,7 +496,7 @@
     }
   ],
   "valuation": {
-    "share_price": 2.8499999046325684,
+    "share_price": 3.700000047683716,
     "shares_basic": 13645342,
     "shares_basic_as_of": "2026-08-10",
     "options": null,
@@ -477,8 +505,8 @@
     "debt": null,
     "debt_flag": null,
     "ttm_revenue": 872212.0,
-    "mc_basic": 38889223.39867878,
-    "ev_basic": 33283376.39867878
+    "mc_basic": 50487766.05066061,
+    "ev_basic": 44881919.05066061
   },
   "financials": {
     "income_statement": {
@@ -1209,5 +1237,5 @@
       }
     }
   },
-  "last_updated": "2026-11-10T18:08:54+00:00"
+  "last_updated": "2026-12-18T11:36:52+00:00"
 }
