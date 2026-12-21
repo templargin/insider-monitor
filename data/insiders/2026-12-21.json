@@ -6,7 +6,7 @@
     "2026-12-19",
     "2026-12-20"
   ],
-  "generated_at": "2026-12-21T11:33:08+00:00",
+  "generated_at": "2026-12-21T19:56:26+00:00",
   "tickers": [
     {
       "ticker": "FMFG",
@@ -28,8 +28,8 @@
       "ticker": "ZVIA",
       "name": "Zevia PBC",
       "total_value": 2312884.3,
-      "ev_basic": 35274313.01163912,
-      "mc_basic": 64787313.01163912,
+      "ev_basic": 45611642.479472876,
+      "mc_basic": 75124642.47947288,
       "insiders": [
         {
           "reporter_name": "Topline Capital Partners, LP",
@@ -51,8 +51,8 @@
       "ticker": "TCPC",
       "name": "BlackRock TCP Capital Corp.",
       "total_value": 1128715.56,
-      "ev_basic": 403818572.3009553,
-      "mc_basic": 330576938.3009553,
+      "ev_basic": 407594183.5732486,
+      "mc_basic": 334352549.5732486,
       "insiders": [
         {
           "reporter_name": "Saba Capital Management, L.P.",
@@ -67,8 +67,8 @@
       "ticker": "PRTA",
       "name": "PROTHENA CORP PUBLIC LTD CO",
       "total_value": 1027419.9,
-      "ev_basic": 127619913.94058037,
-      "mc_basic": 398987913.94058037,
+      "ev_basic": 132754888.64348221,
+      "mc_basic": 404122888.6434822,
       "insiders": [
         {
           "reporter_name": "SCULLY WILLIAM P",
@@ -83,8 +83,8 @@
       "ticker": "FUSE",
       "name": "Fusemachines Inc.",
       "total_value": 999999.5,
-      "ev_basic": 4875072.513120368,
-      "mc_basic": 4784072.513120368,
+      "ev_basic": 5428332.751426011,
+      "mc_basic": 5337332.751426011,
       "insiders": [
         {
           "reporter_name": "Consilium Frontier Equity Fund, L.P.",
@@ -99,8 +99,8 @@
       "ticker": "PINE",
       "name": "Alpine Income Property Trust, Inc.",
       "total_value": 357450.4378,
-      "ev_basic": 672722315.1051712,
-      "mc_basic": 287768315.1051712,
+      "ev_basic": 679091243.6775856,
+      "mc_basic": 294137243.6775856,
       "insiders": [
         {
           "reporter_name": "CTO Realty Growth, Inc.",
@@ -115,8 +115,8 @@
       "ticker": "TLSI",
       "name": "TriSalus Life Sciences, Inc.",
       "total_value": 321500.0,
-      "ev_basic": 119643986.01273727,
-      "mc_basic": 128333986.01273727,
+      "ev_basic": 128898846.99681568,
+      "mc_basic": 137588846.99681568,
       "insiders": [
         {
           "reporter_name": "Stansky Michael P",
@@ -131,8 +131,8 @@
       "ticker": "ELUT",
       "name": "ELUTIA INC.",
       "total_value": 321000.0,
-      "ev_basic": 24734578.229773045,
-      "mc_basic": 45729578.229773045,
+      "ev_basic": 28730368.211704493,
+      "mc_basic": 49725368.21170449,
       "insiders": [
         {
           "reporter_name": "RAKIN KEVIN",
@@ -147,8 +147,8 @@
       "ticker": "MDAI",
       "name": "Spectral AI, Inc.",
       "total_value": 255820.96,
-      "ev_basic": 28050662.51330757,
-      "mc_basic": 23784662.51330757,
+      "ev_basic": 27638694.216358185,
+      "mc_basic": 23372694.216358185,
       "insiders": [
         {
           "reporter_name": "DiMaio John Michael",
@@ -163,8 +163,8 @@
       "ticker": "PYXS",
       "name": "Pyxis Oncology, Inc.",
       "total_value": 244928.00000000003,
-      "ev_basic": 247320484.09330606,
-      "mc_basic": 251176484.09330606,
+      "ev_basic": 240742072.60035515,
+      "mc_basic": 244598072.60035515,
       "insiders": [
         {
           "reporter_name": "GordonMD Global Investments LP",
@@ -254,13 +254,5 @@
       "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
     }
   ],
-  "unresolved": [
-    {
-      "ticker": "ANGX",
-      "name": "Angel Studios, Inc.",
-      "cik": "1865200",
-      "reason": "cannot confirm EV < $1,000M for ANGX: EV=$950.7M with $65.1M of unexplained_liabilities (up to $1,015.8M)",
-      "transient": false
-    }
-  ]
+  "unresolved": []
 }
