@@ -15,9 +15,23 @@
     "shares_short": 5522016,
     "short_days_to_cover": 6.31,
     "short_as_of": "2026-11-30",
-    "as_of": "2026-12-18"
+    "as_of": "2026-12-21"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-18",
+      "reporter_name": "Saba Capital Management, L.P.",
+      "relationship": "10% Owner",
+      "transaction_date": "2026-12-17",
+      "code": "P",
+      "shares": 304236.0,
+      "price": 3.71,
+      "total_value": 1128715.56,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001510281-26-000558"
+    },
     {
       "date_filed": "2026-12-17",
       "reporter_name": "Saba Capital Management, L.P.",
@@ -566,7 +580,7 @@
     }
   ],
   "valuation": {
-    "share_price": 3.8608999252319336,
+    "share_price": 3.940000057220459,
     "shares_basic": 83902775,
     "shares_basic_as_of": "2026-11-05",
     "options": 0,
@@ -575,8 +589,8 @@
     "debt": 326378211,
     "debt_flag": null,
     "ttm_revenue": 95168075.0,
-    "mc_basic": 323940217.72425175,
-    "ev_basic": 397181851.72425175
+    "mc_basic": 330576938.3009553,
+    "ev_basic": 403818572.3009553
   },
   "financials": {
     "income_statement": {
@@ -1275,5 +1289,5 @@
       }
     }
   },
-  "last_updated": "2026-12-18T16:32:07+00:00"
+  "last_updated": "2026-12-21T11:34:20+00:00"
 }
