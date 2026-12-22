@@ -1,0 +1,132 @@
+{
+  "url_date": "2026-12-22",
+  "weekday": "Tuesday",
+  "filing_dates": [
+    "2026-12-21"
+  ],
+  "generated_at": "2026-12-22T11:33:00+00:00",
+  "tickers": [
+    {
+      "ticker": "XBP",
+      "name": "XBP Global Holdings, Inc.",
+      "total_value": 1456116.1631,
+      "ev_basic": 387058052.8698437,
+      "mc_basic": 36819052.86984372,
+      "insiders": [
+        {
+          "reporter_name": "Gates Capital Management, Inc.",
+          "relationship": "10% Owner",
+          "total_value": 1456116.1631,
+          "shares": 504869.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "BGDE",
+      "name": "Big Digital Energy, Inc.",
+      "total_value": 127788.89,
+      "ev_basic": 42639771.553405285,
+      "mc_basic": 16946799.553405285,
+      "insiders": [
+        {
+          "reporter_name": "Endeavor Blockchain, LLC",
+          "relationship": "10% Owner, Other (SEE REMARKS)",
+          "total_value": 127788.89,
+          "shares": 49100.0,
+          "txn_count": 3
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "MFM",
+      "name": "ABERDEEN MUNICIPAL INCOME FUND",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "LEO",
+      "name": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "DSM",
+      "name": "BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": null,
+      "name": "5C Lending Partners Corp.",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": "BPRE",
+      "name": "Bluerock Private Real Estate Fund",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "YSG",
+      "name": "Yatsen Holding Ltd",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "KNOP",
+      "name": "KNOT Offshore Partners LP",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": null,
+      "name": "Hamilton Lane Private Assets Fund",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": null,
+      "name": "Hamilton Lane Private Secondary Fund",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": null,
+      "name": "Hamilton Lane Credit Income Fund",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": null,
+      "name": "Hamilton Lane Private Infrastructure Fund",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": null,
+      "name": "Hamilton Lane Venture Capital & Growth Fund",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    }
+  ],
+  "unresolved": [
+    {
+      "ticker": "SJT",
+      "name": "SAN JUAN BASIN ROYALTY TRUST",
+      "cik": "319655",
+      "reason": "no companyfacts for CIK 319655",
+      "transient": false
+    },
+    {
+      "ticker": "CRT",
+      "name": "CROSS TIMBERS ROYALTY TRUST",
+      "cik": "881787",
+      "reason": "no companyfacts for CIK 881787",
+      "transient": false
+    }
+  ]
+}

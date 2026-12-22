@@ -5,7 +5,7 @@
   "description": "Big Digital Energy, Inc., a technology company, designs, develops, and operates digital infrastructure platforms in the United States. The company offers artificial intelligence and high-performance computing; digital asset colocation; and technology and information systems. The company was formerly known as Mawson Infrastructure Group Inc. and changed its name to Big Digital Energy, Inc. in April 2026. Big Digital Energy, Inc. is based in Midland, Pennsylvania.",
   "ownership": {
     "inst_pct": 0.08543,
-    "insider_pct": 0.4157,
+    "insider_pct": 0.42036998,
     "inst_count": 20,
     "analyst_count": 2,
     "rec_mean": 1.0,
@@ -15,9 +15,51 @@
     "shares_short": 200197,
     "short_days_to_cover": 1.78,
     "short_as_of": "2026-11-30",
-    "as_of": "2026-12-18"
+    "as_of": "2026-12-22"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-21",
+      "reporter_name": "Endeavor Blockchain, LLC",
+      "relationship": "10% Owner, Other (SEE REMARKS)",
+      "transaction_date": "2026-12-18",
+      "code": "P",
+      "shares": 8100.0,
+      "price": 2.2129,
+      "total_value": 17924.489999999998,
+      "security_title": "Common Shares",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0000912282-26-001711"
+    },
+    {
+      "date_filed": "2026-12-21",
+      "reporter_name": "Endeavor Blockchain, LLC",
+      "relationship": "10% Owner, Other (SEE REMARKS)",
+      "transaction_date": "2026-12-18",
+      "code": "P",
+      "shares": 40000.0,
+      "price": 2.7,
+      "total_value": 108000.0,
+      "security_title": "Common Shares",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0000912282-26-001711"
+    },
+    {
+      "date_filed": "2026-12-21",
+      "reporter_name": "Endeavor Blockchain, LLC",
+      "relationship": "10% Owner, Other (SEE REMARKS)",
+      "transaction_date": "2026-12-17",
+      "code": "P",
+      "shares": 1000.0,
+      "price": 1.8644,
+      "total_value": 1864.4,
+      "security_title": "Common Shares",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0000912282-26-001711"
+    },
     {
       "date_filed": "2026-12-17",
       "reporter_name": "Endeavor Blockchain, LLC",
@@ -2316,7 +2358,7 @@
     }
   ],
   "valuation": {
-    "share_price": 2.265000104904175,
+    "share_price": 2.640000104904175,
     "shares_basic": 6419242,
     "shares_basic_as_of": "2026-11-04",
     "options": 70000,
@@ -2325,8 +2367,8 @@
     "debt": 28771573,
     "debt_flag": null,
     "ttm_revenue": 22863254.0,
-    "mc_basic": 14539583.803405285,
-    "ev_basic": 40232555.803405285
+    "mc_basic": 16946799.553405285,
+    "ev_basic": 42639771.553405285
   },
   "financials": {
     "income_statement": {
@@ -3515,5 +3557,5 @@
       }
     }
   },
-  "last_updated": "2026-12-18T16:31:18+00:00"
+  "last_updated": "2026-12-22T11:33:19+00:00"
 }

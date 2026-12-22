@@ -8,16 +8,44 @@
     "insider_pct": 0.29152,
     "inst_count": 36,
     "analyst_count": 1,
-    "rec_mean": null,
-    "rec_key": null,
+    "rec_mean": 1.0,
+    "rec_key": "strong_buy",
     "target_mean": 5.0,
     "short_pct_float": 0.0022,
     "shares_short": 14366,
     "short_days_to_cover": 1.27,
     "short_as_of": "2026-11-30",
-    "as_of": "2026-12-10"
+    "as_of": "2026-12-22"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-21",
+      "reporter_name": "Gates Capital Management, Inc.",
+      "relationship": "10% Owner",
+      "transaction_date": "2026-12-21",
+      "code": "P",
+      "shares": 350000.0,
+      "price": 2.8993,
+      "total_value": 1014755.0000000001,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000902664-26-004924"
+    },
+    {
+      "date_filed": "2026-12-21",
+      "reporter_name": "Gates Capital Management, Inc.",
+      "relationship": "10% Owner",
+      "transaction_date": "2026-12-17",
+      "code": "P",
+      "shares": 154869.0,
+      "price": 2.8499,
+      "total_value": 441361.1631,
+      "security_title": "Common Stock, par value $0.0001 per share (\"Common Stock\")",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000902664-26-004924"
+    },
     {
       "date_filed": "2026-12-08",
       "reporter_name": "Gates Capital Management, Inc.",
@@ -650,7 +678,7 @@
     }
   ],
   "valuation": {
-    "share_price": 2.5199999809265137,
+    "share_price": 2.5899999141693115,
     "shares_basic": 14215851,
     "shares_basic_as_of": "2026-11-16",
     "options": 0,
@@ -663,8 +691,8 @@
       "concept": null
     },
     "ttm_revenue": 778185000.0,
-    "mc_basic": 35823944.24885416,
-    "ev_basic": 386062944.24885416
+    "mc_basic": 36819052.86984372,
+    "ev_basic": 387058052.8698437
   },
   "financials": {
     "income_statement": {
@@ -1910,5 +1938,5 @@
       }
     }
   },
-  "last_updated": "2026-12-10T16:57:34+00:00"
+  "last_updated": "2026-12-22T11:33:33+00:00"
 }
