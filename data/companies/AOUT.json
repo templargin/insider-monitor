@@ -8,8 +8,8 @@
     "insider_pct": 0.06376,
     "inst_count": 130,
     "analyst_count": 3,
-    "rec_mean": 1.0,
-    "rec_key": "strong_buy",
+    "rec_mean": null,
+    "rec_key": null,
     "target_mean": 21.0,
     "short_pct_float": 0.0184,
     "shares_short": 192977,
@@ -1000,7 +1000,7 @@
     }
   ],
   "valuation": {
-    "share_price": 16.780000686645508,
+    "share_price": 17.665000915527344,
     "shares_basic": 12674786,
     "shares_basic_as_of": "2026-11-27",
     "options": 0,
@@ -1009,8 +1009,8 @@
     "debt": null,
     "debt_flag": null,
     "ttm_revenue": 202810000.0,
-    "mc_basic": 212682917.78308487,
-    "ev_basic": 181535917.78308487
+    "mc_basic": 223900106.29411316,
+    "ev_basic": 192753106.29411316
   },
   "financials": {
     "income_statement": {
@@ -2196,5 +2196,5 @@
       }
     }
   },
-  "last_updated": "2026-12-23T11:33:15+00:00"
+  "last_updated": "2026-12-23T17:31:55+00:00"
 }

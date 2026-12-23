@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:32:51+00:00",
+  "generated_at": "2026-12-23T17:31:27+00:00",
   "entries": [
     {
       "url_date": "2026-08-13",
@@ -5464,7 +5464,7 @@
       "abandoned": false,
       "last_tried_date": "2026-12-23",
       "last_reason": "no companyfacts for CIK 319655",
-      "last_tried": "2026-12-23T11:30:42+00:00"
+      "last_tried": "2026-12-23T17:29:19+00:00"
     },
     {
       "url_date": "2026-12-22",
@@ -5540,14 +5540,14 @@
       "abandoned": false,
       "last_tried_date": "2026-12-23",
       "last_reason": "no companyfacts for CIK 881787",
-      "last_tried": "2026-12-23T11:30:42+00:00"
+      "last_tried": "2026-12-23T17:29:19+00:00"
     },
     {
       "url_date": "2026-12-23",
       "cik": "939930",
       "ticker": "PYYX",
       "name": "PYXUS INTERNATIONAL, INC.",
-      "reason": "cannot confirm EV < $1,000M for PYYX: EV=$408.9M with $898.3M of unexplained_liabilities (up to $1,307.2M)",
+      "reason": "cannot confirm EV < $1,000M for PYYX: EV=$408.4M with $898.3M of unexplained_liabilities (up to $1,306.7M)",
       "transient": false,
       "bucket_data": {
         "ticker": "PYYX",
@@ -5601,7 +5601,7 @@
         ]
       },
       "first_seen": "2026-12-23T11:32:51+00:00",
-      "attempts": 0,
+      "attempts": 1,
       "abandoned": false
     }
   ]
