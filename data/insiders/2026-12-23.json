@@ -1,0 +1,123 @@
+{
+  "url_date": "2026-12-23",
+  "weekday": "Wednesday",
+  "filing_dates": [
+    "2026-12-22"
+  ],
+  "generated_at": "2026-12-23T11:32:51+00:00",
+  "tickers": [
+    {
+      "ticker": "CMCT",
+      "name": "Creative Media & Community Trust Corp",
+      "total_value": 7661796.2387999995,
+      "ev_basic": 510014197.9887395,
+      "mc_basic": 19909197.98873949,
+      "insiders": [
+        {
+          "reporter_name": "RESSLER RICHARD S",
+          "relationship": "Director",
+          "total_value": 2553932.0796,
+          "shares": 438712.0,
+          "txn_count": 2
+        },
+        {
+          "reporter_name": "Shemesh Avraham",
+          "relationship": "Director",
+          "total_value": 2553932.0796,
+          "shares": 438712.0,
+          "txn_count": 2
+        },
+        {
+          "reporter_name": "Kuba Shaul",
+          "relationship": "Director",
+          "total_value": 2553932.0796,
+          "shares": 438712.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "PYXS",
+      "name": "Pyxis Oncology, Inc.",
+      "total_value": 319614.36,
+      "ev_basic": 244928329.27464485,
+      "mc_basic": 248784329.27464485,
+      "insiders": [
+        {
+          "reporter_name": "GordonMD Global Investments LP",
+          "relationship": "10% Owner",
+          "total_value": 319614.36,
+          "shares": 153761.0,
+          "txn_count": 3
+        }
+      ]
+    },
+    {
+      "ticker": "JUSH",
+      "name": "Jushi Holdings Inc.",
+      "total_value": 175708.0,
+      "ev_basic": 313758023.44815755,
+      "mc_basic": 51325023.44815752,
+      "insiders": [
+        {
+          "reporter_name": "Cacioppo James",
+          "relationship": "Director, Officer (Chief Executive Officer), 10% Owner",
+          "total_value": 175708.0,
+          "shares": 675800.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "AOUT",
+      "name": "American Outdoor Brands, Inc.",
+      "total_value": 167399.99999999997,
+      "ev_basic": 181535917.78308487,
+      "mc_basic": 212682917.78308487,
+      "insiders": [
+        {
+          "reporter_name": "Gluchowski Gregory J. Jr.",
+          "relationship": "Director",
+          "total_value": 167399.99999999997,
+          "shares": 10000.0,
+          "txn_count": 1
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "LEO",
+      "name": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "LX",
+      "name": "LexinFintech Holdings Ltd.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "BORR",
+      "name": "Borr Drilling Ltd",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "PSUS",
+      "name": "Pershing Square USA, Ltd.",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    }
+  ],
+  "unresolved": [
+    {
+      "ticker": "PYYX",
+      "name": "PYXUS INTERNATIONAL, INC.",
+      "cik": "939930",
+      "reason": "cannot confirm EV < $1,000M for PYYX: EV=$408.9M with $898.3M of unexplained_liabilities (up to $1,307.2M)",
+      "transient": false
+    }
+  ]
+}

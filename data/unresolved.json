@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:40:52+00:00",
+  "generated_at": "2026-12-23T11:32:51+00:00",
   "entries": [
     {
       "url_date": "2026-08-13",
@@ -5460,8 +5460,11 @@
         ]
       },
       "first_seen": "2026-12-22T11:33:00+00:00",
-      "attempts": 1,
-      "abandoned": false
+      "attempts": 2,
+      "abandoned": false,
+      "last_tried_date": "2026-12-23",
+      "last_reason": "no companyfacts for CIK 319655",
+      "last_tried": "2026-12-23T11:30:42+00:00"
     },
     {
       "url_date": "2026-12-22",
@@ -5533,7 +5536,72 @@
         ]
       },
       "first_seen": "2026-12-22T11:33:00+00:00",
-      "attempts": 1,
+      "attempts": 2,
+      "abandoned": false,
+      "last_tried_date": "2026-12-23",
+      "last_reason": "no companyfacts for CIK 881787",
+      "last_tried": "2026-12-23T11:30:42+00:00"
+    },
+    {
+      "url_date": "2026-12-23",
+      "cik": "939930",
+      "ticker": "PYYX",
+      "name": "PYXUS INTERNATIONAL, INC.",
+      "reason": "cannot confirm EV < $1,000M for PYYX: EV=$408.9M with $898.3M of unexplained_liabilities (up to $1,307.2M)",
+      "transient": false,
+      "bucket_data": {
+        "ticker": "PYYX",
+        "name": "PYXUS INTERNATIONAL, INC.",
+        "by_reporter": {
+          "1313756": {
+            "reporter_cik": "1313756",
+            "reporter_name": "Owl Creek Asset Management, L.P.",
+            "relationship": "10% Owner",
+            "total_value": 1738031.71,
+            "shares": 1109081.0,
+            "txn_count": 2
+          }
+        },
+        "filings": [
+          {
+            "form_meta": {
+              "reporter_name": "Owl Creek Asset Management, L.P.",
+              "reporter_cik": "1313756",
+              "relationship": "10% Owner",
+              "issuer_cik": "939930",
+              "issuer_ticker": "PYYX",
+              "issuer_name": "PYXUS INTERNATIONAL, INC."
+            },
+            "purchase_txns": [
+              {
+                "table": "nonDerivative",
+                "security_title": "Common Stock, no par value (\"Common Stock\")",
+                "transaction_date": "2026-12-18",
+                "code": "P",
+                "shares": 161273.0,
+                "price": 1.55,
+                "total_value": 249973.15,
+                "ownership": "I",
+                "ad_code": "A"
+              },
+              {
+                "table": "nonDerivative",
+                "security_title": "Common Stock",
+                "transaction_date": "2026-12-18",
+                "code": "P",
+                "shares": 947808.0,
+                "price": 1.57,
+                "total_value": 1488058.56,
+                "ownership": "I",
+                "ad_code": "A"
+              }
+            ],
+            "value": 1738031.71
+          }
+        ]
+      },
+      "first_seen": "2026-12-23T11:32:51+00:00",
+      "attempts": 0,
       "abandoned": false
     }
   ]

@@ -15,9 +15,93 @@
     "shares_short": null,
     "short_days_to_cover": null,
     "short_as_of": null,
-    "as_of": "2026-12-18"
+    "as_of": "2026-12-23"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-22",
+      "reporter_name": "Cacioppo James",
+      "relationship": "Director, Officer (Chief Executive Officer), 10% Owner",
+      "transaction_date": "2026-12-22",
+      "code": "P",
+      "shares": 675800.0,
+      "price": 0.26,
+      "total_value": 175708.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001628280-26-080993"
+    },
+    {
+      "date_filed": "2026-12-22",
+      "reporter_name": "Cacioppo James",
+      "relationship": "Director, Officer (Chief Executive Officer), 10% Owner",
+      "transaction_date": "2026-12-21",
+      "code": "A",
+      "shares": 3000000.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-080993"
+    },
+    {
+      "date_filed": "2026-12-22",
+      "reporter_name": "MOSIER MICHELLE O",
+      "relationship": "Officer (Chief Financial Officer)",
+      "transaction_date": "2026-12-21",
+      "code": "P",
+      "shares": 100000.0,
+      "price": 0.26,
+      "total_value": 26000.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-080991"
+    },
+    {
+      "date_filed": "2026-12-22",
+      "reporter_name": "MOSIER MICHELLE O",
+      "relationship": "Officer (Chief Financial Officer)",
+      "transaction_date": "2026-12-21",
+      "code": "A",
+      "shares": 350000.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-080991"
+    },
+    {
+      "date_filed": "2026-12-22",
+      "reporter_name": "Barack Louis Jon",
+      "relationship": "Officer (President)",
+      "transaction_date": "2026-12-21",
+      "code": "P",
+      "shares": 60000.0,
+      "price": 0.27,
+      "total_value": 16200.000000000002,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "D",
+      "accession": "0001628280-26-080989"
+    },
+    {
+      "date_filed": "2026-12-22",
+      "reporter_name": "Barack Louis Jon",
+      "relationship": "Officer (President)",
+      "transaction_date": "2026-12-21",
+      "code": "A",
+      "shares": 500000.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-080989"
+    },
     {
       "date_filed": "2026-12-17",
       "reporter_name": "Cacioppo James",
@@ -566,7 +650,7 @@
     }
   ],
   "valuation": {
-    "share_price": 0.4009999930858612,
+    "share_price": 0.25699999928474426,
     "shares_basic": 199708263,
     "shares_basic_as_of": "2026-10-22",
     "options": 27021252,
@@ -579,8 +663,8 @@
       "concept": null
     },
     "ttm_revenue": 276542000.0,
-    "mc_basic": 80083012.08218935,
-    "ev_basic": 342516012.0821893
+    "mc_basic": 51325023.44815752,
+    "ev_basic": 313758023.44815755
   },
   "financials": {
     "income_statement": {
@@ -1850,5 +1934,5 @@
       }
     }
   },
-  "last_updated": "2026-12-18T16:33:08+00:00"
+  "last_updated": "2026-12-23T11:33:03+00:00"
 }
