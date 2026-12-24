@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:31:27+00:00",
+  "generated_at": "2026-12-24T11:32:13+00:00",
   "entries": [
     {
       "url_date": "2026-08-13",
@@ -5460,11 +5460,11 @@
         ]
       },
       "first_seen": "2026-12-22T11:33:00+00:00",
-      "attempts": 2,
-      "abandoned": false,
-      "last_tried_date": "2026-12-23",
+      "attempts": 3,
+      "abandoned": true,
+      "last_tried_date": "2026-12-24",
       "last_reason": "no companyfacts for CIK 319655",
-      "last_tried": "2026-12-23T17:29:19+00:00"
+      "last_tried": "2026-12-24T11:30:35+00:00"
     },
     {
       "url_date": "2026-12-22",
@@ -5536,11 +5536,11 @@
         ]
       },
       "first_seen": "2026-12-22T11:33:00+00:00",
-      "attempts": 2,
-      "abandoned": false,
-      "last_tried_date": "2026-12-23",
+      "attempts": 3,
+      "abandoned": true,
+      "last_tried_date": "2026-12-24",
       "last_reason": "no companyfacts for CIK 881787",
-      "last_tried": "2026-12-23T17:29:19+00:00"
+      "last_tried": "2026-12-24T11:30:35+00:00"
     },
     {
       "url_date": "2026-12-23",
@@ -5601,7 +5601,134 @@
         ]
       },
       "first_seen": "2026-12-23T11:32:51+00:00",
-      "attempts": 1,
+      "attempts": 2,
+      "abandoned": false,
+      "last_tried_date": "2026-12-24",
+      "last_reason": "cannot confirm EV < $1,000M for PYYX: EV=$406.4M with $898.3M of unexplained_liabilities (up to $1,304.7M)",
+      "last_tried": "2026-12-24T11:30:36+00:00"
+    },
+    {
+      "url_date": "2026-12-24",
+      "cik": "319655",
+      "ticker": "SJT",
+      "name": "SAN JUAN BASIN ROYALTY TRUST",
+      "reason": "no companyfacts for CIK 319655",
+      "transient": false,
+      "bucket_data": {
+        "ticker": "SJT",
+        "name": "SAN JUAN BASIN ROYALTY TRUST",
+        "by_reporter": {
+          "1168602": {
+            "reporter_cik": "1168602",
+            "reporter_name": "OLIVER ERIC L",
+            "relationship": "10% Owner",
+            "total_value": 231525.51,
+            "shares": 47163.0,
+            "txn_count": 2
+          }
+        },
+        "filings": [
+          {
+            "form_meta": {
+              "reporter_name": "OLIVER ERIC L",
+              "reporter_cik": "1168602",
+              "relationship": "10% Owner",
+              "issuer_cik": "319655",
+              "issuer_ticker": "SJT",
+              "issuer_name": "SAN JUAN BASIN ROYALTY TRUST"
+            },
+            "purchase_txns": [
+              {
+                "table": "nonDerivative",
+                "security_title": "Units of Beneficial Interest",
+                "transaction_date": "2026-12-21",
+                "code": "P",
+                "shares": 36624.0,
+                "price": 4.88,
+                "total_value": 178725.12,
+                "ownership": "I",
+                "ad_code": "A"
+              },
+              {
+                "table": "nonDerivative",
+                "security_title": "Units of Beneficial Interest",
+                "transaction_date": "2026-12-22",
+                "code": "P",
+                "shares": 10539.0,
+                "price": 5.01,
+                "total_value": 52800.39,
+                "ownership": "I",
+                "ad_code": "A"
+              }
+            ],
+            "value": 231525.51
+          }
+        ]
+      },
+      "first_seen": "2026-12-24T11:32:13+00:00",
+      "attempts": 0,
+      "abandoned": false
+    },
+    {
+      "url_date": "2026-12-24",
+      "cik": "881787",
+      "ticker": "CRT",
+      "name": "CROSS TIMBERS ROYALTY TRUST",
+      "reason": "no companyfacts for CIK 881787",
+      "transient": false,
+      "bucket_data": {
+        "ticker": "CRT",
+        "name": "CROSS TIMBERS ROYALTY TRUST",
+        "by_reporter": {
+          "1168602": {
+            "reporter_cik": "1168602",
+            "reporter_name": "OLIVER ERIC L",
+            "relationship": "10% Owner",
+            "total_value": 129929.68,
+            "shares": 9272.0,
+            "txn_count": 2
+          }
+        },
+        "filings": [
+          {
+            "form_meta": {
+              "reporter_name": "OLIVER ERIC L",
+              "reporter_cik": "1168602",
+              "relationship": "10% Owner",
+              "issuer_cik": "881787",
+              "issuer_ticker": "CRT",
+              "issuer_name": "CROSS TIMBERS ROYALTY TRUST"
+            },
+            "purchase_txns": [
+              {
+                "table": "nonDerivative",
+                "security_title": "Units of Beneficial Interest",
+                "transaction_date": "2026-12-21",
+                "code": "P",
+                "shares": 3240.0,
+                "price": 13.87,
+                "total_value": 44938.799999999996,
+                "ownership": "I",
+                "ad_code": "A"
+              },
+              {
+                "table": "nonDerivative",
+                "security_title": "Units of Beneficial Interest",
+                "transaction_date": "2026-12-22",
+                "code": "P",
+                "shares": 6032.0,
+                "price": 14.09,
+                "total_value": 84990.88,
+                "ownership": "I",
+                "ad_code": "A"
+              }
+            ],
+            "value": 129929.68
+          }
+        ]
+      },
+      "first_seen": "2026-12-24T11:32:13+00:00",
+      "attempts": 0,
       "abandoned": false
     }
   ]

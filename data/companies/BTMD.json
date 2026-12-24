@@ -4,20 +4,412 @@
   "name": "biote Corp.",
   "description": "biote Corp. operates in practice-building business within the hormone optimization space. It trains physicians and nurse practitioners in hormone optimization using bioidentical hormone replacement pellet therapy in men and women experiencing hormonal imbalance. The company offers Biote Method, a comprehensive end-to-end practice building platform that provides Biote-certified practitioners with the components developed for practitioners in the hormone optimization space comprising Biote Method education, training, and certification; practice management software that allows Biote-certified practitioners to order, track, and manage hormone optimization product inventory and meet other administrative requirements; inventory management software to facilitate ordering and inventory control; and information regarding available hormone replacement therapy products, as well as digital and point-of-care marketing support. It also sells dietary supplements under the Biote brand; and sterile pellet insertion kits that is used with hormone optimization therapies for male and female patients. The company was founded in 2012 and is headquartered in Irving, Texas.",
   "ownership": {
-    "inst_pct": 0.59776,
-    "insider_pct": 0.10987,
-    "inst_count": 120,
-    "analyst_count": 5,
-    "rec_mean": 1.4,
-    "rec_key": "strong_buy",
-    "target_mean": 2.612,
-    "short_pct_float": 0.024500001,
-    "shares_short": 538647,
-    "short_days_to_cover": 2.43,
-    "short_as_of": "2026-07-30",
-    "as_of": "2026-08-13"
+    "inst_pct": 0.51348,
+    "insider_pct": 0.19850999,
+    "inst_count": 75,
+    "analyst_count": 4,
+    "rec_mean": null,
+    "rec_key": null,
+    "target_mean": 2.48,
+    "short_pct_float": 0.038900003,
+    "shares_short": 727634,
+    "short_days_to_cover": 8.42,
+    "short_as_of": "2026-11-30",
+    "as_of": "2026-12-24"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-09-25",
+      "code": "P",
+      "shares": 1729.0,
+      "price": 5.65,
+      "total_value": 9768.85,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-09-25",
+      "code": "P",
+      "shares": 309.0,
+      "price": 5.65,
+      "total_value": 1745.8500000000001,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-09-24",
+      "code": "P",
+      "shares": 26919.0,
+      "price": 5.86,
+      "total_value": 157745.34,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-09-24",
+      "code": "P",
+      "shares": 4812.0,
+      "price": 5.86,
+      "total_value": 28198.320000000003,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-09-23",
+      "code": "P",
+      "shares": 286356.0,
+      "price": 6.03,
+      "total_value": 1726726.6800000002,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-09-23",
+      "code": "P",
+      "shares": 51182.0,
+      "price": 6.03,
+      "total_value": 308627.46,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-09-19",
+      "code": "P",
+      "shares": 12477.0,
+      "price": 6.11,
+      "total_value": 76234.47,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-09-19",
+      "code": "P",
+      "shares": 2230.0,
+      "price": 6.11,
+      "total_value": 13625.300000000001,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-09-17",
+      "code": "P",
+      "shares": 34490.0,
+      "price": 6.01,
+      "total_value": 207284.9,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-09-17",
+      "code": "P",
+      "shares": 6164.0,
+      "price": 6.01,
+      "total_value": 37045.64,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-09-16",
+      "code": "P",
+      "shares": 30600.0,
+      "price": 5.9,
+      "total_value": 180540.0,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-09-09",
+      "code": "P",
+      "shares": 59838.0,
+      "price": 6.23,
+      "total_value": 372790.74000000005,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-09-06",
+      "code": "P",
+      "shares": 35000.0,
+      "price": 6.21,
+      "total_value": 217350.0,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-09-05",
+      "code": "P",
+      "shares": 22500.0,
+      "price": 6.18,
+      "total_value": 139050.0,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-09-04",
+      "code": "P",
+      "shares": 55400.0,
+      "price": 6.09,
+      "total_value": 337386.0,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-08-30",
+      "code": "P",
+      "shares": 25000.0,
+      "price": 6.23,
+      "total_value": 155750.0,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-08-29",
+      "code": "P",
+      "shares": 32500.0,
+      "price": 6.25,
+      "total_value": 203125.0,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-08-28",
+      "code": "P",
+      "shares": 75000.0,
+      "price": 6.11,
+      "total_value": 458250.0,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-08-27",
+      "code": "P",
+      "shares": 39312.0,
+      "price": 6.06,
+      "total_value": 238230.71999999997,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-08-26",
+      "code": "P",
+      "shares": 39699.0,
+      "price": 6.08,
+      "total_value": 241369.92,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-08-23",
+      "code": "P",
+      "shares": 2000.0,
+      "price": 5.94,
+      "total_value": 11880.0,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-08-22",
+      "code": "P",
+      "shares": 72538.0,
+      "price": 5.75,
+      "total_value": 417093.5,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-08-12",
+      "code": "S",
+      "shares": -80985.0,
+      "price": 5.35,
+      "total_value": -433269.75,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-08-12",
+      "code": "S",
+      "shares": -20126.0,
+      "price": 5.35,
+      "total_value": -107674.09999999999,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-08-09",
+      "code": "S",
+      "shares": -20776.0,
+      "price": 5.7,
+      "total_value": -118423.2,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-08-09",
+      "code": "S",
+      "shares": -5164.0,
+      "price": 5.7,
+      "total_value": -29434.8,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-08-08",
+      "code": "S",
+      "shares": -6041.0,
+      "price": 6.94,
+      "total_value": -41924.54,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "325 CAPITAL LLC",
+      "relationship": "10% Owner",
+      "transaction_date": "2024-08-08",
+      "code": "S",
+      "shares": -1502.0,
+      "price": 6.94,
+      "total_value": -10423.880000000001,
+      "security_title": "Class A common stock, par value $0.0001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000921895-26-003390"
+    },
     {
       "date_filed": "2026-08-12",
       "reporter_name": "Beer Marc D",
@@ -871,34 +1263,20 @@
       "table": "derivative",
       "ownership": "D",
       "accession": "0001562180-25-001879"
-    },
-    {
-      "date_filed": "2024-09-11",
-      "reporter_name": "Peterson Robert Charles",
-      "relationship": "Officer (Chief Financial Officer)",
-      "transaction_date": "2024-09-09",
-      "code": "S",
-      "shares": -32874.0,
-      "price": 6.2009,
-      "total_value": -203848.3866,
-      "security_title": "Class A Common Stock",
-      "table": "nonDerivative",
-      "ownership": "D",
-      "accession": "0001562180-24-006766"
     }
   ],
   "valuation": {
-    "share_price": 1.4199999570846558,
-    "shares_basic": 35927468.0,
-    "shares_basic_as_of": "2026-08-05",
+    "share_price": 0.7149999737739563,
+    "shares_basic": 35877468.0,
+    "shares_basic_as_of": "2026-11-04",
     "options": 10525016,
     "warrants": 0,
-    "cash": 11168000,
-    "debt": 125000000,
+    "cash": 8851000,
+    "debt": 124219000,
     "debt_flag": null,
-    "ttm_revenue": 183531000.0,
-    "mc_basic": 51017003.01816034,
-    "ev_basic": 164849003.01816034
+    "ttm_revenue": 178909000.0,
+    "mc_basic": 25652388.679075956,
+    "ev_basic": 141020388.67907596
   },
   "financials": {
     "income_statement": {
@@ -933,47 +1311,47 @@
           "Basic Avg Shares"
         ],
         "periods": [
+          "9/30/26",
           "6/30/26",
           "3/31/26",
-          "12/31/25",
-          "9/30/25"
+          "12/31/25"
         ],
         "data": [
           [
+            43334000,
             44232000,
             44935000,
-            46408000,
-            47956000
+            46408000
           ],
           [
+            -9.638001501376262,
             -9.477518776988724,
             -8.280943827563684,
-            -6.874824417064655,
-            -6.671337381286003
+            -6.874824417064655
           ],
           [
+            14003000,
             15314000,
             13982000,
-            14835000,
-            13538000
+            14835000
           ],
           [
+            29331000,
             28918000,
             30953000,
-            31573000,
-            34418000
+            31573000
           ],
           [
+            -14.780056946946365,
             -17.34880530467589,
             -14.922214281787697,
-            -11.794943427853052,
-            -4.675123248213593
+            -11.794943427853052
           ],
           [
+            67.68588175566529,
             65.37800687285224,
             68.88394347390675,
-            68.03352870194794,
-            71.76995579281008
+            68.03352870194794
           ],
           [
             null,
@@ -982,16 +1360,16 @@
             null
           ],
           [
+            26844000,
             32426000,
             27787000,
-            24744000,
-            26151000
+            24744000
           ],
           [
+            26844000,
             32426000,
             27787000,
-            24744000,
-            26151000
+            24744000
           ],
           [
             null,
@@ -1000,34 +1378,34 @@
             null
           ],
           [
+            2487000,
             -3508000,
             3166000,
-            6829000,
-            8267000
+            6829000
           ],
           [
+            -69.91653562356356,
             -132.58708778448676,
             -67.32714138286893,
-            146.80159016985905,
-            -32.14871963230466
+            146.80159016985905
           ],
           [
+            5.739142474731158,
             -7.9309097485983,
             7.045732725047291,
-            14.715135321496295,
-            17.238718825590123
+            14.715135321496295
           ],
           [
+            3515000,
             -2545000,
             4146000,
-            7780000,
-            9219000
+            7780000
           ],
           [
+            8.111413670558914,
             -5.753752939048653,
             9.226660732168687,
-            16.764350973970004,
-            19.223871882559013
+            16.764350973970004
           ],
           [
             null,
@@ -1036,40 +1414,40 @@
             null
           ],
           [
+            -1122000,
             -3624000,
             null,
-            -1226000,
-            null
+            -1226000
           ],
           [
+            1365000,
             -7132000,
             3338000,
-            5603000,
-            8451000
+            5603000
           ],
           [
+            796000,
             296000,
             662000,
-            2986000,
-            -765000
+            2986000
           ],
           [
+            569000,
             -7428000,
             2676000,
-            2617000,
-            9216000
+            2617000
           ],
           [
+            407000,
             -6563000,
             2277000,
-            1954000,
-            8188000
+            1954000
           ],
           [
+            1.3130567222042737,
             -16.793271839392297,
             5.955268721486592,
-            5.639113945871402,
-            19.21761614813579
+            5.639113945871402
           ],
           [
             null,
@@ -1078,28 +1456,28 @@
             null
           ],
           [
+            0.01,
             -0.23,
             0.06,
-            0.05999999999999994,
-            0.22
+            0.05999999999999994
           ],
           [
+            0.01,
             -0.23,
             0.07,
-            0.05999999999999994,
-            0.26
+            0.05999999999999994
           ],
           [
+            27415624,
             28626136,
             35995490,
-            null,
-            36708867
+            null
           ],
           [
+            27146831,
             28626136,
             30646356,
-            null,
-            31331973
+            null
           ]
         ]
       },
@@ -1142,42 +1520,42 @@
         ],
         "data": [
           [
-            183531000,
+            178909000,
             192219000,
             197191000,
             185360000,
             164957000
           ],
           [
-            -4.519844552307524,
+            -6.9243935302961725,
             -2.521413249083376,
             6.382714717306862,
             12.368677897876417,
             null
           ],
           [
-            57669000,
+            58134000,
             54858000,
             58130000,
             57877000,
             54575000
           ],
           [
-            125862000,
+            120775000,
             137361000,
             139061000,
             127483000,
             110382000
           ],
           [
-            -8.371371786751698,
+            -12.074751931043018,
             -1.2224850964684564,
             9.081995246425013,
             15.492562193111196,
             null
           ],
           [
-            68.57806038216977,
+            67.50638592804162,
             71.46067766453889,
             70.52096698125168,
             68.77589555459646,
@@ -1191,14 +1569,14 @@
             null
           ],
           [
-            111108000,
+            111801000,
             101810000,
             107450000,
             98826000,
             171104000
           ],
           [
-            111108000,
+            111801000,
             101810000,
             107450000,
             98826000,
@@ -1212,35 +1590,35 @@
             null
           ],
           [
-            14754000,
+            8974000,
             35551000,
             31611000,
             28657000,
             -60722000
           ],
           [
-            -58.49905769176676,
+            -74.75739079069506,
             12.464015690740565,
             10.308127159158321,
             147.19376832120153,
             null
           ],
           [
-            8.03896889353842,
+            5.015957833311907,
             18.49504991702173,
             16.03065048607695,
             15.460185584807942,
             -36.81080524015349
           ],
           [
-            18600000,
+            12896000,
             39221000,
             35185000,
             31651000,
             -58523000
           ],
           [
-            10.134527681971983,
+            7.208133743970398,
             20.404330477216092,
             17.843106429806635,
             17.075420802762192,
@@ -1254,42 +1632,42 @@
             null
           ],
           [
-            -4494000,
+            -5800000,
             2033000,
             -30595000,
             -28780000,
             62434000
           ],
           [
-            10260000,
+            3174000,
             37584000,
             1016000,
             -123000,
             1712000
           ],
           [
-            3179000,
+            4740000,
             5987000,
             970000,
             2682000,
             388000
           ],
           [
-            7081000,
+            -1566000,
             31597000,
             46000,
             -2805000,
             1324000
           ],
           [
-            5856000,
+            -1925000,
             27045000,
             3157000,
             3316000,
             -969000
           ],
           [
-            3.8582037911851406,
+            -0.8753053228177453,
             16.438021215384534,
             0.023327636656845393,
             -1.5132714717306863,
@@ -1303,28 +1681,28 @@
             null
           ],
           [
-            0.10999999999999993,
+            -0.10000000000000007,
             0.74,
             0.09,
             0.13,
             -0.12
           ],
           [
-            0.15999999999999995,
+            -0.09000000000000007,
             0.86,
             0.09,
             0.13,
             -0.12
           ],
           [
-            28626136,
+            27415624,
             36666766,
             34270809,
             25709343,
             8059371
           ],
           [
-            28626136,
+            27146831,
             31283245,
             34270809,
             25709343,
@@ -1363,41 +1741,41 @@
           "Total Equity"
         ],
         "periods": [
+          "9/30/26",
           "6/30/26",
           "3/31/26",
-          "12/31/25",
-          "9/30/25"
+          "12/31/25"
         ],
         "data": [
           [
+            8851000,
             11168000,
             5320000,
-            24123000,
-            28048000
+            24123000
           ],
           [
+            7285000,
             7810000,
             7397000,
-            6868000,
-            7972000
+            6868000
           ],
           [
+            17765000,
             18331000,
             19881000,
-            19064000,
-            16446000
+            19064000
           ],
           [
+            7863000,
             5731000,
             3758000,
-            4615000,
-            4657000
+            4615000
           ],
           [
+            41764000,
             43040000,
             36356000,
-            54670000,
-            57123000
+            54670000
           ],
           [
             null,
@@ -1406,16 +1784,16 @@
             null
           ],
           [
+            14956000,
             12847000,
             10701000,
-            10753000,
-            10063000
+            10753000
           ],
           [
+            7344000,
             6846000,
             2558000,
-            2701000,
-            2841000
+            2701000
           ],
           [
             5833000,
@@ -1424,22 +1802,22 @@
             5833000
           ],
           [
+            3340000,
             3649000,
             3957000,
-            4266000,
-            4574000
+            4266000
           ],
           [
+            28459000,
             29484000,
             29627000,
-            29390000,
-            30890000
+            29390000
           ],
           [
+            101696000,
             101699000,
             89032000,
-            107613000,
-            111324000
+            107613000
           ],
           [
             null,
@@ -1448,58 +1826,58 @@
             null
           ],
           [
+            7741000,
             6576000,
             8236000,
-            6826000,
-            4359000
+            6826000
           ],
           [
             3125000,
-            6250000,
+            3125000,
             6250000,
             6250000
           ],
           [
+            778000,
             705000,
             610000,
-            592000,
-            574000
+            592000
           ],
           [
+            18860000,
             19694000,
             13130000,
-            31323000,
-            45125000
+            31323000
           ],
           [
+            30504000,
             30100000,
             28226000,
-            44991000,
-            56308000
+            44991000
           ],
           [
+            116947000,
             118377000,
             94425000,
-            95782000,
-            97130000
+            95782000
           ],
           [
+            6975000,
             6433000,
             2137000,
-            2298000,
-            2452000
+            2298000
           ],
           [
+            4868000,
             4981000,
             12199000,
-            14939000,
-            20901000
+            14939000
           ],
           [
+            159294000,
             159891000,
             136987000,
-            158010000,
-            176791000
+            158010000
           ],
           [
             null,
@@ -1508,16 +1886,16 @@
             null
           ],
           [
+            -49135000,
             -50941000,
             -46032000,
-            -49549000,
-            -63760000
+            -49549000
           ],
           [
+            -57598000,
             -58192000,
             -47955000,
-            -50397000,
-            -65467000
+            -50397000
           ]
         ]
       },
@@ -1558,35 +1936,35 @@
         ],
         "data": [
           [
-            11168000,
+            8851000,
             24123000,
             39342000,
             89002000,
             79231000
           ],
           [
-            7810000,
+            7285000,
             6868000,
             7631000,
             6809000,
             6948000
           ],
           [
-            18331000,
+            17765000,
             19064000,
             14845000,
             17307000,
             11183000
           ],
           [
-            5731000,
+            7863000,
             4615000,
             6309000,
             9225000,
             3816000
           ],
           [
-            43040000,
+            41764000,
             54670000,
             68127000,
             122343000,
@@ -1600,14 +1978,14 @@
             null
           ],
           [
-            12847000,
+            14956000,
             10753000,
             6973000,
             1218000,
             1504000
           ],
           [
-            6846000,
+            7344000,
             2701000,
             3246000,
             1877000,
@@ -1621,21 +1999,21 @@
             null
           ],
           [
-            3649000,
+            3340000,
             4266000,
             5500000,
             0,
             null
           ],
           [
-            29484000,
+            28459000,
             29390000,
             32691000,
             29857000,
             6911000
           ],
           [
-            101699000,
+            101696000,
             107613000,
             122370000,
             155295000,
@@ -1649,7 +2027,7 @@
             null
           ],
           [
-            6576000,
+            7741000,
             6826000,
             5813000,
             4155000,
@@ -1663,49 +2041,49 @@
             6250000
           ],
           [
-            705000,
+            778000,
             592000,
             523000,
             311000,
             165000
           ],
           [
-            19694000,
+            18860000,
             31323000,
             38928000,
             11499000,
             8239000
           ],
           [
-            30100000,
+            30504000,
             44991000,
             51514000,
             22215000,
             18766000
           ],
           [
-            118377000,
+            116947000,
             95782000,
             101199000,
             106630000,
             112086000
           ],
           [
-            6433000,
+            6975000,
             2298000,
             2890000,
             1680000,
             1927000
           ],
           [
-            4981000,
+            4868000,
             14939000,
             68967000,
             61316000,
             37140000
           ],
           [
-            159891000,
+            159294000,
             158010000,
             224570000,
             191841000,
@@ -1719,14 +2097,14 @@
             null
           ],
           [
-            -50941000,
+            -49135000,
             -49549000,
             -100297000,
             -29391000,
             -44460000
           ],
           [
-            -58192000,
+            -57598000,
             -50397000,
             -102200000,
             -36546000,
@@ -1756,41 +2134,41 @@
           "Free Cash Flow"
         ],
         "periods": [
+          "9/30/26",
           "6/30/26",
           "3/31/26",
-          "12/31/25",
-          "9/30/25"
+          "12/31/25"
         ],
         "data": [
           [
+            569000,
             -7428000,
             2676000,
-            2617000,
-            9216000
+            2617000
           ],
           [
+            1028000,
             963000,
             980000,
-            951000,
-            952000
+            951000
           ],
           [
+            1342000,
             1970000,
             1758000,
-            2198000,
-            2410000
+            2198000
           ],
           [
+            747000,
             3319000,
             -1512000,
-            1803000,
-            1494000
+            1803000
           ],
           [
+            3686000,
             -1176000,
             3902000,
-            7569000,
-            14072000
+            7569000
           ],
           [
             null,
@@ -1799,22 +2177,22 @@
             null
           ],
           [
+            -2577000,
             -2557000,
             -362000,
-            -1077000,
-            -499000
+            -1077000
           ],
           [
+            null,
             null,
             -806000,
-            -1287000,
-            null
+            -1287000
           ],
           [
+            -3029000,
             -2624000,
             -1168000,
-            -2364000,
-            -690000
+            -2364000
           ],
           [
             null,
@@ -1823,28 +2201,28 @@
             null
           ],
           [
+            -1362000,
             -4792000,
             -1071000,
-            0,
-            null
+            0
           ],
           [
+            -8000,
             -616000,
             -405000,
-            -138000,
-            -8000
+            -138000
           ],
           [
+            -1600000,
             15054000,
             -20063000,
-            -8993000,
-            -4927000
+            -8993000
           ],
           [
+            -2970000,
             9646000,
             -21539000,
-            -9131000,
-            -4935000
+            -9131000
           ],
           [
             null,
@@ -1853,10 +2231,10 @@
             null
           ],
           [
+            1109000,
             -3733000,
             3540000,
-            6492000,
-            13573000
+            6492000
           ]
         ]
       },
@@ -1889,35 +2267,35 @@
         ],
         "data": [
           [
-            7081000,
+            -1566000,
             31597000,
             46000,
             -2805000,
             1324000
           ],
           [
-            3846000,
+            3922000,
             3670000,
             3574000,
             2994000,
             2199000
           ],
           [
-            8336000,
+            7268000,
             8921000,
             8735000,
             9057000,
             82180000
           ],
           [
-            5104000,
+            4357000,
             -8994000,
             32888000,
             17637000,
             -94860000
           ],
           [
-            24367000,
+            13981000,
             35194000,
             45243000,
             26883000,
@@ -1931,7 +2309,7 @@
             null
           ],
           [
-            -4495000,
+            -6573000,
             -5015000,
             -6430000,
             -359000,
@@ -1945,14 +2323,14 @@
             null
           ],
           [
-            -2351000,
+            -2612000,
             -1849000,
             -526000,
             -2354000,
             -1505000
           ],
           [
-            -6846000,
+            -9185000,
             -6864000,
             -18798000,
             -2713000,
@@ -1966,7 +2344,7 @@
             null
           ],
           [
-            null,
+            -7225000,
             -3365000,
             -5599000,
             null,
@@ -1980,14 +2358,14 @@
             -12886000
           ],
           [
-            -24792000,
+            -15602000,
             -38463000,
             -65740000,
             -5686000,
             76346000
           ],
           [
-            -25959000,
+            -23994000,
             -43555000,
             -76083000,
             -14380000,
@@ -2001,7 +2379,7 @@
             null
           ],
           [
-            19872000,
+            7408000,
             30179000,
             38813000,
             26524000,
@@ -2023,59 +2401,59 @@
           "ROA %"
         ],
         "periods": [
+          "9/30/26",
           "6/30/26",
           "3/31/26",
-          "12/31/25",
-          "9/30/25"
+          "12/31/25"
         ],
         "data": [
           [
+            1.3691319171256229,
             1.4299003322259136,
             1.2880323106355842,
-            1.2151319152719433,
-            1.0144739646231442
+            1.2151319152719433
           ],
           [
+            0.7867492787831104,
             0.8208970099667774,
             0.5836817118968327,
-            0.7914027249894423,
-            0.7224017901541522
+            0.7914027249894423
           ],
           [
+            -2.0846557172124034,
             -2.0879502337091007,
             -2.0993639870712126,
-            -2.0245649542631505,
-            -1.5791161959460491
+            -2.0245649542631505
           ],
           [
+            8.111413670558914,
             -5.753752939048653,
             9.226660732168687,
-            16.764350973970004,
-            19.223871882559013
+            16.764350973970004
           ],
           [
+            11260000,
             12940000,
             8130000,
-            9679000,
-            815000
+            9679000
           ],
           [
+            111221000,
             110334000,
             95355000,
-            77909000,
-            75332000
+            77909000
           ],
           [
+            -0.9878815236640162,
             12.764641187792137,
             -5.580231467000313,
-            -5.192769410877632,
-            -14.077321398567218
+            -5.192769410877632
           ],
           [
+            0.5595106985525488,
             -7.303906626417172,
             3.0056608859735827,
-            2.4318623214667374,
-            8.278538320577773
+            2.4318623214667374
           ]
         ]
       },
@@ -2099,56 +2477,56 @@
         ],
         "data": [
           [
-            1.4299003322259136,
+            1.3691319171256229,
             1.2151319152719433,
             1.3224948557673641,
             5.507224848075625,
             5.391559202813599
           ],
           [
-            0.8208970099667774,
+            0.7867492787831104,
             0.7914027249894423,
             1.0343207671700896,
             4.728156650911546,
             4.795641052968134
           ],
           [
-            -2.0879502337091007,
+            -2.0846557172124034,
             -2.0245649542631505,
             -1.0513600782778865,
             -3.0887101187544466,
             -2.0306826371966915
           ],
           [
-            10.134527681971983,
+            7.208133743970398,
             20.404330477216092,
             17.843106429806635,
             17.075420802762192,
             -35.477730560085355
           ],
           [
-            12940000,
+            11260000,
             9679000,
             16613000,
             100128000,
             82412000
           ],
           [
-            110334000,
+            111221000,
             77909000,
             68107000,
             23878000,
             39105000
           ],
           [
-            -12.168339290624141,
+            2.7188444043195945,
             -62.6961922336647,
             -0.04500978473581213,
             7.675258578230176,
             -2.2720252599787214
           ],
           [
-            6.962703664736133,
+            -1.5398835745752046,
             29.361694219099924,
             0.03759091280542617,
             -1.80623973727422,
@@ -2158,5 +2536,5 @@
       }
     }
   },
-  "last_updated": "2026-08-13T12:36:47+00:00"
+  "last_updated": "2026-12-24T11:35:11+00:00"
 }

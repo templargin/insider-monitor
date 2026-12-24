@@ -5,7 +5,7 @@
   "description": "Jushi Holdings Inc. engages in the retail, distribution, cultivation, and processing of cannabis for medical and adult-use markets in the United States. The company offers flower, vapes, concentrates, infused chews and chocolates, tinctures, capsules, softgels, topicals and RSO, pre-rolls, and infused chocolate bites under the Hijinks, The Bank, The Lab, Tasteology, Uncommon Kind, Nira + Medicinals, S\u00e8che, Shayo, and Carm's Delight Bites brands. It also engages in the sale of bulk raw materials to duly licensed third parties for use in its own finished products. In addition, the company operates medical cannabis dispensaries under the Beyond Hello, Nature's Remedy, and NuLeaf brands. It serves small local dispensaries and large multi-state operators. Jushi Holdings Inc. was founded in 2018 and is headquartered in Boca Raton, Florida.",
   "ownership": {
     "inst_pct": 0.102469996,
-    "insider_pct": 0.27041,
+    "insider_pct": 0.2712,
     "inst_count": 4,
     "analyst_count": 1,
     "rec_mean": 1.25,
@@ -15,9 +15,79 @@
     "shares_short": null,
     "short_days_to_cover": null,
     "short_as_of": null,
-    "as_of": "2026-12-23"
+    "as_of": "2026-12-24"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "Cacioppo James",
+      "relationship": "Director, Officer (Chief Executive Officer), 10% Owner",
+      "transaction_date": "2026-12-23",
+      "code": "P",
+      "shares": 500000.0,
+      "price": 0.246,
+      "total_value": 123000.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001628280-26-081191"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "Cross Benjamin",
+      "relationship": "Director",
+      "transaction_date": "2026-12-21",
+      "code": "A",
+      "shares": 100000.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-081139"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "Wafford Bill",
+      "relationship": "Director",
+      "transaction_date": "2026-12-21",
+      "code": "A",
+      "shares": 100000.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-081137"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "HAHN MARINA",
+      "relationship": "Director",
+      "transaction_date": "2026-12-21",
+      "code": "A",
+      "shares": 100000.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-081134"
+    },
+    {
+      "date_filed": "2026-12-23",
+      "reporter_name": "Monroe Stephen",
+      "relationship": "Director",
+      "transaction_date": "2026-12-21",
+      "code": "A",
+      "shares": 100000.0,
+      "price": 0.0,
+      "total_value": 0.0,
+      "security_title": "Stock Option (right to buy)",
+      "table": "derivative",
+      "ownership": "D",
+      "accession": "0001628280-26-081130"
+    },
     {
       "date_filed": "2026-12-22",
       "reporter_name": "Cacioppo James",
@@ -650,7 +720,7 @@
     }
   ],
   "valuation": {
-    "share_price": 0.23999999463558197,
+    "share_price": 0.2370000034570694,
     "shares_basic": 199708263,
     "shares_basic_as_of": "2026-10-22",
     "options": 27021252,
@@ -663,8 +733,8 @@
       "concept": null
     },
     "ttm_revenue": 276542000.0,
-    "mc_basic": 47929982.04868139,
-    "ev_basic": 310362982.0486814
+    "mc_basic": 47330859.021405324,
+    "ev_basic": 309763859.02140534
   },
   "financials": {
     "income_statement": {
@@ -1934,5 +2004,5 @@
       }
     }
   },
-  "last_updated": "2026-12-23T17:31:41+00:00"
+  "last_updated": "2026-12-24T11:32:29+00:00"
 }

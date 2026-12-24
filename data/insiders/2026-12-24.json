@@ -1,0 +1,264 @@
+{
+  "url_date": "2026-12-24",
+  "weekday": "Thursday",
+  "filing_dates": [
+    "2026-12-23"
+  ],
+  "generated_at": "2026-12-24T11:32:13+00:00",
+  "tickers": [
+    {
+      "ticker": "PRLD",
+      "name": "Prelude Therapeutics Inc",
+      "total_value": 16000000.0,
+      "ev_basic": 319290467.2794943,
+      "mc_basic": 342702467.2794943,
+      "insiders": [
+        {
+          "reporter_name": "ORBIMED ADVISORS LLC",
+          "relationship": "Director, 10% Owner",
+          "total_value": 8000000.0,
+          "shares": 2000000.0,
+          "txn_count": 2
+        },
+        {
+          "reporter_name": "Bonita David P",
+          "relationship": "Director, 10% Owner",
+          "total_value": 8000000.0,
+          "shares": 2000000.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "APEI",
+      "name": "AMERICAN PUBLIC EDUCATION INC",
+      "total_value": 6477384.380000001,
+      "ev_basic": 813088347.4955978,
+      "mc_basic": 851731347.4955978,
+      "insiders": [
+        {
+          "reporter_name": "325 CAPITAL LLC",
+          "relationship": "Other (See Footnotes)",
+          "total_value": 6477384.380000001,
+          "shares": 158720.0,
+          "txn_count": 8
+        }
+      ]
+    },
+    {
+      "ticker": "BTMD",
+      "name": "biote Corp.",
+      "total_value": 5539818.69,
+      "ev_basic": 141020388.67907596,
+      "mc_basic": 25652388.679075956,
+      "insiders": [
+        {
+          "reporter_name": "325 CAPITAL LLC",
+          "relationship": "10% Owner",
+          "total_value": 5539818.69,
+          "shares": 916055.0,
+          "txn_count": 22
+        }
+      ]
+    },
+    {
+      "ticker": "ESOA",
+      "name": "Energy Services of America CORP",
+      "total_value": 966001.0,
+      "ev_basic": 206225701.14806366,
+      "mc_basic": 171162794.14806366,
+      "insiders": [
+        {
+          "reporter_name": "REYNOLDS MARSHALL T",
+          "relationship": "Director",
+          "total_value": 865000.0,
+          "shares": 100000.0,
+          "txn_count": 1
+        },
+        {
+          "reporter_name": "REYNOLDS DOUGLAS V",
+          "relationship": "Director, Officer (President), 10% Owner",
+          "total_value": 101001.0,
+          "shares": 12300.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "RCT",
+      "name": "RedCloud Holdings plc",
+      "total_value": 398233.5,
+      "ev_basic": 81495919.13457763,
+      "mc_basic": 73851067.13457763,
+      "insiders": [
+        {
+          "reporter_name": "Senn Nikolaus Beat",
+          "relationship": "Director",
+          "total_value": 398233.5,
+          "shares": 113781.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "GAIA",
+      "name": "GAIA, INC",
+      "total_value": 354586.757,
+      "ev_basic": 34000109.593801856,
+      "mc_basic": 35596109.593801856,
+      "insiders": [
+        {
+          "reporter_name": "Carson, LLC",
+          "relationship": "10% Owner",
+          "total_value": 354586.757,
+          "shares": 285810.0,
+          "txn_count": 4
+        }
+      ]
+    },
+    {
+      "ticker": "LENZ",
+      "name": "LENZ Therapeutics, Inc.",
+      "total_value": 171957.5301,
+      "ev_basic": 56010709.76080036,
+      "mc_basic": 86563709.76080036,
+      "insiders": [
+        {
+          "reporter_name": "Leonard Braden Michael",
+          "relationship": "10% Owner",
+          "total_value": 171957.5301,
+          "shares": 66747.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "JUSH",
+      "name": "Jushi Holdings Inc.",
+      "total_value": 123000.0,
+      "ev_basic": 309763859.02140534,
+      "mc_basic": 47330859.021405324,
+      "insiders": [
+        {
+          "reporter_name": "Cacioppo James",
+          "relationship": "Director, Officer (Chief Executive Officer), 10% Owner",
+          "total_value": 123000.0,
+          "shares": 500000.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "RAVE",
+      "name": "RAVE RESTAURANT GROUP, INC.",
+      "total_value": 112400.0,
+      "ev_basic": 31127105.428147316,
+      "mc_basic": 32354105.428147316,
+      "insiders": [
+        {
+          "reporter_name": "Rooney Jay",
+          "relationship": "Officer (Interim President and CFO)",
+          "total_value": 112400.0,
+          "shares": 50000.0,
+          "txn_count": 3
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "MXF",
+      "name": "MEXICO FUND INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": null,
+      "name": "Blackstone Private Real Estate Credit & Income Fund",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": "GF",
+      "name": "NEW GERMANY FUND INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": null,
+      "name": "Keenova Therapeutics plc",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": "TSM",
+      "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "BPRE",
+      "name": "Bluerock Private Real Estate Fund",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "PML",
+      "name": "PIMCO MUNICIPAL INCOME FUND II",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "GLNG",
+      "name": "GOLAR LNG LTD",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": null,
+      "name": "Sixth Street Lending Partners",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": "YSG",
+      "name": "Yatsen Holding Ltd",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": null,
+      "name": "BROOKFIELD REAL ESTATE INCOME TRUST INC.",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": "PMPEX",
+      "name": "Primark Meketa Private Equity Investments Fund",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "DKI",
+      "name": "DarkIris Inc.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    }
+  ],
+  "unresolved": [
+    {
+      "ticker": "SJT",
+      "name": "SAN JUAN BASIN ROYALTY TRUST",
+      "cik": "319655",
+      "reason": "no companyfacts for CIK 319655",
+      "transient": false
+    },
+    {
+      "ticker": "CRT",
+      "name": "CROSS TIMBERS ROYALTY TRUST",
+      "cik": "881787",
+      "reason": "no companyfacts for CIK 881787",
+      "transient": false
+    }
+  ]
+}
