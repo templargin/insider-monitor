@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:25:34+00:00",
+  "generated_at": "2026-12-25T11:30:42+00:00",
   "entries": [
     {
       "url_date": "2026-08-13",
@@ -5601,11 +5601,11 @@
         ]
       },
       "first_seen": "2026-12-23T11:32:51+00:00",
-      "attempts": 2,
-      "abandoned": false,
-      "last_tried_date": "2026-12-24",
-      "last_reason": "cannot confirm EV < $1,000M for PYYX: EV=$406.4M with $898.3M of unexplained_liabilities (up to $1,304.7M)",
-      "last_tried": "2026-12-24T17:23:54+00:00"
+      "attempts": 3,
+      "abandoned": true,
+      "last_tried_date": "2026-12-25",
+      "last_reason": "cannot confirm EV < $1,000M for PYYX: EV=$408.9M with $898.3M of unexplained_liabilities (up to $1,307.2M)",
+      "last_tried": "2026-12-25T11:30:42+00:00"
     },
     {
       "url_date": "2026-12-24",
@@ -5666,8 +5666,11 @@
         ]
       },
       "first_seen": "2026-12-24T11:32:13+00:00",
-      "attempts": 1,
-      "abandoned": false
+      "attempts": 2,
+      "abandoned": false,
+      "last_tried_date": "2026-12-25",
+      "last_reason": "no companyfacts for CIK 319655",
+      "last_tried": "2026-12-25T11:30:42+00:00"
     },
     {
       "url_date": "2026-12-24",
@@ -5728,8 +5731,11 @@
         ]
       },
       "first_seen": "2026-12-24T11:32:13+00:00",
-      "attempts": 1,
-      "abandoned": false
+      "attempts": 2,
+      "abandoned": false,
+      "last_tried_date": "2026-12-25",
+      "last_reason": "no companyfacts for CIK 881787",
+      "last_tried": "2026-12-25T11:30:42+00:00"
     }
   ]
 }
