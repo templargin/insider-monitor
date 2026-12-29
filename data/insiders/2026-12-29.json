@@ -1,0 +1,111 @@
+{
+  "url_date": "2026-12-29",
+  "weekday": "Tuesday",
+  "filing_dates": [
+    "2026-12-28"
+  ],
+  "generated_at": "2026-12-29T11:32:13+00:00",
+  "tickers": [
+    {
+      "ticker": "BNC",
+      "name": "BNB Standard Corp",
+      "total_value": 2797453.077,
+      "ev_basic": 155642892.25149345,
+      "mc_basic": 141445892.25149345,
+      "insiders": [
+        {
+          "reporter_name": "YZILabs Management Ltd.",
+          "relationship": "10% Owner",
+          "total_value": 2797453.077,
+          "shares": 965388.0,
+          "txn_count": 4
+        }
+      ]
+    },
+    {
+      "ticker": "GEMI",
+      "name": "Gemini Space Station, Inc.",
+      "total_value": 1479327.5,
+      "ev_basic": -10369749.581768036,
+      "mc_basic": 174919250.41823196,
+      "insiders": [
+        {
+          "reporter_name": "Winklevoss Capital Fund, LLC",
+          "relationship": "Director, 10% Owner",
+          "total_value": 1479327.5,
+          "shares": 1183462.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "ABEO",
+      "name": "ABEONA THERAPEUTICS INC.",
+      "total_value": 463230.79429999995,
+      "ev_basic": 94142778.55005264,
+      "mc_basic": 148581778.55005264,
+      "insiders": [
+        {
+          "reporter_name": "Funicular Funds, LP",
+          "relationship": "10% Owner",
+          "total_value": 463230.79429999995,
+          "shares": 180686.0,
+          "txn_count": 4
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "MXF",
+      "name": "MEXICO FUND INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "BPRE",
+      "name": "Bluerock Private Real Estate Fund",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "YSG",
+      "name": "Yatsen Holding Ltd",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": null,
+      "name": "VINEBROOK HOMES TRUST, INC.",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": "LX",
+      "name": "LexinFintech Holdings Ltd.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "XIVYX",
+      "name": "Institutional Investment Strategy Fund",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "BBCI",
+      "name": "Bradbury Capital Inc.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    }
+  ],
+  "unresolved": [
+    {
+      "ticker": "MITT",
+      "name": "TPG Mortgage Investment Trust, Inc.",
+      "cik": "1514281",
+      "reason": "cannot confirm EV < $1,000M for MITT: EV=$171.4M with $7,081.4M of unexplained_liabilities (up to $7,252.8M)",
+      "transient": false
+    }
+  ]
+}
