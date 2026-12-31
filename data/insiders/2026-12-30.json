@@ -1,0 +1,83 @@
+{
+  "url_date": "2026-12-30",
+  "weekday": "Wednesday",
+  "filing_dates": [
+    "2026-12-29"
+  ],
+  "generated_at": "2026-12-31T11:31:51+00:00",
+  "tickers": [
+    {
+      "ticker": "PAVM",
+      "name": "PAVmed Inc.",
+      "total_value": 1014750.0,
+      "ev_basic": 17761326.00936246,
+      "mc_basic": 7196326.009362459,
+      "insiders": [
+        {
+          "reporter_name": "Tasso Partners, LLC",
+          "relationship": "10% Owner",
+          "total_value": 1014750.0,
+          "shares": 1025000.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "MDXG",
+      "name": "MIMEDX GROUP, INC.",
+      "total_value": 958371.15,
+      "ev_basic": 385570804.94496465,
+      "mc_basic": 506361804.94496465,
+      "insiders": [
+        {
+          "reporter_name": "Capper Joseph H",
+          "relationship": "Director, Officer (Chief Executive Officer)",
+          "total_value": 958371.15,
+          "shares": 286500.0,
+          "txn_count": 1
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "MXF",
+      "name": "MEXICO FUND INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "BPRE",
+      "name": "Bluerock Private Real Estate Fund",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "PCQ",
+      "name": "PIMCO CALIFORNIA MUNICIPAL INCOME FUND",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "PML",
+      "name": "PIMCO MUNICIPAL INCOME FUND II",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "SAGT",
+      "name": "SAGTEC GLOBAL Ltd",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    }
+  ],
+  "unresolved": [
+    {
+      "ticker": "MITT",
+      "name": "TPG Mortgage Investment Trust, Inc.",
+      "cik": "1514281",
+      "reason": "cannot confirm EV < $1,000M for MITT: EV=$178.7M with $7,081.4M of unexplained_liabilities (up to $7,260.1M)",
+      "transient": false
+    }
+  ]
+}

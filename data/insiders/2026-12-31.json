@@ -1,0 +1,127 @@
+{
+  "url_date": "2026-12-31",
+  "weekday": "Thursday",
+  "filing_dates": [
+    "2026-12-30"
+  ],
+  "generated_at": "2026-12-31T11:33:18+00:00",
+  "tickers": [
+    {
+      "ticker": "VRNO",
+      "name": "Verano Holdings Corp.",
+      "total_value": 1285000.0,
+      "ev_basic": 422322320.51444864,
+      "mc_basic": 134199320.51444864,
+      "insiders": [
+        {
+          "reporter_name": "Archos George Peter",
+          "relationship": "Director, Officer (CEO, President)",
+          "total_value": 1285000.0,
+          "shares": 700000.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "PRTA",
+      "name": "PROTHENA CORP PUBLIC LTD CO",
+      "total_value": 371105.0,
+      "ev_basic": 114268979.71303558,
+      "mc_basic": 385636979.7130356,
+      "insiders": [
+        {
+          "reporter_name": "SCULLY WILLIAM P",
+          "relationship": "10% Owner",
+          "total_value": 371105.0,
+          "shares": 50000.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "LEE",
+      "name": "LEE ENTERPRISES, Inc",
+      "total_value": 347627.45129999996,
+      "ev_basic": 573375186.0545998,
+      "mc_basic": 180161186.05459976,
+      "insiders": [
+        {
+          "reporter_name": "Quint Digital Ltd",
+          "relationship": "10% Owner",
+          "total_value": 347627.45129999996,
+          "shares": 45177.0,
+          "txn_count": 2
+        }
+      ]
+    },
+    {
+      "ticker": "VTS",
+      "name": "Vitesse Energy, Inc.",
+      "total_value": 131700.0,
+      "ev_basic": 740511502.192421,
+      "mc_basic": 550661502.192421,
+      "insiders": [
+        {
+          "reporter_name": "Henderson James P",
+          "relationship": "Officer (Chief Financial Officer)",
+          "total_value": 131700.0,
+          "shares": 10000.0,
+          "txn_count": 1
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "FUND",
+      "name": "SPROTT FOCUS TRUST INC.",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": null,
+      "name": "AGL Private Credit Income Fund",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": null,
+      "name": "Blackstone Private Equity Strategies Fund L.P.",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": "YSG",
+      "name": "Yatsen Holding Ltd",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "SDHY",
+      "name": "PGIM Global High Yield Fund, Inc.",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "LX",
+      "name": "LexinFintech Holdings Ltd.",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    },
+    {
+      "ticker": "BORR",
+      "name": "Borr Drilling Ltd",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    }
+  ],
+  "unresolved": [
+    {
+      "ticker": "SJT",
+      "name": "SAN JUAN BASIN ROYALTY TRUST",
+      "cik": "319655",
+      "reason": "no companyfacts for CIK 319655",
+      "transient": false
+    }
+  ]
+}
