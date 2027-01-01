@@ -4,20 +4,34 @@
   "name": "Pyxis Oncology, Inc.",
   "description": "Pyxis Oncology, Inc., a clinical stage company, engages in the development of therapeutics to treat solid tumors. Its lead antibody-drug conjugates (ADC) product candidate is PYX-201, an investigational novel ADC consisting of human immunoglobulin G1 (IgG1), which is in Phase 1 clinical trial to treat patients with relapsed or refractory solid tumors; PYX-102, an investigational immunotherapeutic targeting KLRG1, an inhibitory receptor on T cells and NK cells, with potential for use as monotherapy or in combination treatments; and lead immuno-oncology (IO) product candidate is PYX-106, an investigational fully human IgG1 Siglec-15-targeting antibody that is in Phase 1 clinical trial to treat patients with advanced solid tumors. The company is also developing PYX-107, a CD40 agonist with demonstrated anti-cancer activity in patients with several cancer indications, which is in Phase 2 clinical trial for the treatment of tumors, such as soft tissue sarcomas, esophageal and gastroesophageal junction, cancers, and pancreatic ductal adenocarcinoma. It has an in-license agreement with Pfizer Inc. to develop and commercialize ADC product candidates, including micvotabart pelidotin and PYX-203, and other ADC product candidates directed to the licensed targets; and Biosion USA, Inc. for development, manufacture, and commercialization of PYX-106, an IO product candidate. Pyxis Oncology, Inc. was incorporated in 2018 and is headquartered in Boston, Massachusetts.",
   "ownership": {
-    "inst_pct": 0.6667,
-    "insider_pct": 0.10075,
+    "inst_pct": 0.66797996,
+    "insider_pct": 0.1007,
     "inst_count": 121,
     "analyst_count": 9,
-    "rec_mean": 1.11111,
-    "rec_key": "strong_buy",
+    "rec_mean": null,
+    "rec_key": null,
     "target_mean": 8.22222,
-    "short_pct_float": 0.0478,
-    "shares_short": 4923658,
-    "short_days_to_cover": 4.72,
-    "short_as_of": "2026-11-30",
-    "as_of": "2026-12-23"
+    "short_pct_float": 0.0748,
+    "shares_short": 7705623,
+    "short_days_to_cover": 4.31,
+    "short_as_of": "2026-12-15",
+    "as_of": "2027-01-01"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-31",
+      "reporter_name": "GordonMD Global Investments LP",
+      "relationship": "10% Owner",
+      "transaction_date": "2026-12-29",
+      "code": "P",
+      "shares": 95000.0,
+      "price": 2.0969,
+      "total_value": 199205.50000000003,
+      "security_title": "Common Stock, par value $0.001 per share",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0000919574-26-008665"
+    },
     {
       "date_filed": "2026-12-22",
       "reporter_name": "GordonMD Global Investments LP",
@@ -563,52 +577,10 @@
       "table": "derivative",
       "ownership": "D",
       "accession": "0000950170-25-048892"
-    },
-    {
-      "date_filed": "2024-12-23",
-      "reporter_name": "Sullivan Lara",
-      "relationship": "Director, Officer (Chief Executive Officer)",
-      "transaction_date": "2024-12-23",
-      "code": "A",
-      "shares": 1135000.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Stock Option (Right to Buy)",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0000950170-24-139616"
-    },
-    {
-      "date_filed": "2024-12-23",
-      "reporter_name": "Connealy Pamela Ann",
-      "relationship": "Officer (CFO & COO)",
-      "transaction_date": "2024-12-23",
-      "code": "A",
-      "shares": 310000.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Stock Option (Right to Buy)",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0000950170-24-139608"
-    },
-    {
-      "date_filed": "2024-12-23",
-      "reporter_name": "Wadhane Jitendra",
-      "relationship": "Officer (SVP, Chief Accounting Officer)",
-      "transaction_date": "2024-12-23",
-      "code": "A",
-      "shares": 150000.0,
-      "price": 0.0,
-      "total_value": 0.0,
-      "security_title": "Stock Option (Right to Buy)",
-      "table": "derivative",
-      "ownership": "D",
-      "accession": "0000950170-24-139598"
     }
   ],
   "valuation": {
-    "share_price": 2.0999999046325684,
+    "share_price": 1.9199999570846558,
     "shares_basic": 119607855,
     "shares_basic_as_of": "2026-11-04",
     "options": 18107266,
@@ -617,8 +589,8 @@
     "debt": null,
     "debt_flag": null,
     "ttm_revenue": 11038000.0,
-    "mc_basic": 251176484.09330606,
-    "ev_basic": 247320484.09330606
+    "mc_basic": 229647076.46698773,
+    "ev_basic": 225791076.46698773
   },
   "financials": {
     "income_statement": {
@@ -1716,5 +1688,5 @@
       }
     }
   },
-  "last_updated": "2026-12-23T17:32:04+00:00"
+  "last_updated": "2027-01-01T11:32:16+00:00"
 }

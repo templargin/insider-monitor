@@ -4,20 +4,62 @@
   "name": "LENZ Therapeutics, Inc.",
   "description": "LENZ Therapeutics, Inc. operates as a commercial pharmaceutical company that focuses on the development and commercialization of therapies to improve vision in the United States. Its product candidates include VIZZ and LNZ101 for the treatment of presbyopia in adults. LENZ Therapeutics, Inc. was formerly known as Presbyopia Therapies, Inc. and changed its name to LENZ Therapeutics, Inc. in June 2021. The company was founded in 2013 and is headquartered in Solana Beach, California.",
   "ownership": {
-    "inst_pct": 0.9829,
+    "inst_pct": 0.98266,
     "insider_pct": 0.029660001,
-    "inst_count": 182,
+    "inst_count": 181,
     "analyst_count": 6,
     "rec_mean": null,
     "rec_key": null,
     "target_mean": 14.83333,
-    "short_pct_float": 0.35689998,
-    "shares_short": 6817244,
-    "short_days_to_cover": 7.2,
-    "short_as_of": "2026-11-30",
-    "as_of": "2026-12-24"
+    "short_pct_float": 0.3474,
+    "shares_short": 6635338,
+    "short_days_to_cover": 8.73,
+    "short_as_of": "2026-12-15",
+    "as_of": "2027-01-01"
   },
   "form4_filings": [
+    {
+      "date_filed": "2026-12-31",
+      "reporter_name": "Leonard Braden Michael",
+      "relationship": "10% Owner",
+      "transaction_date": "2026-12-31",
+      "code": "P",
+      "shares": 100746.0,
+      "price": 2.6927,
+      "total_value": 271278.75419999997,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001373604-26-000097"
+    },
+    {
+      "date_filed": "2026-12-31",
+      "reporter_name": "Leonard Braden Michael",
+      "relationship": "10% Owner",
+      "transaction_date": "2026-12-30",
+      "code": "P",
+      "shares": 17000.0,
+      "price": 2.678,
+      "total_value": 45526.0,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001373604-26-000097"
+    },
+    {
+      "date_filed": "2026-12-31",
+      "reporter_name": "Leonard Braden Michael",
+      "relationship": "10% Owner",
+      "transaction_date": "2026-12-29",
+      "code": "P",
+      "shares": 93645.0,
+      "price": 2.7696,
+      "total_value": 259359.192,
+      "security_title": "Common Stock",
+      "table": "nonDerivative",
+      "ownership": "I",
+      "accession": "0001373604-26-000097"
+    },
     {
       "date_filed": "2026-12-23",
       "reporter_name": "Leonard Braden Michael",
@@ -1224,7 +1266,7 @@
     }
   ],
   "valuation": {
-    "share_price": 2.7899999618530273,
+    "share_price": 2.700000047683716,
     "shares_basic": 31420583,
     "shares_basic_as_of": "2026-10-28",
     "options": 4910527,
@@ -1233,8 +1275,8 @@
     "debt": null,
     "debt_flag": null,
     "ttm_revenue": 12359000.0,
-    "mc_basic": 87663425.37139988,
-    "ev_basic": 57110425.37139988
+    "mc_basic": 84835575.59825015,
+    "ev_basic": 54282575.59825015
   },
   "financials": {
     "income_statement": {
@@ -2421,5 +2463,5 @@
       }
     }
   },
-  "last_updated": "2026-12-24T17:27:29+00:00"
+  "last_updated": "2027-01-01T11:32:10+00:00"
 }

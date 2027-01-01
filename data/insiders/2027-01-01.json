@@ -1,0 +1,93 @@
+{
+  "url_date": "2027-01-01",
+  "weekday": "Friday",
+  "filing_dates": [
+    "2026-12-31"
+  ],
+  "generated_at": "2027-01-01T11:31:36+00:00",
+  "tickers": [
+    {
+      "ticker": "LENZ",
+      "name": "LENZ Therapeutics, Inc.",
+      "total_value": 576163.9462,
+      "ev_basic": 54282575.59825015,
+      "mc_basic": 84835575.59825015,
+      "insiders": [
+        {
+          "reporter_name": "Leonard Braden Michael",
+          "relationship": "10% Owner",
+          "total_value": 576163.9462,
+          "shares": 211391.0,
+          "txn_count": 3
+        }
+      ]
+    },
+    {
+      "ticker": "PYXS",
+      "name": "Pyxis Oncology, Inc.",
+      "total_value": 199205.50000000003,
+      "ev_basic": 225791076.46698773,
+      "mc_basic": 229647076.46698773,
+      "insiders": [
+        {
+          "reporter_name": "GordonMD Global Investments LP",
+          "relationship": "10% Owner",
+          "total_value": 199205.50000000003,
+          "shares": 95000.0,
+          "txn_count": 1
+        }
+      ]
+    },
+    {
+      "ticker": "CRVO",
+      "name": "CervoMed Inc.",
+      "total_value": 152526.38,
+      "ev_basic": 17843289.849246502,
+      "mc_basic": 23903093.849246502,
+      "insiders": [
+        {
+          "reporter_name": "Gregoire Sylvie",
+          "relationship": "Director, 10% Owner",
+          "total_value": 152526.38,
+          "shares": 100000.0,
+          "txn_count": 2
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "MXF",
+      "name": "MEXICO FUND INC",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": "BPRE",
+      "name": "Bluerock Private Real Estate Fund",
+      "category": "fund",
+      "reason": "registered fund / non-traded vehicle \u2014 files no XBRL financial statements"
+    },
+    {
+      "ticker": null,
+      "name": "West Bay BDC LLC",
+      "category": "not_listed",
+      "reason": "no trading symbol \u2014 private or non-traded issuer"
+    },
+    {
+      "ticker": "MPU",
+      "name": "Mega Matrix Inc",
+      "category": "foreign",
+      "reason": "foreign private issuer (20-F/IFRS) \u2014 no us-gaap statements to screen"
+    }
+  ],
+  "unresolved": [
+    {
+      "ticker": "CRT",
+      "name": "CROSS TIMBERS ROYALTY TRUST",
+      "cik": "881787",
+      "reason": "no companyfacts for CIK 881787",
+      "transient": false
+    }
+  ]
+}

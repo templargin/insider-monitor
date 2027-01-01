@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:01:29+00:00",
+  "generated_at": "2027-01-01T11:31:36+00:00",
   "entries": [
     {
       "url_date": "2026-08-13",
@@ -5839,11 +5839,11 @@
         ]
       },
       "first_seen": "2026-12-31T11:31:51+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "abandoned": false,
-      "last_tried_date": "2026-12-31",
-      "last_reason": "cannot confirm EV < $1,000M for MITT: EV=$173.2M with $7,081.4M of unexplained_liabilities (up to $7,254.6M)",
-      "last_tried": "2026-12-31T18:00:20+00:00"
+      "last_tried_date": "2027-01-01",
+      "last_reason": "cannot confirm EV < $1,000M for MITT: EV=$177.8M with $7,081.4M of unexplained_liabilities (up to $7,259.2M)",
+      "last_tried": "2027-01-01T11:30:33+00:00"
     },
     {
       "url_date": "2026-12-31",
@@ -5904,7 +5904,72 @@
         ]
       },
       "first_seen": "2026-12-31T11:33:18+00:00",
-      "attempts": 1,
+      "attempts": 2,
+      "abandoned": false,
+      "last_tried_date": "2027-01-01",
+      "last_reason": "no companyfacts for CIK 319655",
+      "last_tried": "2027-01-01T11:30:33+00:00"
+    },
+    {
+      "url_date": "2027-01-01",
+      "cik": "881787",
+      "ticker": "CRT",
+      "name": "CROSS TIMBERS ROYALTY TRUST",
+      "reason": "no companyfacts for CIK 881787",
+      "transient": false,
+      "bucket_data": {
+        "ticker": "CRT",
+        "name": "CROSS TIMBERS ROYALTY TRUST",
+        "by_reporter": {
+          "1168602": {
+            "reporter_cik": "1168602",
+            "reporter_name": "OLIVER ERIC L",
+            "relationship": "10% Owner",
+            "total_value": 347806.16000000003,
+            "shares": 25731.0,
+            "txn_count": 2
+          }
+        },
+        "filings": [
+          {
+            "form_meta": {
+              "reporter_name": "OLIVER ERIC L",
+              "reporter_cik": "1168602",
+              "relationship": "10% Owner",
+              "issuer_cik": "881787",
+              "issuer_ticker": "CRT",
+              "issuer_name": "CROSS TIMBERS ROYALTY TRUST"
+            },
+            "purchase_txns": [
+              {
+                "table": "nonDerivative",
+                "security_title": "Units of Beneficial Interest",
+                "transaction_date": "2026-12-29",
+                "code": "P",
+                "shares": 15631.0,
+                "price": 13.36,
+                "total_value": 208830.16,
+                "ownership": "I",
+                "ad_code": "A"
+              },
+              {
+                "table": "nonDerivative",
+                "security_title": "Units of Beneficial Interest",
+                "transaction_date": "2026-12-30",
+                "code": "P",
+                "shares": 10100.0,
+                "price": 13.76,
+                "total_value": 138976.0,
+                "ownership": "I",
+                "ad_code": "A"
+              }
+            ],
+            "value": 347806.16000000003
+          }
+        ]
+      },
+      "first_seen": "2027-01-01T11:31:36+00:00",
+      "attempts": 0,
       "abandoned": false
     }
   ]
